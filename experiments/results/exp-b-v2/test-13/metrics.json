@@ -1,0 +1,154 @@
+{
+ "test": "t13",
+ "reps": [
+  {
+   "rep": 1,
+   "seed": 1301,
+   "peak_door": 41,
+   "peak_stair": 27,
+   "t_door_peak": 13,
+   "t_stair_peak": 48,
+   "stair_at_door_peak": 2,
+   "grew": true,
+   "drained": 147,
+   "termination": "max_steps"
+  },
+  {
+   "rep": 2,
+   "seed": 1302,
+   "peak_door": 41,
+   "peak_stair": 26,
+   "t_door_peak": 23,
+   "t_stair_peak": 38,
+   "stair_at_door_peak": 16,
+   "grew": true,
+   "drained": 147,
+   "termination": "max_steps"
+  },
+  {
+   "rep": 3,
+   "seed": 1303,
+   "peak_door": 39,
+   "peak_stair": 26,
+   "t_door_peak": 21,
+   "t_stair_peak": 40,
+   "stair_at_door_peak": 15,
+   "grew": true,
+   "drained": 147,
+   "termination": "max_steps"
+  },
+  {
+   "rep": 4,
+   "seed": 1304,
+   "peak_door": 42,
+   "peak_stair": 28,
+   "t_door_peak": 13,
+   "t_stair_peak": 42,
+   "stair_at_door_peak": 5,
+   "grew": true,
+   "drained": 147,
+   "termination": "max_steps"
+  },
+  {
+   "rep": 5,
+   "seed": 1305,
+   "peak_door": 44,
+   "peak_stair": 27,
+   "t_door_peak": 16,
+   "t_stair_peak": 43,
+   "stair_at_door_peak": 8,
+   "grew": true,
+   "drained": 147,
+   "termination": "max_steps"
+  },
+  {
+   "rep": 6,
+   "seed": 1306,
+   "peak_door": 43,
+   "peak_stair": 28,
+   "t_door_peak": 20,
+   "t_stair_peak": 42,
+   "stair_at_door_peak": 11,
+   "grew": true,
+   "drained": 147,
+   "termination": "max_steps"
+  },
+  {
+   "rep": 7,
+   "seed": 1307,
+   "peak_door": 43,
+   "peak_stair": 28,
+   "t_door_peak": 19,
+   "t_stair_peak": 46,
+   "stair_at_door_peak": 11,
+   "grew": true,
+   "drained": 147,
+   "termination": "max_steps"
+  },
+  {
+   "rep": 8,
+   "seed": 1308,
+   "peak_door": 45,
+   "peak_stair": 26,
+   "t_door_peak": 17,
+   "t_stair_peak": 45,
+   "stair_at_door_peak": 8,
+   "grew": true,
+   "drained": 147,
+   "termination": "max_steps"
+  },
+  {
+   "rep": 9,
+   "seed": 1309,
+   "peak_door": 43,
+   "peak_stair": 26,
+   "t_door_peak": 18,
+   "t_stair_peak": 45,
+   "stair_at_door_peak": 9,
+   "grew": true,
+   "drained": 147,
+   "termination": "max_steps"
+  },
+  {
+   "rep": 10,
+   "seed": 1310,
+   "peak_door": 43,
+   "peak_stair": 27,
+   "t_door_peak": 18,
+   "t_stair_peak": 41,
+   "stair_at_door_peak": 12,
+   "grew": true,
+   "drained": 147,
+   "termination": "max_steps"
+  }
+ ],
+ "verdicts": {
+  "criterion_two_queues_and_growth": {
+   "peak_door_range": [
+    39,
+    45
+   ],
+   "peak_stair_range": [
+    26,
+    28
+   ],
+   "reps_with_stair_growth": 10,
+   "n": 10,
+   "pass": true
+  },
+  "zones": {
+   "door": [
+    20,
+    10,
+    6,
+    7
+   ],
+   "stair_foot": [
+    39,
+    11,
+    6,
+    5
+   ]
+  }
+ }
+}

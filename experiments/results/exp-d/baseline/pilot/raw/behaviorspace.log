@@ -1,0 +1,8 @@
+$ <NETLOGO_HOME>\netlogo-headless.bat --model results\exp-d\baseline-model\extracted\code\BNE-informed ABM_version2.0.nlogo --setup-file harness\netlogo-experiments\exp-d-baseline.xml --experiment exp-d-pilot --table results\exp-d\baseline\pilot\raw\behaviorspace.csv --threads 3
+
+--- stdout ---
+JAVA_HOME not defined, using java on PATH.
+If you encounter errors, set JAVA_HOME or update your PATH to include java.exe.
+
+--- stderr ---
+

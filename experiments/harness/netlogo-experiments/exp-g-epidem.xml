@@ -1,0 +1,43 @@
+<experiments>
+  <!-- EXP-G epiDEM Basic docking (51-protocol §2-§4). Model: epiDEM-50.nlogox
+       (world resized to 51x51, torus ON; code untouched). N=200 people.
+       Metrics per run at burnout: initial-people, current infected, cured (recovered),
+       final-size = cured/initial-people, peak infected, ticks. Per-tick infected is
+       captured via runMetricsEveryStep for the I(t) curve.
+       infection-chance grid maps to R0 (calibrated to IntelliSim's lo/med/hi).
+       Seeds: chance-scan 31000+run; main 32000+run. -->
+  <experiment name="exp-g-chance-scan" repetitions="10" runMetricsEveryStep="false">
+    <setup>random-seed (31000 + behaviorspace-run-number)
+setup</setup>
+    <go>go</go>
+    <timeLimit steps="3000"/>
+    <exitCondition>all? turtles [ not infected? ]</exitCondition>
+    <metric>initial-people</metric>
+    <metric>count turtles with [ cured? ]</metric>
+    <metric>count turtles with [ infected? ]</metric>
+    <metric>ticks</metric>
+    <enumeratedValueSet variable="initial-people"><value value="200"/></enumeratedValueSet>
+    <enumeratedValueSet variable="average-recovery-time"><value value="20"/></enumeratedValueSet>
+    <enumeratedValueSet variable="recovery-chance"><value value="100"/></enumeratedValueSet>
+    <steppedValueSet variable="infection-chance" first="5" step="5" last="40"/>
+  </experiment>
+  <experiment name="exp-g-epidem" repetitions="30" runMetricsEveryStep="true">
+    <setup>random-seed (32000 + behaviorspace-run-number)
+setup</setup>
+    <go>go</go>
+    <timeLimit steps="3000"/>
+    <exitCondition>all? turtles [ not infected? ]</exitCondition>
+    <metric>initial-people</metric>
+    <metric>count turtles with [ cured? ]</metric>
+    <metric>count turtles with [ infected? ]</metric>
+    <metric>ticks</metric>
+    <enumeratedValueSet variable="initial-people"><value value="200"/></enumeratedValueSet>
+    <enumeratedValueSet variable="average-recovery-time"><value value="20"/></enumeratedValueSet>
+    <enumeratedValueSet variable="recovery-chance"><value value="100"/></enumeratedValueSet>
+    <enumeratedValueSet variable="infection-chance">
+      <value value="10"/>
+      <value value="20"/>
+      <value value="40"/>
+    </enumeratedValueSet>
+  </experiment>
+</experiments>

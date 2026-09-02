@@ -1,0 +1,9 @@
+{
+ "sim_id": "6a63b1dc4ccaa6983accc186",
+ "seed": 672,
+ "status": "finished",
+ "termination_reason": "condition_met",
+ "steps": 334,
+ "egress_time_s": 166.0,
+ "per_agent_egress_sd": 14.13
+}

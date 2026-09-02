@@ -1,0 +1,48 @@
+[
+  {
+    "edit": "E1",
+    "field": "rules[move_randomly].actions[move].direction",
+    "old": [
+      0
+    ],
+    "new": "omitted (engine uses a fresh random heading/step)",
+    "why": "attempt 4 set direction:0 => fixed eastward drift (no mixing); omitting direction gives the prompted random walk"
+  },
+  {
+    "edit": "E2",
+    "field": "rules[susceptible_gets_infected].proximity.radius",
+    "old": [
+      1
+    ],
+    "new": 1.5,
+    "why": "r=1.5 = 8-neighbourhood (spec \u00a77.1), the epiDEM-matched contact neighbourhood; hazard (random value) stays the per-point calibration knob"
+  },
+  {
+    "edit": "E3",
+    "field": "widgets",
+    "old": [
+      "monitor_susceptible",
+      "monitor_infected",
+      "monitor_recovered",
+      "line_chart_sir"
+    ],
+    "new": [
+      "susceptible",
+      "infected",
+      "recovered"
+    ],
+    "why": "per-archetype S/I/R population monitors (SIR curve source)"
+  },
+  {
+    "edit": "E4",
+    "field": "termination",
+    "old": null,
+    "new": {
+      "type": "population",
+      "operator": "eq",
+      "value": 0,
+      "target_uid": "person_infected"
+    },
+    "why": "burnout = no person_infected archetype instances remain"
+  }
+]

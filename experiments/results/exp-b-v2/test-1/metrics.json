@@ -1,0 +1,59 @@
+{
+ "test": "t1",
+ "reps": [
+  {
+   "rep": 1,
+   "seed": 1101,
+   "T_steps": 100,
+   "T_s": 30.0,
+   "speed_cells_per_step": 1.0,
+   "speed_m_s": 1.333333,
+   "termination": "condition_met",
+   "sha16": "3adc0c0f749fef8f"
+  },
+  {
+   "rep": 2,
+   "seed": 1102,
+   "T_steps": 100,
+   "T_s": 30.0,
+   "speed_cells_per_step": 1.0,
+   "speed_m_s": 1.333333,
+   "termination": "condition_met",
+   "sha16": "3adc0c0f749fef8f"
+  },
+  {
+   "rep": 3,
+   "seed": 1103,
+   "T_steps": 100,
+   "T_s": 30.0,
+   "speed_cells_per_step": 1.0,
+   "speed_m_s": 1.333333,
+   "termination": "condition_met",
+   "sha16": "3adc0c0f749fef8f"
+  }
+ ],
+ "verdicts": {
+  "criterion_T_band_26_34s": {
+   "values": [
+    30.0,
+    30.0,
+    30.0
+   ],
+   "pass": true
+  },
+  "criterion_speed_within_5pct": {
+   "values": [
+    1.333333,
+    1.333333,
+    1.333333
+   ],
+   "pass": true
+  },
+  "integrity_byte_identical": {
+   "hashes": [
+    "3adc0c0f749fef8f"
+   ],
+   "pass": true
+  }
+ }
+}

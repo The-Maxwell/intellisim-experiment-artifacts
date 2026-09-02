@@ -1,0 +1,34 @@
+# EXP-B Test 5 (RiMEA reaction times, V3) — 30 reps, gen seeds 1501-1530 (32-rimea-protocol.md §2).
+experiment: exp-B5
+scenario: evacuation
+protocol_doc: experiments/30-evacuation/32-rimea-protocol.md
+
+base_sim_id: "6a5bb7e5c44d001ef3a3173c"   # exp-B5-room-base (never run)
+model_id: "6a5bb7e5c44d001ef3a31738"
+
+n_reps: 30
+seed_base: 1500
+seed_list: [1501, 1502, 1503, 1504, 1505, 1506, 1507, 1508, 1509, 1510,
+            1511, 1512, 1513, 1514, 1515, 1516, 1517, 1518, 1519, 1520,
+            1521, 1522, 1523, 1524, 1525, 1526, 1527, 1528, 1529, 1530]
+
+rep_mode: duplicate
+regenerate_per_rep: true
+
+run:
+  llm_execution_target: null
+  step_delay_ms: 1
+
+concurrency: 3
+poll:
+  interval_s: 2
+  timeout_s: null
+  llm_factor: 10
+
+collect:
+  export_format: csv
+  series: []
+  statistics: true
+  token_usage: false
+
+output_dir: results/exp-b/test-5

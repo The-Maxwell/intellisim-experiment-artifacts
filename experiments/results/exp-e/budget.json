@@ -1,0 +1,67 @@
+{
+  "pricing_per_1M": {
+    "gpt-4.1-mini": {
+      "in": 0.4,
+      "out": 1.6
+    },
+    "gpt-4o-mini": {
+      "in": 0.15,
+      "out": 0.6
+    }
+  },
+  "model": "gpt-4.1-mini",
+  "cap_usd": 15.0,
+  "pilot_spend_usd": 0.2428,
+  "rows": [
+    {
+      "condition": "none",
+      "pilot_T": 46,
+      "pilot_prompt": 0,
+      "pilot_completion": 0,
+      "pilot_total_tokens": 0,
+      "pilot_api_calls": 0,
+      "pilot_cost_usd": 0.0,
+      "planned_reps": 5,
+      "proj_remaining_cost_usd": 0.0,
+      "proj_full_cost_usd": 0.0
+    },
+    {
+      "condition": "archetype_decision",
+      "pilot_T": 98,
+      "pilot_prompt": 128236,
+      "pilot_completion": 1405,
+      "pilot_total_tokens": 129641,
+      "pilot_api_calls": 20,
+      "pilot_cost_usd": 0.0535,
+      "planned_reps": 5,
+      "proj_remaining_cost_usd": 0.2142,
+      "proj_full_cost_usd": 0.2677
+    },
+    {
+      "condition": "archetype_decision-A2",
+      "pilot_T": 79,
+      "pilot_prompt": 124837,
+      "pilot_completion": 2273,
+      "pilot_total_tokens": 127110,
+      "pilot_api_calls": 30,
+      "pilot_cost_usd": 0.0536,
+      "planned_reps": 5,
+      "proj_remaining_cost_usd": 0.2143,
+      "proj_full_cost_usd": 0.2679
+    },
+    {
+      "condition": "individual_decision",
+      "pilot_T": 46,
+      "pilot_prompt": 296096,
+      "pilot_completion": 10799,
+      "pilot_total_tokens": 306895,
+      "pilot_api_calls": 514,
+      "pilot_cost_usd": 0.1357,
+      "planned_reps": 5,
+      "proj_remaining_cost_usd": 0.5429,
+      "proj_full_cost_usd": 0.6786
+    }
+  ],
+  "projected_core_full_cost_usd": 1.2142,
+  "note": "core = none+archetype+A2+individual at planned reps; hybrid/archetype_full excluded here (no pilot / stretch)."
+}

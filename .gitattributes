@@ -1,0 +1,12 @@
+* text=auto
+*.png -text
+*.pdf -text
+*.gz -text
+*.zip -text
+*.ttf -text
+*.ico -text
+*.jpg -text
+*.jpeg -text
+*.woff -text
+*.woff2 -text
+*.docx -text

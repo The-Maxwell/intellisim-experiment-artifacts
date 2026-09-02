@@ -1,0 +1,17 @@
+[project]
+name = "intellisim-experiments-harness"
+version = "0.1.0"
+description = "Campaign harness: IntelliSim REST ensembles, NetLogo headless baselines, stats, figures"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31",
+    "PyYAML>=6.0",
+    "pandas>=2.0",
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+]
+
+# Not packaged/published (spec §1 non-goals). Invoked from the repo root as
+#   python -m harness.<module>
+# with the repo root on sys.path (or `python harness/<script>.py`).

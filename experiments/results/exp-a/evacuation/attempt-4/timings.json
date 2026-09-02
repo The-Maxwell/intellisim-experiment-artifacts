@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "attempt_id": "exp-a-evac-attempt-4",
+  "scenario": "evacuation",
+  "stages": [
+    {"name": "prompt_sent", "ts_iso": "2026-07-18T15:25:12.667+00:00"},
+    {"name": "draft_ready", "ts_iso": "2026-07-18T15:25:59.726+00:00"},
+    {"name": "valid_save", "ts_iso": "2026-07-18T15:27:18.342+00:00"},
+    {"name": "sim_generated", "ts_iso": "2026-07-18T15:29:22.171+00:00"}
+  ],
+  "dialogue_turns": 3,
+  "tokens": {"prompt": 0, "completion": 0, "reasoning": 0, "total": 0},
+  "cost_usd_estimate": 0.0,
+  "model_id": "6a5b9aded9507bd82351438a",
+  "chat_id": "6a5b9aded9507bd82351438b",
+  "sim_id": "6a5b9babd9507bd82351438e",
+  "screenshots_dir": "screenshots/",
+  "outcome": "gave_up",
+  "notes": "PRE-U8 attempt (D26), engine e5f23a1 (U6+U6b+U7). TURN-1 DRAFT SCORED 15/16 - threshold passed with ZERO refinements; U7 LIVE-VERIFIED: the LLM authored collision_mode=block AND termination {population,eq,0,visitor} unprompted, walls-only geometry (no floor-shape jam), remaining+evacuated tracking (line chart correct; evacuated_monitor mislabeled population source noted). Door: 3 cells = 1.5 m vs 1.2 m (grid quantization at the LLM's 0.5 m/cell choice) -> item 1 = 1. Sim exp-A-evac-attempt-4 (seed 424604, steps 300) generated ready; run 1 finished max_steps 300 steps / 53.7 s active: agents flocked to the door (all 100 at x>=26 by step 100 - crowd formed) but ZERO evacuations. Root causes (both pre-U8 engine gaps, found by code inspection): (1) fill was visual-only - every non-line shape solid, so the exit_door rect sealed its own doorway; refinements 1-2 both had the LLM set fill=false expecting an opening (no-op); (2) the removal rule {position,in,exit_door} was a SILENT ALWAYS-FALSE no-op (evalPosition only implemented in_range on raw coords) and completeness validation missed it - the same pattern authored in attempt 3. No chat-reachable fix existed -> D24 -> U8 (unfilled shapes passable; position in/not_in shape implemented; unsupported position forms block readiness; schema doc teaches the door pattern), core 0e69b09. valid_save = API-confirmed simulation_ready draft (no UI Save - it would strip termination, known front footgun). Tokens unknown (not persisted per message). Clean battery = attempts 5-9 on engine 0e69b09."
+}

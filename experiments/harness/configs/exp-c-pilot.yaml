@@ -1,0 +1,25 @@
+# EXP-C pilot — 3 reps, gen seeds 11-13 (33-sfpe-protocol.md §5.1).
+experiment: exp-C-pilot
+scenario: evacuation
+protocol_doc: experiments/30-evacuation/33-sfpe-protocol.md
+base_sim_id: "6a5bbc7dc44d001ef3abff3a"
+model_id: "6a5bb24f06d0910a77424b0c"
+n_reps: 3
+seed_base: 10
+seed_list: [11, 12, 13]
+rep_mode: duplicate
+regenerate_per_rep: true
+run:
+  llm_execution_target: null
+  step_delay_ms: 1
+concurrency: 3
+poll:
+  interval_s: 2
+  timeout_s: null
+  llm_factor: 10
+collect:
+  export_format: csv
+  series: []
+  statistics: true
+  token_usage: false
+output_dir: results/exp-c/pilot

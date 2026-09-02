@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "attempt_id": "exp-a-evac-attempt-8",
+  "scenario": "evacuation",
+  "stages": [
+    {"name": "prompt_sent", "ts_iso": "2026-07-18T16:15:17.901+00:00"},
+    {"name": "draft_ready", "ts_iso": "2026-07-18T16:15:59.074+00:00"},
+    {"name": "valid_save", "ts_iso": "2026-07-18T16:16:30.202+00:00"},
+    {"name": "sim_generated", "ts_iso": "2026-07-18T16:17:45.610+00:00"},
+    {"name": "smoke_run_done", "ts_iso": "2026-07-18T16:19:10.329+00:00"}
+  ],
+  "dialogue_turns": 1,
+  "tokens": {"prompt": 0, "completion": 0, "reasoning": 0, "total": 0},
+  "cost_usd_estimate": 0.0,
+  "model_id": "6a5ba69c35e9bbebcf40a1e4",
+  "chat_id": "6a5ba69c35e9bbebcf40a1e5",
+  "sim_id": "6a5ba71135e9bbebcf40a1e8",
+  "screenshots_dir": "screenshots/",
+  "outcome": "success",
+  "notes": "CLEAN BATTERY attempt #4 of 5, engine 0e69b09. Turn-1 draft (~41 s): 15/16, zero refinements - standard pattern (block, termination population==0, fill:false door 4 cells = 2 m -> item 1 = 1, position-in removal, population + agents_removed monitors + line chart). Smoke (sim exp-A-evac-attempt-8, seed 424608, 300 steps, max_steps): movement + removals confirmed; slow drain 24/100 evacuated, 76 wedged at end (same regime as attempts 6-7). Tokens unknown (not persisted per message)."
+}

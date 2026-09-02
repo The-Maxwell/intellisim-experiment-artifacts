@@ -1,0 +1,33 @@
+[
+  {
+    "id": "6a60ffe2ff82d466bfb898c6",
+    "chat_id": "6a60ffe2ff82d466bfb898c5",
+    "role": "user",
+    "content": "Create an agent-based model of a forest fire on a square grid.\n\nThe forest is a 101 x 101 grid of cells. Each cell may contain a tree.\nAbout 60% of the cells contain a tree (this density is a parameter I will\nvary later). Trees do not move.\n\nAt the very start, every tree along the left edge of the forest catches\nfire. Fire then spreads from a burning tree to the unburned trees\nimmediately next to it - the four trees directly up, down, left and right\n(not diagonally). A tree that is on fire burns for one step and then\nbecomes burned-out (ash); a burned-out tree cannot catch fire again and\ncannot spread fire.\n\nThe simulation should stop automatically when there are no burning trees\nleft. I want to be able to read off, at the end, the fraction of trees\nthat burned and whether the fire reached the right edge of the forest.",
+    "created_at": "2026-07-22T17:37:38.652Z",
+    "created_by": "dev.user"
+  },
+  {
+    "id": "6a60ffeeff82d466bfb8ec39",
+    "chat_id": "6a60ffe2ff82d466bfb898c5",
+    "role": "assistant",
+    "content": "Created a forest fire model with tree agents on a 101x101 grid, fire spreading to adjacent trees, automatic stopping when no trees are burning, and key output widgets for burn fraction and right-edge reach.",
+    "raw": "{\"display_message\":\"Created a forest fire model with tree agents on a 101x101 grid, fire spreading to adjacent trees, automatic stopping when no trees are burning, and key output widgets for burn fraction and right-edge reach.\",\"model\":{\"description\":\"Forest fire on a 101x101 grid. 60% density of trees. Fire started along the left edge, spreads orthogonally. Burned trees don't reignite. Stops when no trees burning. Outputs: burned fraction, right edge reach.\",\"is_spatial\":true,\"agents\":[{\"uid\":\"tree\",\"name\":\"Tree\",\"description\":\"A tree occupies a cell; may be unburned, burning, or burned out (ash).\",\"type\":\"agent\",\"move_type\":\"static\",\"properties\":[{\"uid\":\"state\",\"name\":\"State\",\"type\":\"enum\",\"allowed_values\":[\"unburned\",\"burning\",\"burned\"],\"default_value\":\"unburned\",\"description\":\"Tree state: unburned, burning, or burned out.\"},{\"uid\":\"edge\",\"name\":\"At Right Edge\",\"type\":\"boolean\",\"default_value\":false,\"description\":\"True if tree is at the right edge of the forest.\"}],\"states\":[\"unburned\",\"burning\",\"burned\"],\"initialization\":{\"population_count\":6121,\"count_mode\":\"fixed\",\"placement\":{\"type\":\"random\"}}}],\"environment\":{\"width\":101,\"height\":101,\"torus\":false,\"collision_mode\":\"none\",\"global_properties\":[{\"uid\":\"tree_density\",\"name\":\"Tree Density\",\"type\":\"number\",\"default_value\":0.6,\"min_value\":0,\"max_value\":1,\"description\":\"Fraction of cells occupied by a tree (editable parameter).\"}]},\"rules\":[{\"id\":\"ignite_left_edge_trees\",\"name\":\"Ignite left edge trees at start\",\"priority\":1,\"applies_to\":[\"tree\"],\"conditions\":[{\"type\":\"step\",\"operator\":\"eq\",\"value\":0},{\"type\":\"position\",\"operator\":\"eq\",\"value\":{\"x\":0}}],\"actions\":[{\"type\":\"set_property\",\"property_uid\":\"state\",\"value\":\"burning\",\"modifier\":\"set\"}],\"execute_once\":true},{\"id\":\"spread_fire\",\"name\":\"Spread fire to orthogonal neighbors\",\"priority\":2,\"applies_to\":[\"tree\"],\"conditions\":[{\"type\":\"property\",\"property_uid\":\"state\",\"operator\":\"eq\",\"value\":\"burning\"}],\"actions\":[{\"type\":\"custom\",\"parameters\":{\"action\":\"ignite_neighbors\"}}]},{\"id\":\"burning_becomes_burned\",\"name\":\"Burning tree becomes burned out (ash)\",\"priority\":3,\"applies_to\":[\"tree\"],\"conditions\":[{\"type\":\"property\",\"property_uid\":\"state\",\"operator\":\"eq\",\"value\":\"burning\"}],\"actions\":[{\"type\":\"set_property\",\"property_uid\":\"state\",\"value\":\"burned\",\"modifier\":\"set\"}]}],\"termination\":{\"type\":\"population\",\"target_uid\":\"tree\",\"operator\":\"eq\",\"value\":0,\"sub_conditions\":[{\"type\":\"property\",\"property_uid\":\"state\",\"operator\":\"eq\",\"value\":\"burning\"}]},\"widgets\":[{\"id\":\"burn_fraction_monitor\",\"type\":\"monitor\",\"title\":\"Fraction of Trees Burned\",\"source\":{\"type\":\"agent_property\",\"property_uid\":\"state\",\"agent_uids\":[\"tree\"],\"aggregation\":\"count\"},\"series\":[{\"label\":\"Fraction Burned\",\"color\":\"#c0392b\",\"source\":{\"type\":\"agent_property\",\"property_uid\":\"state\",\"agent_uids\":[\"tree\"],\"aggregation\":\"count\"}}],\"position\":{\"x\":0,\"y\":0,\"w\":6,\"h\":2}},{\"id\":\"right_edge_burned_monitor\",\"type\":\"monitor\",\"title\":\"Fire Reached Right Edge\",\"source\":{\"type\":\"agent_property\",\"property_uid\":\"state\",\"agent_uids\":[\"tree\"],\"aggregation\":\"count\"},\"series\":[{\"label\":\"Right Edge Burned\",\"color\":\"#2980b9\",\"source\":{\"type\":\"agent_property\",\"property_uid\":\"state\",\"agent_uids\":[\"tree\"],\"aggregation\":\"count\"}}],\"position\":{\"x\":0,\"y\":2,\"w\":6,\"h\":2}},{\"id\":\"tree_table\",\"type\":\"agent_table\",\"title\":\"Tree States\",\"source\":{\"type\":\"agent_property\",\"agent_uids\":[\"tree\"]},\"columns\":[\"state\",\"edge\"],\"position\":{\"x\":6,\"y\":0,\"w\":6,\"h\":4}}]}}",
+    "llm_target": {
+      "provider_uid": "openai",
+      "model_uid": "gpt-4.1"
+    },
+    "usage": {
+      "provider_uid": "openai",
+      "model_uid": "gpt-4.1-2025-04-14",
+      "prompt_tokens": 2818,
+      "completion_tokens": 885,
+      "reasoning_tokens": 0,
+      "total_tokens": 3703,
+      "calls": 1,
+      "latency_ms": 11733
+    },
+    "created_at": "2026-07-22T17:37:50.404Z",
+    "created_by": "llm:openai"
+  }
+]

@@ -1,0 +1,8 @@
+$ <NETLOGO_HOME>\netlogo-headless.bat --model results\exp-g\netlogo\epiDEM-50.nlogox --setup-file harness\netlogo-experiments\exp-g-epidem.xml --experiment exp-g-epidem --table results\exp-g\netlogo\sweep\raw\behaviorspace.csv --threads 4
+
+--- stdout ---
+JAVA_HOME not defined, using java on PATH.
+If you encounter errors, set JAVA_HOME or update your PATH to include java.exe.
+
+--- stderr ---
+

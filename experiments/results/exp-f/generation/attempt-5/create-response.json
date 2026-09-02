@@ -1,0 +1,75 @@
+{
+  "id": "6a61003aff82d466bfbbb9e6",
+  "chat_id": "6a61003aff82d466bfbbb9e7",
+  "model": {
+    "name": "exp-F-fire-attempt-5",
+    "description": "EXP-F Part 1 generation attempt 5 (verbatim prompt, gpt-4.1, D33 API-timed)",
+    "is_spatial": true,
+    "spatial_cell_size": 0,
+    "llm_config": {
+      "target": {
+        "provider_uid": "",
+        "model_uid": ""
+      }
+    },
+    "simulation_config": {
+      "update_mode": "sequential",
+      "llm_simulation_generation_config": {
+        "target": {
+          "provider_uid": "",
+          "model_uid": ""
+        }
+      },
+      "llm_simulation_execution_config": {
+        "target": {
+          "provider_uid": "",
+          "model_uid": ""
+        },
+        "perception_radius": 0,
+        "interaction_radius": 0,
+        "memory_size": 0,
+        "parallel_workers": 0,
+        "retry_timeout_ms": 0,
+        "max_retries": 0,
+        "stream_batch_size": 0,
+        "default_strategy": {
+          "type": "",
+          "batch_size": 0,
+          "use_for_movement": false,
+          "use_for_interaction": false,
+          "use_for_properties": false,
+          "use_for_decisions": false,
+          "decision_frequency": 0,
+          "archetype_mode": "distribution"
+        }
+      }
+    },
+    "agents": null,
+    "rules": null,
+    "interactions": null,
+    "events": null,
+    "images": null
+  },
+  "validation": {
+    "errors": [
+      {
+        "path": "agents",
+        "code": "no_agents",
+        "message": "model has no agents",
+        "severity": "error"
+      },
+      {
+        "path": "environment",
+        "code": "env_dims",
+        "message": "spatial model needs environment width & height > 0",
+        "severity": "error"
+      }
+    ],
+    "warnings": null,
+    "simulation_ready": false
+  },
+  "created_at": "2026-07-22T17:39:06.2971445Z",
+  "updated_at": "2026-07-22T17:39:06.2971445Z",
+  "created_by": "dev.user",
+  "updated_by": "dev.user"
+}

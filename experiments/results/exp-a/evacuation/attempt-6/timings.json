@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "attempt_id": "exp-a-evac-attempt-6",
+  "scenario": "evacuation",
+  "stages": [
+    {"name": "prompt_sent", "ts_iso": "2026-07-18T16:00:54.239+00:00"},
+    {"name": "draft_ready", "ts_iso": "2026-07-18T16:01:34.587+00:00"},
+    {"name": "valid_save", "ts_iso": "2026-07-18T16:02:09.824+00:00"},
+    {"name": "sim_generated", "ts_iso": "2026-07-18T16:03:15.998+00:00"},
+    {"name": "smoke_run_done", "ts_iso": "2026-07-18T16:05:46.784+00:00"}
+  ],
+  "dialogue_turns": 1,
+  "tokens": {"prompt": 0, "completion": 0, "reasoning": 0, "total": 0},
+  "cost_usd_estimate": 0.0,
+  "model_id": "6a5ba33f35e9bbebcf3fd8af",
+  "chat_id": "6a5ba33f35e9bbebcf3fd8b0",
+  "sim_id": "6a5ba3a935e9bbebcf3fd8b3",
+  "screenshots_dir": "screenshots/",
+  "outcome": "success",
+  "notes": "CLEAN BATTERY attempt #2 of 5, engine 0e69b09. Turn-1 draft (~40 s): 15/16 - identical successful pattern to attempt 5 (collision block, termination population==0, fill:false door, position-in removal rule, correct Inside/Left line chart) but door 8 cells = 4 m (over-wide -> item 1 = 1); only 1 widget (line chart covers both counts -> item 8 = 2). ZERO refinements - threshold met turn 1. Smoke (sim exp-A-evac-attempt-6, seed 424606, 300 steps, max_steps): movement + removals confirmed; SLOW drain - 25/100 evacuated over 300 steps (4 spawned-in-door removed at step 0, then ~1 per 12 steps), 75 wall/crowd-wedged at end vs attempt 5's 91-in-12-steps - large between-attempt behavioral variance under identical prompts (LLM nondeterminism in geometry/rule details), the exact spread EXP-A exists to measure; drain-rate/wedging goes to the Phase-2 calibration item (U5 best_effort). smoke_run_done stamped at run-finished observation (run finished ~16:05:07, stamp 16:05:46 incl. verification lag). Tokens unknown (per-message usage not persisted)."
+}

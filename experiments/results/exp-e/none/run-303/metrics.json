@@ -1,0 +1,19 @@
+{
+ "sim_id": "6a6384064ccaa6983ac850b6",
+ "seed": 303,
+ "condition": "none",
+ "status": "finished",
+ "termination_reason": "condition_met",
+ "steps": 46,
+ "D_T": 9,
+ "active_duration_ms": 2176,
+ "api_calls_total": 0,
+ "api_calls_decision": null,
+ "prompt_tokens": 0,
+ "completion_tokens": 0,
+ "reasoning_tokens": 0,
+ "total_tokens": 0,
+ "logical_consultations_pred": 0,
+ "decision_events_measured": 0,
+ "label_counts": {}
+}

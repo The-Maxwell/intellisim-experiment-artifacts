@@ -1,0 +1,1139 @@
+{
+  "id": "6a70f516b89eb8c667ff39e8",
+  "name": "exp-B10-v2-rep9",
+  "description": "EXP-B v2 ensemble base (exp-B10-v2-exits-base, D50)",
+  "model_id": "6a70f418b89eb8c667f91008",
+  "seed": 2009,
+  "steps": 600,
+  "termination": {
+    "type": "population",
+    "operator": "eq",
+    "value": 0
+  },
+  "agents": [
+    {
+      "id": 24,
+      "agent_uid": "person_a",
+      "name": "Person -> Exit A #1",
+      "position": {
+        "x": 11,
+        "y": 12
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false
+      },
+      "state": ""
+    },
+    {
+      "id": 25,
+      "agent_uid": "person_a",
+      "name": "Person -> Exit A #2",
+      "position": {
+        "x": 27,
+        "y": 18
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false
+      },
+      "state": ""
+    },
+    {
+      "id": 26,
+      "agent_uid": "person_a",
+      "name": "Person -> Exit A #3",
+      "position": {
+        "x": 50,
+        "y": 17
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false
+      },
+      "state": ""
+    },
+    {
+      "id": 27,
+      "agent_uid": "person_a",
+      "name": "Person -> Exit A #4",
+      "position": {
+        "x": 10,
+        "y": 12
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false
+      },
+      "state": ""
+    },
+    {
+      "id": 28,
+      "agent_uid": "person_a",
+      "name": "Person -> Exit A #5",
+      "position": {
+        "x": 26,
+        "y": 21
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false
+      },
+      "state": ""
+    },
+    {
+      "id": 29,
+      "agent_uid": "person_a",
+      "name": "Person -> Exit A #6",
+      "position": {
+        "x": 31,
+        "y": 9
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false
+      },
+      "state": ""
+    },
+    {
+      "id": 30,
+      "agent_uid": "person_a",
+      "name": "Person -> Exit A #7",
+      "position": {
+        "x": 35,
+        "y": 12
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false
+      },
+      "state": ""
+    },
+    {
+      "id": 31,
+      "agent_uid": "person_a",
+      "name": "Person -> Exit A #8",
+      "position": {
+        "x": 43,
+        "y": 20
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false
+      },
+      "state": ""
+    },
+    {
+      "id": 32,
+      "agent_uid": "person_a",
+      "name": "Person -> Exit A #9",
+      "position": {
+        "x": 50,
+        "y": 19
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false
+      },
+      "state": ""
+    },
+    {
+      "id": 33,
+      "agent_uid": "person_a",
+      "name": "Person -> Exit A #10",
+      "position": {
+        "x": 43,
+        "y": 23
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false
+      },
+      "state": ""
+    },
+    {
+      "id": 34,
+      "agent_uid": "person_a",
+      "name": "Person -> Exit A #11",
+      "position": {
+        "x": 23,
+        "y": 11
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false
+      },
+      "state": ""
+    },
+    {
+      "id": 35,
+      "agent_uid": "person_a",
+      "name": "Person -> Exit A #12",
+      "position": {
+        "x": 24,
+        "y": 14
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false
+      },
+      "state": ""
+    },
+    {
+      "id": 36,
+      "agent_uid": "person_b",
+      "name": "Person -> Exit B #1",
+      "position": {
+        "x": 6,
+        "y": 10
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false
+      },
+      "state": ""
+    },
+    {
+      "id": 37,
+      "agent_uid": "person_b",
+      "name": "Person -> Exit B #2",
+      "position": {
+        "x": 1,
+        "y": 10
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false
+      },
+      "state": ""
+    },
+    {
+      "id": 38,
+      "agent_uid": "person_b",
+      "name": "Person -> Exit B #3",
+      "position": {
+        "x": 30,
+        "y": 6
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false
+      },
+      "state": ""
+    },
+    {
+      "id": 39,
+      "agent_uid": "person_b",
+      "name": "Person -> Exit B #4",
+      "position": {
+        "x": 27,
+        "y": 12
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false
+      },
+      "state": ""
+    },
+    {
+      "id": 40,
+      "agent_uid": "person_b",
+      "name": "Person -> Exit B #5",
+      "position": {
+        "x": 47,
+        "y": 16
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false
+      },
+      "state": ""
+    },
+    {
+      "id": 41,
+      "agent_uid": "person_b",
+      "name": "Person -> Exit B #6",
+      "position": {
+        "x": 44,
+        "y": 14
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false
+      },
+      "state": ""
+    },
+    {
+      "id": 42,
+      "agent_uid": "person_b",
+      "name": "Person -> Exit B #7",
+      "position": {
+        "x": 8,
+        "y": 14
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false
+      },
+      "state": ""
+    },
+    {
+      "id": 43,
+      "agent_uid": "person_b",
+      "name": "Person -> Exit B #8",
+      "position": {
+        "x": 13,
+        "y": 24
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false
+      },
+      "state": ""
+    },
+    {
+      "id": 44,
+      "agent_uid": "person_b",
+      "name": "Person -> Exit B #9",
+      "position": {
+        "x": 19,
+        "y": 21
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false
+      },
+      "state": ""
+    },
+    {
+      "id": 45,
+      "agent_uid": "person_b",
+      "name": "Person -> Exit B #10",
+      "position": {
+        "x": 26,
+        "y": 19
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false
+      },
+      "state": ""
+    },
+    {
+      "id": 46,
+      "agent_uid": "person_b",
+      "name": "Person -> Exit B #11",
+      "position": {
+        "x": 6,
+        "y": 1
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false
+      },
+      "state": ""
+    }
+  ],
+  "environment": {
+    "width": 52,
+    "height": 27,
+    "torus": false,
+    "collision_mode": "block",
+    "collision_config": {
+      "max_iterations": 4
+    },
+    "global_properties": {
+      "congestion.speed_density.jam_density": 0.55,
+      "congestion.speed_density.min_speed_factor": 0.5,
+      "congestion.speed_density.onset_density": 0.086,
+      "congestion.speed_density.radius": 2,
+      "evacuated_count": 0
+    },
+    "shapes": [
+      {
+        "id": 1,
+        "shape_uid": "wall_north",
+        "name": "North wall",
+        "type": "rectangle",
+        "layer": 1,
+        "visible": true,
+        "properties": {
+          "color": "#555555"
+        },
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 52,
+        "height": 1,
+        "fill": true,
+        "stroke": false
+      },
+      {
+        "id": 2,
+        "shape_uid": "wall_south",
+        "name": "South wall",
+        "type": "rectangle",
+        "layer": 1,
+        "visible": true,
+        "properties": {
+          "color": "#555555"
+        },
+        "position": {
+          "x": 0,
+          "y": 26
+        },
+        "width": 52,
+        "height": 1,
+        "fill": true,
+        "stroke": false
+      },
+      {
+        "id": 3,
+        "shape_uid": "wall_west_upper",
+        "name": "West wall upper",
+        "type": "rectangle",
+        "layer": 1,
+        "visible": true,
+        "properties": {
+          "color": "#555555"
+        },
+        "position": {
+          "x": 0,
+          "y": 1
+        },
+        "width": 1,
+        "height": 11,
+        "fill": true,
+        "stroke": false
+      },
+      {
+        "id": 4,
+        "shape_uid": "wall_west_lower",
+        "name": "West wall lower",
+        "type": "rectangle",
+        "layer": 1,
+        "visible": true,
+        "properties": {
+          "color": "#555555"
+        },
+        "position": {
+          "x": 0,
+          "y": 15
+        },
+        "width": 1,
+        "height": 11,
+        "fill": true,
+        "stroke": false
+      },
+      {
+        "id": 5,
+        "shape_uid": "wall_east_upper",
+        "name": "East wall upper",
+        "type": "rectangle",
+        "layer": 1,
+        "visible": true,
+        "properties": {
+          "color": "#555555"
+        },
+        "position": {
+          "x": 51,
+          "y": 1
+        },
+        "width": 1,
+        "height": 11,
+        "fill": true,
+        "stroke": false
+      },
+      {
+        "id": 6,
+        "shape_uid": "wall_east_lower",
+        "name": "East wall lower",
+        "type": "rectangle",
+        "layer": 1,
+        "visible": true,
+        "properties": {
+          "color": "#555555"
+        },
+        "position": {
+          "x": 51,
+          "y": 15
+        },
+        "width": 1,
+        "height": 11,
+        "fill": true,
+        "stroke": false
+      },
+      {
+        "id": 7,
+        "shape_uid": "exit_a",
+        "name": "Exit A (west)",
+        "type": "rectangle",
+        "layer": 1,
+        "visible": true,
+        "properties": {
+          "color": "#33cc33"
+        },
+        "position": {
+          "x": 0,
+          "y": 12
+        },
+        "width": 1,
+        "height": 3,
+        "fill": false,
+        "stroke": true
+      },
+      {
+        "id": 8,
+        "shape_uid": "exit_b",
+        "name": "Exit B (east)",
+        "type": "rectangle",
+        "layer": 1,
+        "visible": true,
+        "properties": {
+          "color": "#3366cc"
+        },
+        "position": {
+          "x": 51,
+          "y": 12
+        },
+        "width": 1,
+        "height": 3,
+        "fill": false,
+        "stroke": true
+      },
+      {
+        "id": 9,
+        "shape_uid": "interior",
+        "name": "Interior region",
+        "type": "rectangle",
+        "layer": 1,
+        "visible": false,
+        "properties": {
+          "color": "#eeeeee"
+        },
+        "position": {
+          "x": 1,
+          "y": 1
+        },
+        "width": 50,
+        "height": 25,
+        "fill": false,
+        "stroke": true
+      }
+    ]
+  },
+  "widgets": [
+    {
+      "id": "people_remaining_monitor",
+      "type": "monitor",
+      "title": "People Remaining in Hall",
+      "source": {
+        "type": "population",
+        "agent_uids": [
+          "person_a",
+          "person_b"
+        ]
+      },
+      "position": {
+        "x": 0,
+        "y": 0,
+        "w": 6,
+        "h": 2
+      }
+    },
+    {
+      "id": "people_evacuated_monitor",
+      "type": "monitor",
+      "title": "People Evacuated",
+      "source": {
+        "type": "global_property",
+        "property_uid": "evacuated_count"
+      },
+      "position": {
+        "x": 0,
+        "y": 2,
+        "w": 6,
+        "h": 2
+      }
+    },
+    {
+      "id": "evacuation_time_series",
+      "type": "line_chart",
+      "title": "Evacuation Progress Over Time",
+      "series": [
+        {
+          "label": "People Remaining",
+          "color": "#3366cc",
+          "source": {
+            "type": "population",
+            "agent_uids": [
+              "person_a",
+              "person_b"
+            ]
+          }
+        },
+        {
+          "label": "People Evacuated",
+          "color": "#dc3912",
+          "source": {
+            "type": "global_property",
+            "property_uid": "evacuated_count"
+          }
+        }
+      ],
+      "position": {
+        "x": 6,
+        "y": 0,
+        "w": 10,
+        "h": 5
+      }
+    }
+  ],
+  "status": "finished",
+  "status_text": "finished",
+  "status_history": [
+    {
+      "status": "ready",
+      "at": "2026-08-03T20:07:50.776Z",
+      "by": "dev.user"
+    },
+    {
+      "status": "generating",
+      "at": "2026-08-03T20:07:50.831Z",
+      "by": "dev.user"
+    },
+    {
+      "status": "ready",
+      "at": "2026-08-03T20:07:50.834Z",
+      "by": "system"
+    },
+    {
+      "status": "running",
+      "at": "2026-08-03T20:07:50.841Z",
+      "by": "system"
+    },
+    {
+      "status": "finished",
+      "at": "2026-08-03T20:07:56.893Z",
+      "by": "system"
+    }
+  ],
+  "generation_runs": [
+    {
+      "seq": 1,
+      "seed": 2009,
+      "scope": {
+        "kind": "full"
+      },
+      "status": "completed",
+      "started_at": "2026-08-03T20:07:50.831Z",
+      "finished_at": "2026-08-03T20:07:50.834Z",
+      "requests": 0
+    }
+  ],
+  "token_usage": {
+    "total": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "reasoning_tokens": 0,
+      "total_tokens": 0,
+      "calls": 0,
+      "latency_ms": 0
+    }
+  },
+  "execution_runs": [
+    {
+      "seq": 1,
+      "started_at": "2026-08-03T20:07:50.841Z",
+      "finished_at": "2026-08-03T20:07:56.893Z",
+      "steps_completed": 600,
+      "status": "finished",
+      "active_duration_ms": 6051,
+      "termination_reason": "max_steps"
+    }
+  ],
+  "statistics": {
+    "steps_completed": 600,
+    "total_agents": 2,
+    "population": [
+      {
+        "agent_uid": "person_a",
+        "current": 1,
+        "peak": 12,
+        "min": 1,
+        "spawned": 0,
+        "removed": 11
+      },
+      {
+        "agent_uid": "person_b",
+        "current": 1,
+        "peak": 11,
+        "min": 1,
+        "spawned": 0,
+        "removed": 10
+      }
+    ],
+    "agents_spawned": 0,
+    "agents_removed": 21,
+    "interactions": 0,
+    "events": 0,
+    "rule_executions": 1890,
+    "movement_distance": 691.0071426749373,
+    "by_rule": [
+      {
+        "rule_id": "remove_person_a",
+        "executions": 11
+      },
+      {
+        "rule_id": "remove_person_b",
+        "executions": 10
+      },
+      {
+        "rule_id": "walk_person_a",
+        "executions": 948
+      },
+      {
+        "rule_id": "walk_person_b",
+        "executions": 921
+      }
+    ]
+  },
+  "current_step": 600,
+  "created_at": "2026-08-03T20:07:50.776Z",
+  "created_by": "dev.user",
+  "updated_at": "2026-08-03T20:07:56.893Z",
+  "updated_by": "dev.user",
+  "started_at": "2026-08-03T20:07:50.841Z",
+  "finished_at": "2026-08-03T20:07:56.893Z",
+  "model_snapshot": {
+    "name": "exp-B10-v2-exits",
+    "description": "EXP-B Test 10 / V6 assigned exits (30-model-spec.md \u00a78): hall 50x25 interior (20x10 m) @ 0.4 m/cell with two 3-cell exits (west wall = Exit A, east wall = Exit B); 23 persons in two archetypes: 12 assigned to A, 11 to B; per-archetype targets + removal. Derived from exp-evac-V2-reference (D27). | EXP-B v2 (D50): U10 speed-density globals (SFPE parameterization), collision defaults pinned.",
+    "is_spatial": true,
+    "agents": [
+      {
+        "uid": "person_a",
+        "name": "Person -> Exit A",
+        "type": "agent",
+        "move_type": "movable",
+        "properties": [
+          {
+            "uid": "has_exited",
+            "name": "Has exited",
+            "type": "boolean",
+            "description": "True if the visitor has exited through the door.",
+            "default_value": false,
+            "immutable": false
+          },
+          {
+            "uid": "color",
+            "name": "color",
+            "type": "color",
+            "default_value": "#8B5CF6",
+            "immutable": false
+          }
+        ],
+        "initialization": {
+          "population_count": 12,
+          "count_mode": "fixed",
+          "placement": {
+            "type": "at_shape",
+            "shape_uid": "interior"
+          }
+        },
+        "footprint": {
+          "kind": "circle",
+          "radius": 0.5
+        }
+      },
+      {
+        "uid": "person_b",
+        "name": "Person -> Exit B",
+        "type": "agent",
+        "move_type": "movable",
+        "properties": [
+          {
+            "uid": "has_exited",
+            "name": "Has exited",
+            "type": "boolean",
+            "description": "True if the visitor has exited through the door.",
+            "default_value": false,
+            "immutable": false
+          },
+          {
+            "uid": "color",
+            "name": "color",
+            "type": "color",
+            "default_value": "#8B5CF6",
+            "immutable": false
+          }
+        ],
+        "initialization": {
+          "population_count": 11,
+          "count_mode": "fixed",
+          "placement": {
+            "type": "at_shape",
+            "shape_uid": "interior"
+          }
+        },
+        "footprint": {
+          "kind": "circle",
+          "radius": 0.5
+        }
+      }
+    ],
+    "environment": {
+      "uid": "environment",
+      "width": 52,
+      "height": 27,
+      "torus": false,
+      "collision_mode": "block",
+      "global_properties": [
+        {
+          "uid": "evacuated_count",
+          "name": "Evacuated Count",
+          "type": "number",
+          "description": "Total number of visitors who have exited.",
+          "default_value": 0,
+          "immutable": false
+        },
+        {
+          "uid": "congestion.speed_density.radius",
+          "name": "congestion.speed_density.radius",
+          "type": "number",
+          "description": "U10 density kernel radius (cells)",
+          "default_value": 2,
+          "immutable": true
+        },
+        {
+          "uid": "congestion.speed_density.onset_density",
+          "name": "congestion.speed_density.onset_density",
+          "type": "number",
+          "description": "U10 onset density (agents/cell^2; SFPE 0.54 P/m^2)",
+          "default_value": 0.086,
+          "immutable": true
+        },
+        {
+          "uid": "congestion.speed_density.jam_density",
+          "name": "congestion.speed_density.jam_density",
+          "type": "number",
+          "description": "U10 jam density (agents/cell^2; SFPE ~3.44 P/m^2)",
+          "default_value": 0.55,
+          "immutable": true
+        },
+        {
+          "uid": "congestion.speed_density.min_speed_factor",
+          "name": "congestion.speed_density.min_speed_factor",
+          "type": "number",
+          "description": "U10 speed-factor floor (anti-deadlock, D30)",
+          "default_value": 0.5,
+          "immutable": true
+        }
+      ],
+      "shapes": [
+        {
+          "uid": "wall_north",
+          "name": "North wall",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "Color",
+              "type": "color",
+              "default_value": "#555555",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 0,
+              "y": 0
+            },
+            "width": {
+              "value": 52
+            },
+            "height": {
+              "value": 1
+            },
+            "fill": true,
+            "stroke": false
+          }
+        },
+        {
+          "uid": "wall_south",
+          "name": "South wall",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "Color",
+              "type": "color",
+              "default_value": "#555555",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 0,
+              "y": 26
+            },
+            "width": {
+              "value": 52
+            },
+            "height": {
+              "value": 1
+            },
+            "fill": true,
+            "stroke": false
+          }
+        },
+        {
+          "uid": "wall_west_upper",
+          "name": "West wall upper",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "Color",
+              "type": "color",
+              "default_value": "#555555",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 0,
+              "y": 1
+            },
+            "width": {
+              "value": 1
+            },
+            "height": {
+              "value": 11
+            },
+            "fill": true,
+            "stroke": false
+          }
+        },
+        {
+          "uid": "wall_west_lower",
+          "name": "West wall lower",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "Color",
+              "type": "color",
+              "default_value": "#555555",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 0,
+              "y": 15
+            },
+            "width": {
+              "value": 1
+            },
+            "height": {
+              "value": 11
+            },
+            "fill": true,
+            "stroke": false
+          }
+        },
+        {
+          "uid": "wall_east_upper",
+          "name": "East wall upper",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "Color",
+              "type": "color",
+              "default_value": "#555555",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 51,
+              "y": 1
+            },
+            "width": {
+              "value": 1
+            },
+            "height": {
+              "value": 11
+            },
+            "fill": true,
+            "stroke": false
+          }
+        },
+        {
+          "uid": "wall_east_lower",
+          "name": "East wall lower",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "Color",
+              "type": "color",
+              "default_value": "#555555",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 51,
+              "y": 15
+            },
+            "width": {
+              "value": 1
+            },
+            "height": {
+              "value": 11
+            },
+            "fill": true,
+            "stroke": false
+          }
+        },
+        {
+          "uid": "exit_a",
+          "name": "Exit A (west)",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "Color",
+              "type": "color",
+              "default_value": "#33cc33",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 0,
+              "y": 12
+            },
+            "width": {
+              "value": 1
+            },
+            "height": {
+              "value": 3
+            },
+            "fill": false,
+            "stroke": true
+          }
+        },
+        {
+          "uid": "exit_b",
+          "name": "Exit B (east)",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "Color",
+              "type": "color",
+              "default_value": "#3366cc",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 51,
+              "y": 12
+            },
+            "width": {
+              "value": 1
+            },
+            "height": {
+              "value": 3
+            },
+            "fill": false,
+            "stroke": true
+          }
+        },
+        {
+          "uid": "interior",
+          "name": "Interior region",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": false,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "Color",
+              "type": "color",
+              "default_value": "#eeeeee",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 1,
+              "y": 1
+            },
+            "width": {
+              "value": 50
+            },
+            "height": {
+              "value": 25
+            },
+            "fill": false,
+            "stroke": true
+          }
+        }
+      ]
+    }
+  },
+  "validation": {
+    "errors": null,
+    "warnings": null,
+    "start_ready": true
+  }
+}

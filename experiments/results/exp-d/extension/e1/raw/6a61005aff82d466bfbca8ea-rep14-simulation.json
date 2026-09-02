@@ -1,0 +1,4535 @@
+{
+  "id": "6a61005aff82d466bfbca8ea",
+  "name": "exp-D-E1-rep14",
+  "model_id": "6a5fbdf38318dd0f49308d38",
+  "seed": 614,
+  "steps": 2500,
+  "termination": {
+    "type": "population",
+    "operator": "eq",
+    "value": 0
+  },
+  "agents": [
+    {
+      "id": 301,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #1",
+      "position": {
+        "x": 5,
+        "y": 1
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 302,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #2",
+      "position": {
+        "x": 4,
+        "y": 17
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 303,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #3",
+      "position": {
+        "x": 10,
+        "y": 13
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 304,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #4",
+      "position": {
+        "x": 2,
+        "y": 10
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 305,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #5",
+      "position": {
+        "x": 10,
+        "y": 4
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 306,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #6",
+      "position": {
+        "x": 1,
+        "y": 3
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 307,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #7",
+      "position": {
+        "x": 5,
+        "y": 6
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 308,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #8",
+      "position": {
+        "x": 9,
+        "y": 10
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 309,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #9",
+      "position": {
+        "x": 11,
+        "y": 12
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 310,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #10",
+      "position": {
+        "x": 9,
+        "y": 19
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 311,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #11",
+      "position": {
+        "x": 1,
+        "y": 15
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 312,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #12",
+      "position": {
+        "x": 1,
+        "y": 0
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 313,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #13",
+      "position": {
+        "x": 5,
+        "y": 6
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 314,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #14",
+      "position": {
+        "x": 9,
+        "y": 18
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 315,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #15",
+      "position": {
+        "x": 11,
+        "y": 14
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 316,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #16",
+      "position": {
+        "x": 3,
+        "y": 9
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 317,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #17",
+      "position": {
+        "x": 11,
+        "y": 11
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 318,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #18",
+      "position": {
+        "x": 11,
+        "y": 2
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 319,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #19",
+      "position": {
+        "x": 11,
+        "y": 11
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 320,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #20",
+      "position": {
+        "x": 10,
+        "y": 1
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 321,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #21",
+      "position": {
+        "x": 3,
+        "y": 12
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 322,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #22",
+      "position": {
+        "x": 6,
+        "y": 6
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 323,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #23",
+      "position": {
+        "x": 11,
+        "y": 1
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 324,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #24",
+      "position": {
+        "x": 6,
+        "y": 20
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 325,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #25",
+      "position": {
+        "x": 10,
+        "y": 1
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 326,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #26",
+      "position": {
+        "x": 10,
+        "y": 8
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 327,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #27",
+      "position": {
+        "x": 3,
+        "y": 2
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 328,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #28",
+      "position": {
+        "x": 11,
+        "y": 8
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 329,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #29",
+      "position": {
+        "x": 9,
+        "y": 9
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 330,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #30",
+      "position": {
+        "x": 9,
+        "y": 11
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 331,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #31",
+      "position": {
+        "x": 3,
+        "y": 20
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 332,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #32",
+      "position": {
+        "x": 8,
+        "y": 17
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 333,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #33",
+      "position": {
+        "x": 9,
+        "y": 2
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 334,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #34",
+      "position": {
+        "x": 11,
+        "y": 19
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 335,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #35",
+      "position": {
+        "x": 7,
+        "y": 11
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 336,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #36",
+      "position": {
+        "x": 11,
+        "y": 3
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 337,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #37",
+      "position": {
+        "x": 9,
+        "y": 8
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 338,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #38",
+      "position": {
+        "x": 0,
+        "y": 16
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 339,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #39",
+      "position": {
+        "x": 10,
+        "y": 17
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 340,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #40",
+      "position": {
+        "x": 9,
+        "y": 13
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 341,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #41",
+      "position": {
+        "x": 6,
+        "y": 4
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 342,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #42",
+      "position": {
+        "x": 8,
+        "y": 5
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 343,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #43",
+      "position": {
+        "x": 1,
+        "y": 16
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 344,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #44",
+      "position": {
+        "x": 10,
+        "y": 12
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 345,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #45",
+      "position": {
+        "x": 11,
+        "y": 5
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 346,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #46",
+      "position": {
+        "x": 6,
+        "y": 5
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 347,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #47",
+      "position": {
+        "x": 5,
+        "y": 10
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 348,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #48",
+      "position": {
+        "x": 2,
+        "y": 19
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 349,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #49",
+      "position": {
+        "x": 6,
+        "y": 20
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 350,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #50",
+      "position": {
+        "x": 2,
+        "y": 19
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 351,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #51",
+      "position": {
+        "x": 1,
+        "y": 17
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 352,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #52",
+      "position": {
+        "x": 10,
+        "y": 17
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 353,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #53",
+      "position": {
+        "x": 8,
+        "y": 13
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 354,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #54",
+      "position": {
+        "x": 5,
+        "y": 5
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 355,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #55",
+      "position": {
+        "x": 6,
+        "y": 9
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 356,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #56",
+      "position": {
+        "x": 1,
+        "y": 15
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 357,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #57",
+      "position": {
+        "x": 1,
+        "y": 17
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 358,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #58",
+      "position": {
+        "x": 5,
+        "y": 15
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 359,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #59",
+      "position": {
+        "x": 8,
+        "y": 8
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 360,
+      "agent_uid": "pedestrian_fast",
+      "name": "Pedestrian (fast, 1.6 m/s) #60",
+      "position": {
+        "x": 8,
+        "y": 7
+      },
+      "properties": {
+        "color": "#EF4444"
+      },
+      "state": ""
+    },
+    {
+      "id": 361,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #1",
+      "position": {
+        "x": 4,
+        "y": 20
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 362,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #2",
+      "position": {
+        "x": 10,
+        "y": 13
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 363,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #3",
+      "position": {
+        "x": 9,
+        "y": 18
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 364,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #4",
+      "position": {
+        "x": 10,
+        "y": 16
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 365,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #5",
+      "position": {
+        "x": 10,
+        "y": 20
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 366,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #6",
+      "position": {
+        "x": 1,
+        "y": 6
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 367,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #7",
+      "position": {
+        "x": 1,
+        "y": 2
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 368,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #8",
+      "position": {
+        "x": 0,
+        "y": 11
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 369,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #9",
+      "position": {
+        "x": 11,
+        "y": 20
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 370,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #10",
+      "position": {
+        "x": 11,
+        "y": 2
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 371,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #11",
+      "position": {
+        "x": 6,
+        "y": 8
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 372,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #12",
+      "position": {
+        "x": 7,
+        "y": 6
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 373,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #13",
+      "position": {
+        "x": 8,
+        "y": 20
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 374,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #14",
+      "position": {
+        "x": 4,
+        "y": 11
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 375,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #15",
+      "position": {
+        "x": 11,
+        "y": 12
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 376,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #16",
+      "position": {
+        "x": 6,
+        "y": 13
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 377,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #17",
+      "position": {
+        "x": 11,
+        "y": 1
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 378,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #18",
+      "position": {
+        "x": 9,
+        "y": 2
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 379,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #19",
+      "position": {
+        "x": 2,
+        "y": 1
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 380,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #20",
+      "position": {
+        "x": 2,
+        "y": 17
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 381,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #21",
+      "position": {
+        "x": 3,
+        "y": 19
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 382,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #22",
+      "position": {
+        "x": 7,
+        "y": 6
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 383,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #23",
+      "position": {
+        "x": 2,
+        "y": 12
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 384,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #24",
+      "position": {
+        "x": 6,
+        "y": 11
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 385,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #25",
+      "position": {
+        "x": 8,
+        "y": 16
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 386,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #26",
+      "position": {
+        "x": 6,
+        "y": 14
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 387,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #27",
+      "position": {
+        "x": 8,
+        "y": 5
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 388,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #28",
+      "position": {
+        "x": 9,
+        "y": 6
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 389,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #29",
+      "position": {
+        "x": 10,
+        "y": 8
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 390,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #30",
+      "position": {
+        "x": 1,
+        "y": 4
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 391,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #31",
+      "position": {
+        "x": 3,
+        "y": 9
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 392,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #32",
+      "position": {
+        "x": 5,
+        "y": 7
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 393,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #33",
+      "position": {
+        "x": 11,
+        "y": 13
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 394,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #34",
+      "position": {
+        "x": 1,
+        "y": 12
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 395,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #35",
+      "position": {
+        "x": 11,
+        "y": 4
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 396,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #36",
+      "position": {
+        "x": 6,
+        "y": 17
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 397,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #37",
+      "position": {
+        "x": 4,
+        "y": 13
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 398,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #38",
+      "position": {
+        "x": 1,
+        "y": 7
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 399,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #39",
+      "position": {
+        "x": 8,
+        "y": 10
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 400,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #40",
+      "position": {
+        "x": 0,
+        "y": 9
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 401,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #41",
+      "position": {
+        "x": 1,
+        "y": 12
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 402,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #42",
+      "position": {
+        "x": 5,
+        "y": 20
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 403,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #43",
+      "position": {
+        "x": 11,
+        "y": 9
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 404,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #44",
+      "position": {
+        "x": 11,
+        "y": 8
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 405,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #45",
+      "position": {
+        "x": 5,
+        "y": 3
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 406,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #46",
+      "position": {
+        "x": 0,
+        "y": 16
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 407,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #47",
+      "position": {
+        "x": 9,
+        "y": 16
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 408,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #48",
+      "position": {
+        "x": 3,
+        "y": 3
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 409,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #49",
+      "position": {
+        "x": 6,
+        "y": 9
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 410,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #50",
+      "position": {
+        "x": 11,
+        "y": 18
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 411,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #51",
+      "position": {
+        "x": 10,
+        "y": 5
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 412,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #52",
+      "position": {
+        "x": 8,
+        "y": 5
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 413,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #53",
+      "position": {
+        "x": 5,
+        "y": 16
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 414,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #54",
+      "position": {
+        "x": 5,
+        "y": 19
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 415,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #55",
+      "position": {
+        "x": 6,
+        "y": 20
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 416,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #56",
+      "position": {
+        "x": 1,
+        "y": 9
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 417,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #57",
+      "position": {
+        "x": 2,
+        "y": 13
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 418,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #58",
+      "position": {
+        "x": 2,
+        "y": 9
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 419,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #59",
+      "position": {
+        "x": 10,
+        "y": 9
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 420,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #60",
+      "position": {
+        "x": 5,
+        "y": 12
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 421,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #61",
+      "position": {
+        "x": 11,
+        "y": 6
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 422,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #62",
+      "position": {
+        "x": 11,
+        "y": 8
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 423,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #63",
+      "position": {
+        "x": 2,
+        "y": 3
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 424,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #64",
+      "position": {
+        "x": 4,
+        "y": 1
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 425,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #65",
+      "position": {
+        "x": 11,
+        "y": 20
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 426,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #66",
+      "position": {
+        "x": 3,
+        "y": 1
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 427,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #67",
+      "position": {
+        "x": 1,
+        "y": 5
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 428,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #68",
+      "position": {
+        "x": 9,
+        "y": 1
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 429,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #69",
+      "position": {
+        "x": 4,
+        "y": 20
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 430,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #70",
+      "position": {
+        "x": 4,
+        "y": 9
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 431,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #71",
+      "position": {
+        "x": 10,
+        "y": 9
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 432,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #72",
+      "position": {
+        "x": 8,
+        "y": 14
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 433,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #73",
+      "position": {
+        "x": 9,
+        "y": 7
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 434,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #74",
+      "position": {
+        "x": 3,
+        "y": 4
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 435,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #75",
+      "position": {
+        "x": 11,
+        "y": 6
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 436,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #76",
+      "position": {
+        "x": 5,
+        "y": 10
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 437,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #77",
+      "position": {
+        "x": 0,
+        "y": 12
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 438,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #78",
+      "position": {
+        "x": 2,
+        "y": 19
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 439,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #79",
+      "position": {
+        "x": 11,
+        "y": 6
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 440,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #80",
+      "position": {
+        "x": 6,
+        "y": 8
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 441,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #81",
+      "position": {
+        "x": 10,
+        "y": 4
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 442,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #82",
+      "position": {
+        "x": 2,
+        "y": 11
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 443,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #83",
+      "position": {
+        "x": 7,
+        "y": 10
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 444,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #84",
+      "position": {
+        "x": 1,
+        "y": 7
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 445,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #85",
+      "position": {
+        "x": 11,
+        "y": 9
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 446,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #86",
+      "position": {
+        "x": 3,
+        "y": 6
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 447,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #87",
+      "position": {
+        "x": 7,
+        "y": 8
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 448,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #88",
+      "position": {
+        "x": 6,
+        "y": 16
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 449,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #89",
+      "position": {
+        "x": 10,
+        "y": 12
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 450,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #90",
+      "position": {
+        "x": 7,
+        "y": 15
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 451,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #91",
+      "position": {
+        "x": 8,
+        "y": 20
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 452,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #92",
+      "position": {
+        "x": 9,
+        "y": 9
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 453,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #93",
+      "position": {
+        "x": 4,
+        "y": 1
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 454,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #94",
+      "position": {
+        "x": 5,
+        "y": 4
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 455,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #95",
+      "position": {
+        "x": 8,
+        "y": 15
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 456,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #96",
+      "position": {
+        "x": 3,
+        "y": 15
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 457,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #97",
+      "position": {
+        "x": 1,
+        "y": 6
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 458,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #98",
+      "position": {
+        "x": 8,
+        "y": 15
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 459,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #99",
+      "position": {
+        "x": 2,
+        "y": 0
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 460,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #100",
+      "position": {
+        "x": 7,
+        "y": 6
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 461,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #101",
+      "position": {
+        "x": 9,
+        "y": 5
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 462,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #102",
+      "position": {
+        "x": 4,
+        "y": 5
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 463,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #103",
+      "position": {
+        "x": 4,
+        "y": 18
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 464,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #104",
+      "position": {
+        "x": 0,
+        "y": 13
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 465,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #105",
+      "position": {
+        "x": 8,
+        "y": 1
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 466,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #106",
+      "position": {
+        "x": 5,
+        "y": 7
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 467,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #107",
+      "position": {
+        "x": 11,
+        "y": 19
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 468,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #108",
+      "position": {
+        "x": 10,
+        "y": 10
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 469,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #109",
+      "position": {
+        "x": 11,
+        "y": 16
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 470,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #110",
+      "position": {
+        "x": 7,
+        "y": 20
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 471,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #111",
+      "position": {
+        "x": 6,
+        "y": 7
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 472,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #112",
+      "position": {
+        "x": 8,
+        "y": 15
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 473,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #113",
+      "position": {
+        "x": 10,
+        "y": 20
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 474,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #114",
+      "position": {
+        "x": 5,
+        "y": 13
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 475,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #115",
+      "position": {
+        "x": 10,
+        "y": 12
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 476,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #116",
+      "position": {
+        "x": 11,
+        "y": 15
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 477,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #117",
+      "position": {
+        "x": 7,
+        "y": 10
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 478,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #118",
+      "position": {
+        "x": 1,
+        "y": 3
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 479,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #119",
+      "position": {
+        "x": 2,
+        "y": 16
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 480,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #120",
+      "position": {
+        "x": 8,
+        "y": 20
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 481,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #121",
+      "position": {
+        "x": 7,
+        "y": 17
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 482,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #122",
+      "position": {
+        "x": 4,
+        "y": 12
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 483,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #123",
+      "position": {
+        "x": 5,
+        "y": 4
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 484,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #124",
+      "position": {
+        "x": 11,
+        "y": 15
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 485,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #125",
+      "position": {
+        "x": 3,
+        "y": 3
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 486,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #126",
+      "position": {
+        "x": 11,
+        "y": 3
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 487,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #127",
+      "position": {
+        "x": 2,
+        "y": 9
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 488,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #128",
+      "position": {
+        "x": 8,
+        "y": 12
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 489,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #129",
+      "position": {
+        "x": 3,
+        "y": 15
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 490,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #130",
+      "position": {
+        "x": 7,
+        "y": 16
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 491,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #131",
+      "position": {
+        "x": 3,
+        "y": 1
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 492,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #132",
+      "position": {
+        "x": 4,
+        "y": 16
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 493,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #133",
+      "position": {
+        "x": 11,
+        "y": 10
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 494,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #134",
+      "position": {
+        "x": 7,
+        "y": 3
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 495,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #135",
+      "position": {
+        "x": 4,
+        "y": 7
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 496,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #136",
+      "position": {
+        "x": 8,
+        "y": 3
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 497,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #137",
+      "position": {
+        "x": 11,
+        "y": 20
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 498,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #138",
+      "position": {
+        "x": 4,
+        "y": 15
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 499,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #139",
+      "position": {
+        "x": 6,
+        "y": 18
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 500,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #140",
+      "position": {
+        "x": 11,
+        "y": 1
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 501,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #141",
+      "position": {
+        "x": 2,
+        "y": 18
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 502,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #142",
+      "position": {
+        "x": 9,
+        "y": 7
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 503,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #143",
+      "position": {
+        "x": 6,
+        "y": 15
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 504,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #144",
+      "position": {
+        "x": 4,
+        "y": 19
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 505,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #145",
+      "position": {
+        "x": 5,
+        "y": 17
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 506,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #146",
+      "position": {
+        "x": 1,
+        "y": 17
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 507,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #147",
+      "position": {
+        "x": 4,
+        "y": 18
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 508,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #148",
+      "position": {
+        "x": 11,
+        "y": 11
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 509,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #149",
+      "position": {
+        "x": 11,
+        "y": 8
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 510,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #150",
+      "position": {
+        "x": 11,
+        "y": 6
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 511,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #151",
+      "position": {
+        "x": 1,
+        "y": 12
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 512,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #152",
+      "position": {
+        "x": 0,
+        "y": 9
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 513,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #153",
+      "position": {
+        "x": 5,
+        "y": 2
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 514,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #154",
+      "position": {
+        "x": 5,
+        "y": 15
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 515,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #155",
+      "position": {
+        "x": 9,
+        "y": 3
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 516,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #156",
+      "position": {
+        "x": 6,
+        "y": 12
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 517,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #157",
+      "position": {
+        "x": 11,
+        "y": 7
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 518,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #158",
+      "position": {
+        "x": 3,
+        "y": 8
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 519,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #159",
+      "position": {
+        "x": 8,
+        "y": 6
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 520,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #160",
+      "position": {
+        "x": 3,
+        "y": 10
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 521,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #161",
+      "position": {
+        "x": 5,
+        "y": 20
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 522,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #162",
+      "position": {
+        "x": 2,
+        "y": 20
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 523,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #163",
+      "position": {
+        "x": 11,
+        "y": 10
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 524,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #164",
+      "position": {
+        "x": 11,
+        "y": 5
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 525,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #165",
+      "position": {
+        "x": 2,
+        "y": 8
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 526,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #166",
+      "position": {
+        "x": 3,
+        "y": 2
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 527,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #167",
+      "position": {
+        "x": 6,
+        "y": 20
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 528,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #168",
+      "position": {
+        "x": 11,
+        "y": 5
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 529,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #169",
+      "position": {
+        "x": 6,
+        "y": 6
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 530,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #170",
+      "position": {
+        "x": 3,
+        "y": 17
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 531,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #171",
+      "position": {
+        "x": 3,
+        "y": 14
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 532,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #172",
+      "position": {
+        "x": 0,
+        "y": 2
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 533,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #173",
+      "position": {
+        "x": 11,
+        "y": 18
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 534,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #174",
+      "position": {
+        "x": 3,
+        "y": 9
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 535,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #175",
+      "position": {
+        "x": 10,
+        "y": 7
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 536,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #176",
+      "position": {
+        "x": 10,
+        "y": 2
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 537,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #177",
+      "position": {
+        "x": 2,
+        "y": 13
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 538,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #178",
+      "position": {
+        "x": 9,
+        "y": 13
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 539,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #179",
+      "position": {
+        "x": 2,
+        "y": 17
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 540,
+      "agent_uid": "pedestrian",
+      "name": "Pedestrian (1.33 m/s) #180",
+      "position": {
+        "x": 10,
+        "y": 15
+      },
+      "properties": {
+        "color": "#8B5CF6"
+      },
+      "state": ""
+    },
+    {
+      "id": 541,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #1",
+      "position": {
+        "x": 4,
+        "y": 20
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 542,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #2",
+      "position": {
+        "x": 3,
+        "y": 8
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 543,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #3",
+      "position": {
+        "x": 10,
+        "y": 17
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 544,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #4",
+      "position": {
+        "x": 0,
+        "y": 4
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 545,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #5",
+      "position": {
+        "x": 11,
+        "y": 10
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 546,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #6",
+      "position": {
+        "x": 6,
+        "y": 20
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 547,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #7",
+      "position": {
+        "x": 8,
+        "y": 19
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 548,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #8",
+      "position": {
+        "x": 10,
+        "y": 3
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 549,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #9",
+      "position": {
+        "x": 2,
+        "y": 12
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 550,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #10",
+      "position": {
+        "x": 4,
+        "y": 13
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 551,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #11",
+      "position": {
+        "x": 5,
+        "y": 18
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 552,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #12",
+      "position": {
+        "x": 1,
+        "y": 17
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 553,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #13",
+      "position": {
+        "x": 0,
+        "y": 5
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 554,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #14",
+      "position": {
+        "x": 0,
+        "y": 13
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 555,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #15",
+      "position": {
+        "x": 1,
+        "y": 1
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 556,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #16",
+      "position": {
+        "x": 8,
+        "y": 14
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 557,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #17",
+      "position": {
+        "x": 1,
+        "y": 9
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 558,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #18",
+      "position": {
+        "x": 5,
+        "y": 2
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 559,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #19",
+      "position": {
+        "x": 9,
+        "y": 19
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 560,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #20",
+      "position": {
+        "x": 0,
+        "y": 4
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 561,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #21",
+      "position": {
+        "x": 6,
+        "y": 18
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 562,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #22",
+      "position": {
+        "x": 5,
+        "y": 1
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 563,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #23",
+      "position": {
+        "x": 11,
+        "y": 19
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 564,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #24",
+      "position": {
+        "x": 6,
+        "y": 11
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 565,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #25",
+      "position": {
+        "x": 2,
+        "y": 12
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 566,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #26",
+      "position": {
+        "x": 5,
+        "y": 9
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 567,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #27",
+      "position": {
+        "x": 7,
+        "y": 20
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 568,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #28",
+      "position": {
+        "x": 2,
+        "y": 17
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 569,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #29",
+      "position": {
+        "x": 2,
+        "y": 1
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 570,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #30",
+      "position": {
+        "x": 5,
+        "y": 1
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 571,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #31",
+      "position": {
+        "x": 6,
+        "y": 11
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 572,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #32",
+      "position": {
+        "x": 11,
+        "y": 9
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 573,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #33",
+      "position": {
+        "x": 4,
+        "y": 12
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 574,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #34",
+      "position": {
+        "x": 1,
+        "y": 10
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 575,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #35",
+      "position": {
+        "x": 2,
+        "y": 18
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 576,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #36",
+      "position": {
+        "x": 3,
+        "y": 8
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 577,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #37",
+      "position": {
+        "x": 7,
+        "y": 7
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 578,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #38",
+      "position": {
+        "x": 6,
+        "y": 11
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 579,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #39",
+      "position": {
+        "x": 9,
+        "y": 20
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 580,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #40",
+      "position": {
+        "x": 2,
+        "y": 9
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 581,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #41",
+      "position": {
+        "x": 9,
+        "y": 4
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 582,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #42",
+      "position": {
+        "x": 6,
+        "y": 20
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 583,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #43",
+      "position": {
+        "x": 5,
+        "y": 15
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 584,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #44",
+      "position": {
+        "x": 2,
+        "y": 0
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 585,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #45",
+      "position": {
+        "x": 3,
+        "y": 19
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 586,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #46",
+      "position": {
+        "x": 2,
+        "y": 8
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 587,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #47",
+      "position": {
+        "x": 8,
+        "y": 10
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 588,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #48",
+      "position": {
+        "x": 9,
+        "y": 1
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 589,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #49",
+      "position": {
+        "x": 9,
+        "y": 12
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 590,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #50",
+      "position": {
+        "x": 11,
+        "y": 9
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 591,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #51",
+      "position": {
+        "x": 8,
+        "y": 0
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 592,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #52",
+      "position": {
+        "x": 6,
+        "y": 4
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 593,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #53",
+      "position": {
+        "x": 8,
+        "y": 18
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 594,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #54",
+      "position": {
+        "x": 11,
+        "y": 1
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 595,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #55",
+      "position": {
+        "x": 6,
+        "y": 15
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 596,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #56",
+      "position": {
+        "x": 8,
+        "y": 4
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 597,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #57",
+      "position": {
+        "x": 2,
+        "y": 6
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 598,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #58",
+      "position": {
+        "x": 9,
+        "y": 9
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 599,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #59",
+      "position": {
+        "x": 5,
+        "y": 15
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    },
+    {
+      "id": 600,
+      "agent_uid": "pedestrian_slow",
+      "name": "Pedestrian (slow, 1.1 m/s) #60",
+      "position": {
+        "x": 7,
+        "y": 1
+      },
+      "properties": {
+        "color": "#0EA5E9"
+      },
+      "state": ""
+    }
+  ],
+  "environment": {
+    "width": 69,
+    "height": 21,
+    "torus": false,
+    "shapes": [
+      {
+        "id": 1,
+        "shape_uid": "upper_block",
+        "name": "Upper Obstacle",
+        "type": "rectangle",
+        "layer": 1,
+        "visible": true,
+        "properties": {
+          "color": "#8B5CF6"
+        },
+        "position": {
+          "x": 29,
+          "y": 12
+        },
+        "width": 36,
+        "height": 7,
+        "fill": true
+      },
+      {
+        "id": 2,
+        "shape_uid": "lower_block",
+        "name": "Lower Obstacle",
+        "type": "rectangle",
+        "layer": 1,
+        "visible": true,
+        "properties": {
+          "color": "#3B82F6"
+        },
+        "position": {
+          "x": 29,
+          "y": 2
+        },
+        "width": 36,
+        "height": 6,
+        "fill": true
+      },
+      {
+        "id": 3,
+        "shape_uid": "exit_zone",
+        "name": "Exit Zone",
+        "type": "rectangle",
+        "layer": 2,
+        "visible": true,
+        "properties": {
+          "color": "#22C55E"
+        },
+        "position": {
+          "x": 68,
+          "y": 8
+        },
+        "width": 1,
+        "height": 5,
+        "fill": false
+      },
+      {
+        "id": 4,
+        "shape_uid": "spawn_strip",
+        "name": "Spawn strip (marker)",
+        "type": "rectangle",
+        "layer": 0,
+        "visible": false,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 12,
+        "height": 21,
+        "fill": false,
+        "stroke": false
+      },
+      {
+        "id": 5,
+        "shape_uid": "zone_corridor",
+        "name": "Central corridor zone (marker)",
+        "type": "rectangle",
+        "layer": 0,
+        "visible": false,
+        "position": {
+          "x": 28,
+          "y": 8
+        },
+        "width": 41,
+        "height": 4,
+        "fill": false,
+        "stroke": false
+      },
+      {
+        "id": 6,
+        "shape_uid": "gate_mid",
+        "name": "Central corridor west gate (marker)",
+        "type": "rectangle",
+        "layer": 0,
+        "visible": false,
+        "position": {
+          "x": 28,
+          "y": 8
+        },
+        "width": 1,
+        "height": 4,
+        "fill": false,
+        "stroke": false
+      }
+    ]
+  },
+  "widgets": [
+    {
+      "id": "remaining_pedestrians_monitor",
+      "type": "monitor",
+      "title": "Pedestrians Remaining",
+      "source": {
+        "type": "population",
+        "agent_uids": [
+          "pedestrian"
+        ]
+      },
+      "position": {
+        "x": 0,
+        "y": 0,
+        "w": 4,
+        "h": 3
+      }
+    }
+  ],
+  "status": "finished",
+  "status_text": "finished",
+  "status_history": [
+    {
+      "status": "ready",
+      "at": "2026-07-22T17:39:38.61Z",
+      "by": "dev.user"
+    },
+    {
+      "status": "generating",
+      "at": "2026-07-22T17:39:38.706Z",
+      "by": "dev.user"
+    },
+    {
+      "status": "ready",
+      "at": "2026-07-22T17:39:38.719Z",
+      "by": "system"
+    },
+    {
+      "status": "running",
+      "at": "2026-07-22T17:39:40.747Z",
+      "by": "system"
+    },
+    {
+      "status": "finished",
+      "at": "2026-07-22T17:43:42.165Z",
+      "by": "system"
+    }
+  ],
+  "generation_runs": [
+    {
+      "seq": 1,
+      "seed": 614,
+      "scope": {
+        "kind": "full"
+      },
+      "status": "completed",
+      "started_at": "2026-07-22T17:39:38.706Z",
+      "finished_at": "2026-07-22T17:39:38.719Z",
+      "requests": 0
+    }
+  ],
+  "token_usage": {
+    "total": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "reasoning_tokens": 0,
+      "total_tokens": 0,
+      "calls": 0,
+      "latency_ms": 0
+    }
+  },
+  "execution_runs": [
+    {
+      "seq": 1,
+      "started_at": "2026-07-22T17:39:40.747Z",
+      "finished_at": "2026-07-22T17:43:42.165Z",
+      "steps_completed": 918,
+      "status": "finished",
+      "active_duration_ms": 241418,
+      "termination_reason": "condition_met"
+    }
+  ],
+  "statistics": {
+    "steps_completed": 918,
+    "total_agents": 0,
+    "population": [
+      {
+        "agent_uid": "pedestrian",
+        "current": 0,
+        "peak": 180,
+        "min": 3,
+        "spawned": 0,
+        "removed": 180
+      },
+      {
+        "agent_uid": "pedestrian_fast",
+        "current": 0,
+        "peak": 60,
+        "min": 1,
+        "spawned": 0,
+        "removed": 60
+      },
+      {
+        "agent_uid": "pedestrian_slow",
+        "current": 0,
+        "peak": 60,
+        "min": 14,
+        "spawned": 0,
+        "removed": 60
+      }
+    ],
+    "agents_spawned": 0,
+    "agents_removed": 300,
+    "interactions": 0,
+    "events": 0,
+    "rule_executions": 654719,
+    "movement_distance": 19666.269119345816,
+    "by_rule": [
+      {
+        "rule_id": "move_pedestrian_approach_t1_free",
+        "executions": 10115
+      },
+      {
+        "rule_id": "move_pedestrian_approach_t2_rho4_5",
+        "executions": 29840
+      },
+      {
+        "rule_id": "move_pedestrian_approach_t3_rho5_6",
+        "executions": 29840
+      },
+      {
+        "rule_id": "move_pedestrian_approach_t4_rho6_8",
+        "executions": 29840
+      },
+      {
+        "rule_id": "move_pedestrian_approach_t5_jam",
+        "executions": 13783
+      },
+      {
+        "rule_id": "move_pedestrian_corridor_t1_free",
+        "executions": 11886
+      },
+      {
+        "rule_id": "move_pedestrian_corridor_t2_rho4_5",
+        "executions": 68935
+      },
+      {
+        "rule_id": "move_pedestrian_corridor_t3_rho5_6",
+        "executions": 68935
+      },
+      {
+        "rule_id": "move_pedestrian_corridor_t4_rho6_8",
+        "executions": 68935
+      },
+      {
+        "rule_id": "move_pedestrian_corridor_t5_jam",
+        "executions": 49660
+      },
+      {
+        "rule_id": "move_pedestrian_fast_approach_t1_free",
+        "executions": 3017
+      },
+      {
+        "rule_id": "move_pedestrian_fast_approach_t2_rho4_5",
+        "executions": 7230
+      },
+      {
+        "rule_id": "move_pedestrian_fast_approach_t3_rho5_6",
+        "executions": 7230
+      },
+      {
+        "rule_id": "move_pedestrian_fast_approach_t4_rho6_8",
+        "executions": 7230
+      },
+      {
+        "rule_id": "move_pedestrian_fast_approach_t5_jam",
+        "executions": 2414
+      },
+      {
+        "rule_id": "move_pedestrian_fast_corridor_t1_free",
+        "executions": 6105
+      },
+      {
+        "rule_id": "move_pedestrian_fast_corridor_t2_rho4_5",
+        "executions": 11376
+      },
+      {
+        "rule_id": "move_pedestrian_fast_corridor_t3_rho5_6",
+        "executions": 11376
+      },
+      {
+        "rule_id": "move_pedestrian_fast_corridor_t4_rho6_8",
+        "executions": 11376
+      },
+      {
+        "rule_id": "move_pedestrian_fast_corridor_t5_jam",
+        "executions": 1745
+      },
+      {
+        "rule_id": "move_pedestrian_slow_approach_t1_free",
+        "executions": 4878
+      },
+      {
+        "rule_id": "move_pedestrian_slow_approach_t2_rho4_5",
+        "executions": 12736
+      },
+      {
+        "rule_id": "move_pedestrian_slow_approach_t3_rho5_6",
+        "executions": 12736
+      },
+      {
+        "rule_id": "move_pedestrian_slow_approach_t4_rho6_8",
+        "executions": 12736
+      },
+      {
+        "rule_id": "move_pedestrian_slow_approach_t5_jam",
+        "executions": 6149
+      },
+      {
+        "rule_id": "move_pedestrian_slow_corridor_t1_free",
+        "executions": 416
+      },
+      {
+        "rule_id": "move_pedestrian_slow_corridor_t2_rho4_5",
+        "executions": 38882
+      },
+      {
+        "rule_id": "move_pedestrian_slow_corridor_t3_rho5_6",
+        "executions": 38882
+      },
+      {
+        "rule_id": "move_pedestrian_slow_corridor_t4_rho6_8",
+        "executions": 38882
+      },
+      {
+        "rule_id": "move_pedestrian_slow_corridor_t5_jam",
+        "executions": 37254
+      },
+      {
+        "rule_id": "remove_on_adjacent_exit",
+        "executions": 299
+      },
+      {
+        "rule_id": "remove_on_exit",
+        "executions": 1
+      }
+    ]
+  },
+  "current_step": 918,
+  "created_at": "2026-07-22T17:39:38.61Z",
+  "created_by": "dev.user",
+  "updated_at": "2026-07-22T17:43:42.165Z",
+  "updated_by": "dev.user",
+  "started_at": "2026-07-22T17:39:40.747Z",
+  "finished_at": "2026-07-22T17:43:42.165Z",
+  "model_snapshot": {
+    "name": "exp-D-E1-heterospeed",
+    "description": "Pedestrian evacuation in a rectangular hall with central obstacles and a single east wall exit. Pedestrian movement adapts to local density.",
+    "is_spatial": true,
+    "agents": [
+      {
+        "uid": "pedestrian_fast",
+        "name": "Pedestrian (fast, 1.6 m/s)",
+        "type": "agent",
+        "move_type": "movable",
+        "properties": [
+          {
+            "uid": "color",
+            "name": "color",
+            "type": "color",
+            "default_value": "#EF4444",
+            "immutable": false
+          }
+        ],
+        "initialization": {
+          "population_count": 60,
+          "count_mode": "fixed",
+          "placement": {
+            "type": "at_shape",
+            "shape_uid": "spawn_strip"
+          }
+        }
+      },
+      {
+        "uid": "pedestrian",
+        "name": "Pedestrian (1.33 m/s)",
+        "type": "agent",
+        "move_type": "movable",
+        "properties": [
+          {
+            "uid": "color",
+            "name": "color",
+            "type": "color",
+            "default_value": "#8B5CF6",
+            "immutable": false
+          }
+        ],
+        "initialization": {
+          "population_count": 180,
+          "count_mode": "fixed",
+          "placement": {
+            "type": "at_shape",
+            "shape_uid": "spawn_strip"
+          }
+        }
+      },
+      {
+        "uid": "pedestrian_slow",
+        "name": "Pedestrian (slow, 1.1 m/s)",
+        "type": "agent",
+        "move_type": "movable",
+        "properties": [
+          {
+            "uid": "color",
+            "name": "color",
+            "type": "color",
+            "default_value": "#0EA5E9",
+            "immutable": false
+          }
+        ],
+        "initialization": {
+          "population_count": 60,
+          "count_mode": "fixed",
+          "placement": {
+            "type": "at_shape",
+            "shape_uid": "spawn_strip"
+          }
+        }
+      }
+    ],
+    "environment": {
+      "uid": "environment",
+      "width": 69,
+      "height": 21,
+      "torus": false,
+      "shapes": [
+        {
+          "uid": "upper_block",
+          "name": "Upper Obstacle",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "color",
+              "type": "color",
+              "default_value": "#8B5CF6",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 29,
+              "y": 12
+            },
+            "width": {
+              "value": 36
+            },
+            "height": {
+              "value": 7
+            },
+            "fill": true
+          }
+        },
+        {
+          "uid": "lower_block",
+          "name": "Lower Obstacle",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "color",
+              "type": "color",
+              "default_value": "#3B82F6",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 29,
+              "y": 2
+            },
+            "width": {
+              "value": 36
+            },
+            "height": {
+              "value": 6
+            },
+            "fill": true
+          }
+        },
+        {
+          "uid": "exit_zone",
+          "name": "Exit Zone",
+          "type": "rectangle",
+          "layer": 2,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "color",
+              "type": "color",
+              "default_value": "#22C55E",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 68,
+              "y": 8
+            },
+            "width": {
+              "value": 1
+            },
+            "height": {
+              "value": 5
+            },
+            "fill": false
+          }
+        },
+        {
+          "uid": "spawn_strip",
+          "name": "Spawn strip (marker)",
+          "type": "rectangle",
+          "layer": 0,
+          "visible": false,
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 0,
+              "y": 0
+            },
+            "width": {
+              "value": 12
+            },
+            "height": {
+              "value": 21
+            },
+            "fill": false,
+            "stroke": false
+          }
+        },
+        {
+          "uid": "zone_corridor",
+          "name": "Central corridor zone (marker)",
+          "type": "rectangle",
+          "layer": 0,
+          "visible": false,
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 28,
+              "y": 8
+            },
+            "width": {
+              "value": 41
+            },
+            "height": {
+              "value": 4
+            },
+            "fill": false,
+            "stroke": false
+          }
+        },
+        {
+          "uid": "gate_mid",
+          "name": "Central corridor west gate (marker)",
+          "type": "rectangle",
+          "layer": 0,
+          "visible": false,
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 28,
+              "y": 8
+            },
+            "width": {
+              "value": 1
+            },
+            "height": {
+              "value": 4
+            },
+            "fill": false,
+            "stroke": false
+          }
+        }
+      ]
+    }
+  },
+  "validation": {
+    "errors": null,
+    "warnings": null,
+    "start_ready": true
+  }
+}

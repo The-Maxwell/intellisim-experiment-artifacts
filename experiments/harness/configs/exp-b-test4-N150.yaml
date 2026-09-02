@@ -1,0 +1,17 @@
+experiment: exp-B4-N150
+scenario: evacuation
+protocol_doc: experiments/30-evacuation/32-rimea-protocol.md
+base_sim_id: "6a5bc3f3c44d001ef3b714b4"
+model_id: "6a5bc3b6c44d001ef3b60fb2"
+n_reps: 10
+seed_base: 410
+seed_list: [411, 412, 413, 414, 415, 416, 417, 418, 419, 420]
+rep_mode: duplicate
+regenerate_per_rep: true
+run:
+  llm_execution_target: null
+  step_delay_ms: 1
+concurrency: 3
+poll: {interval_s: 2, timeout_s: null, llm_factor: 10}
+collect: {export_format: csv, series: [], statistics: true, token_usage: false}
+output_dir: results/exp-b/test-4/N150

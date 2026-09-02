@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "attempt_id": "exp-a-evac-attempt-9",
+  "scenario": "evacuation",
+  "stages": [
+    {"name": "prompt_sent", "ts_iso": "2026-07-18T16:21:44.510+00:00"},
+    {"name": "draft_ready", "ts_iso": "2026-07-18T16:22:27.787+00:00"},
+    {"name": "valid_save", "ts_iso": "2026-07-18T16:23:12.339+00:00"},
+    {"name": "sim_generated", "ts_iso": "2026-07-18T16:24:22.363+00:00"},
+    {"name": "smoke_run_done", "ts_iso": "2026-07-18T16:26:34.459+00:00"}
+  ],
+  "dialogue_turns": 1,
+  "tokens": {"prompt": 0, "completion": 0, "reasoning": 0, "total": 0},
+  "cost_usd_estimate": 0.0,
+  "model_id": "6a5ba82035e9bbebcf4103a7",
+  "chat_id": "6a5ba82035e9bbebcf4103a8",
+  "sim_id": "6a5ba89b35e9bbebcf4103ab",
+  "screenshots_dir": "screenshots/",
+  "outcome": "success",
+  "notes": "CLEAN BATTERY attempt #5 of 5, engine 0e69b09. Turn-1 draft (~43 s): 13/16 - weakest of the battery but AT threshold, zero refinements: door 2 cells = 1.0 m (item 1 = 1), speed 2 cells/step ~1.0 m/s no unit note (item 2 = 1), exited-tracking widgets source agent_property has_exited counted over LIVE agents = always 0 since exited agents are removed (item 8 = 1, remaining derivable via population); block + termination population==0 (6th consecutive unprompted) + fill:false door + position-in removal all correct. Smoke (sim exp-A-evac-attempt-9, seed 424609, 300 steps, max_steps): movement + removals confirmed (first removal step 1; 11/100 evacuated - narrowest effective door of the battery, 1 clear cell), 89 remaining. Tokens unknown (not persisted per message)."
+}

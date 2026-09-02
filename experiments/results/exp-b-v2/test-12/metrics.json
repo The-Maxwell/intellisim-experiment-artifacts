@@ -1,0 +1,148 @@
+{
+ "test": "t12",
+ "reps": [
+  {
+   "rep": 1,
+   "seed": 1201,
+   "peak_z1": 41,
+   "peak_z2": 12,
+   "steps_z1_ge10": 58,
+   "steps_z2_ge10": 27,
+   "drained": 147,
+   "termination": "max_steps"
+  },
+  {
+   "rep": 2,
+   "seed": 1202,
+   "peak_z1": 42,
+   "peak_z2": 12,
+   "steps_z1_ge10": 57,
+   "steps_z2_ge10": 25,
+   "drained": 147,
+   "termination": "max_steps"
+  },
+  {
+   "rep": 3,
+   "seed": 1203,
+   "peak_z1": 42,
+   "peak_z2": 11,
+   "steps_z1_ge10": 56,
+   "steps_z2_ge10": 25,
+   "drained": 147,
+   "termination": "max_steps"
+  },
+  {
+   "rep": 4,
+   "seed": 1204,
+   "peak_z1": 45,
+   "peak_z2": 13,
+   "steps_z1_ge10": 59,
+   "steps_z2_ge10": 23,
+   "drained": 147,
+   "termination": "max_steps"
+  },
+  {
+   "rep": 5,
+   "seed": 1205,
+   "peak_z1": 40,
+   "peak_z2": 12,
+   "steps_z1_ge10": 60,
+   "steps_z2_ge10": 26,
+   "drained": 147,
+   "termination": "max_steps"
+  },
+  {
+   "rep": 6,
+   "seed": 1206,
+   "peak_z1": 44,
+   "peak_z2": 13,
+   "steps_z1_ge10": 56,
+   "steps_z2_ge10": 27,
+   "drained": 147,
+   "termination": "max_steps"
+  },
+  {
+   "rep": 7,
+   "seed": 1207,
+   "peak_z1": 42,
+   "peak_z2": 13,
+   "steps_z1_ge10": 57,
+   "steps_z2_ge10": 26,
+   "drained": 147,
+   "termination": "max_steps"
+  },
+  {
+   "rep": 8,
+   "seed": 1208,
+   "peak_z1": 40,
+   "peak_z2": 11,
+   "steps_z1_ge10": 59,
+   "steps_z2_ge10": 24,
+   "drained": 147,
+   "termination": "max_steps"
+  },
+  {
+   "rep": 9,
+   "seed": 1209,
+   "peak_z1": 42,
+   "peak_z2": 12,
+   "steps_z1_ge10": 58,
+   "steps_z2_ge10": 26,
+   "drained": 147,
+   "termination": "max_steps"
+  },
+  {
+   "rep": 10,
+   "seed": 1210,
+   "peak_z1": 39,
+   "peak_z2": 12,
+   "steps_z1_ge10": 59,
+   "steps_z2_ge10": 24,
+   "drained": 147,
+   "termination": "max_steps"
+  }
+ ],
+ "verdicts": {
+  "criterion_upstream_congestion": {
+   "peak_z1_mean": 41.7,
+   "peak_z1_range": [
+    39,
+    45
+   ],
+   "peak_z2_mean": 12.1,
+   "peak_z2_range": [
+    11,
+    13
+   ],
+   "ratio": 3.45,
+   "no_overlap": true,
+   "pass": true
+  },
+  "zones": {
+   "z1": [
+    20,
+    10,
+    6,
+    7
+   ],
+   "z2": [
+    57,
+    10,
+    6,
+    7
+   ]
+  },
+  "drained": [
+   147,
+   147,
+   147,
+   147,
+   147,
+   147,
+   147,
+   147,
+   147,
+   147
+  ]
+ }
+}

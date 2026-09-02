@@ -1,0 +1,36 @@
+{
+ "t1": {
+  "model_id": "6a70f389b89eb8c667f87881",
+  "base_sim_id": "6a70f415b89eb8c667f91001"
+ },
+ "t5": {
+  "model_id": "6a70f415b89eb8c667f91002",
+  "base_sim_id": "6a70f415b89eb8c667f91003"
+ },
+ "t6": {
+  "model_id": "6a70f415b89eb8c667f91004",
+  "base_sim_id": "6a70f415b89eb8c667f91005"
+ },
+ "t7b": {
+  "model_id": "6a70f416b89eb8c667f91006",
+  "base_sim_id": "6a70f416b89eb8c667f91007"
+ },
+ "t10": {
+  "model_id": "6a70f418b89eb8c667f91008",
+  "base_sim_id": "6a70f418b89eb8c667f91009"
+ },
+ "t4": {
+  "model_id": "6a70f418b89eb8c667f9100a",
+  "base_sim_id_N50": "6a70f418b89eb8c667f9100b",
+  "base_sim_id_N150": "6a70f418b89eb8c667f9100c",
+  "base_sim_id_N300": "6a70f41ab89eb8c667f9100d"
+ },
+ "t12": {
+  "model_id": "6a70f41cb89eb8c667f9100e",
+  "base_sim_id": "6a70f41cb89eb8c667f9100f"
+ },
+ "t13": {
+  "model_id": "6a70f41eb89eb8c667f91010",
+  "base_sim_id": "6a70f41eb89eb8c667f91011"
+ }
+}

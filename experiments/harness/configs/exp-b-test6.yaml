@@ -1,0 +1,25 @@
+# EXP-B Test 6 (RiMEA corner, V4) — 30 reps, gen seeds 1601-1630 (32-rimea-protocol.md §3).
+experiment: exp-B6
+scenario: evacuation
+protocol_doc: experiments/30-evacuation/32-rimea-protocol.md
+base_sim_id: "6a5bb936c44d001ef3a52519"
+model_id: "6a5bb936c44d001ef3a52515"
+n_reps: 30
+seed_base: 1600
+seed_list: [1601,1602,1603,1604,1605,1606,1607,1608,1609,1610,1611,1612,1613,1614,1615,1616,1617,1618,1619,1620,1621,1622,1623,1624,1625,1626,1627,1628,1629,1630]
+rep_mode: duplicate
+regenerate_per_rep: true
+run:
+  llm_execution_target: null
+  step_delay_ms: 1
+concurrency: 3
+poll:
+  interval_s: 2
+  timeout_s: null
+  llm_factor: 10
+collect:
+  export_format: csv
+  series: []
+  statistics: true
+  token_usage: false
+output_dir: results/exp-b/test-6

@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "experiment": "exp-D-relational",
+  "protocol_doc": "experiments/30-evacuation/34-docking-protocol.md",
+  "protocol_commit": "0c7b96d6d7e0d230a5de0f958ad5f21864f368f9",
+  "created_at": "2026-07-21T22:37:38+0300",
+  "engine_commit": "525dca0e74ce3983932818dfd33ae3fd3d4b9897",
+  "engine_dirty": false,
+  "model_id": "6a5fbda78318dd0f492f61f3",
+  "model_snapshot_path": "raw/model-snapshot.json",
+  "base_sim_id": "6a5fbda78318dd0f492f61f7",
+  "sim_ids": [
+    "6a5fbda78318dd0f492f61f7",
+    "6a5fca8265a72a40471568f4",
+    "6a5fca8265a72a40471568f6",
+    "6a5fca8265a72a40471568f5",
+    "6a5fccf165a72a404729d13c",
+    "6a5fccf165a72a404729d13d",
+    "6a5fcce665a72a404729b747",
+    "6a5fcf2465a72a40473e13b0",
+    "6a5fcf2765a72a40473e160d",
+    "6a5fcf2765a72a40473e160e",
+    "6a5fd16365a72a4047524c92"
+  ],
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508,
+    509,
+    510
+  ],
+  "config_path": "harness/configs/exp-d-relational.yaml",
+  "harness_args": "-c",
+  "notes": " Step exports gzipped post-battery.",
+  "runs": [
+    {
+      "rep": 1,
+      "seed": 501,
+      "sim_id": "6a5fca8265a72a40471568f4",
+      "run_seq": 1,
+      "status": "finished",
+      "final_step": 834,
+      "termination_reason": "condition_met",
+      "active_duration_ms": 597052,
+      "files": {
+        "steps": "raw/6a5fca8265a72a40471568f4-rep1-steps.csv.gz",
+        "simulation": "raw/6a5fca8265a72a40471568f4-rep1-simulation.json"
+      },
+      "token_usage_total": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0,
+        "calls": 0,
+        "latency_ms": 0
+      },
+      "error": null
+    },
+    {
+      "rep": 2,
+      "seed": 502,
+      "sim_id": "6a5fca8265a72a40471568f5",
+      "run_seq": 1,
+      "status": "finished",
+      "final_step": 831,
+      "termination_reason": "condition_met",
+      "active_duration_ms": 606990,
+      "files": {
+        "steps": "raw/6a5fca8265a72a40471568f5-rep2-steps.csv.gz",
+        "simulation": "raw/6a5fca8265a72a40471568f5-rep2-simulation.json"
+      },
+      "token_usage_total": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0,
+        "calls": 0,
+        "latency_ms": 0
+      },
+      "error": null
+    },
+    {
+      "rep": 3,
+      "seed": 503,
+      "sim_id": "6a5fca8265a72a40471568f6",
+      "run_seq": 1,
+      "status": "finished",
+      "final_step": 832,
+      "termination_reason": "condition_met",
+      "active_duration_ms": 606334,
+      "files": {
+        "steps": "raw/6a5fca8265a72a40471568f6-rep3-steps.csv.gz",
+        "simulation": "raw/6a5fca8265a72a40471568f6-rep3-simulation.json"
+      },
+      "token_usage_total": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0,
+        "calls": 0,
+        "latency_ms": 0
+      },
+      "error": null
+    },
+    {
+      "rep": 4,
+      "seed": 504,
+      "sim_id": "6a5fcce665a72a404729b747",
+      "run_seq": 1,
+      "status": "finished",
+      "final_step": 831,
+      "termination_reason": "condition_met",
+      "active_duration_ms": 552753,
+      "files": {
+        "steps": "raw/6a5fcce665a72a404729b747-rep4-steps.csv.gz",
+        "simulation": "raw/6a5fcce665a72a404729b747-rep4-simulation.json"
+      },
+      "token_usage_total": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0,
+        "calls": 0,
+        "latency_ms": 0
+      },
+      "error": null
+    },
+    {
+      "rep": 5,
+      "seed": 505,
+      "sim_id": "6a5fccf165a72a404729d13c",
+      "run_seq": 1,
+      "status": "finished",
+      "final_step": 836,
+      "termination_reason": "condition_met",
+      "active_duration_ms": 542338,
+      "files": {
+        "steps": "raw/6a5fccf165a72a404729d13c-rep5-steps.csv.gz",
+        "simulation": "raw/6a5fccf165a72a404729d13c-rep5-simulation.json"
+      },
+      "token_usage_total": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0,
+        "calls": 0,
+        "latency_ms": 0
+      },
+      "error": null
+    },
+    {
+      "rep": 6,
+      "seed": 506,
+      "sim_id": "6a5fccf165a72a404729d13d",
+      "run_seq": 1,
+      "status": "finished",
+      "final_step": 842,
+      "termination_reason": "condition_met",
+      "active_duration_ms": 542473,
+      "files": {
+        "steps": "raw/6a5fccf165a72a404729d13d-rep6-steps.csv.gz",
+        "simulation": "raw/6a5fccf165a72a404729d13d-rep6-simulation.json"
+      },
+      "token_usage_total": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0,
+        "calls": 0,
+        "latency_ms": 0
+      },
+      "error": null
+    },
+    {
+      "rep": 7,
+      "seed": 507,
+      "sim_id": "6a5fcf2465a72a40473e13b0",
+      "run_seq": 1,
+      "status": "finished",
+      "final_step": 841,
+      "termination_reason": "condition_met",
+      "active_duration_ms": 557452,
+      "files": {
+        "steps": "raw/6a5fcf2465a72a40473e13b0-rep7-steps.csv.gz",
+        "simulation": "raw/6a5fcf2465a72a40473e13b0-rep7-simulation.json"
+      },
+      "token_usage_total": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0,
+        "calls": 0,
+        "latency_ms": 0
+      },
+      "error": null
+    },
+    {
+      "rep": 8,
+      "seed": 508,
+      "sim_id": "6a5fcf2765a72a40473e160d",
+      "run_seq": 1,
+      "status": "finished",
+      "final_step": 828,
+      "termination_reason": "condition_met",
+      "active_duration_ms": 564288,
+      "files": {
+        "steps": "raw/6a5fcf2765a72a40473e160d-rep8-steps.csv.gz",
+        "simulation": "raw/6a5fcf2765a72a40473e160d-rep8-simulation.json"
+      },
+      "token_usage_total": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0,
+        "calls": 0,
+        "latency_ms": 0
+      },
+      "error": null
+    },
+    {
+      "rep": 9,
+      "seed": 509,
+      "sim_id": "6a5fcf2765a72a40473e160e",
+      "run_seq": 1,
+      "status": "finished",
+      "final_step": 830,
+      "termination_reason": "condition_met",
+      "active_duration_ms": 578798,
+      "files": {
+        "steps": "raw/6a5fcf2765a72a40473e160e-rep9-steps.csv.gz",
+        "simulation": "raw/6a5fcf2765a72a40473e160e-rep9-simulation.json"
+      },
+      "token_usage_total": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0,
+        "calls": 0,
+        "latency_ms": 0
+      },
+      "error": null
+    },
+    {
+      "rep": 10,
+      "seed": 510,
+      "sim_id": "6a5fd16365a72a4047524c92",
+      "run_seq": 1,
+      "status": "finished",
+      "final_step": 841,
+      "termination_reason": "condition_met",
+      "active_duration_ms": 358052,
+      "files": {
+        "steps": "raw/6a5fd16365a72a4047524c92-rep10-steps.csv.gz",
+        "simulation": "raw/6a5fd16365a72a4047524c92-rep10-simulation.json"
+      },
+      "token_usage_total": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0,
+        "calls": 0,
+        "latency_ms": 0
+      },
+      "error": null
+    }
+  ]
+}

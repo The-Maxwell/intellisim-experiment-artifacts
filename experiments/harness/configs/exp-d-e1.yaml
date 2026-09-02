@@ -1,0 +1,28 @@
+# EXP-D extension E1 — heterogeneous demographic speeds, 30 reps, gen seeds 601-630
+# (34-docking-protocol.md §4 E1; 3 archetypes 60/180/60 @ 1.6/1.33/1.1 m/s).
+experiment: exp-D-E1
+scenario: evacuation
+protocol_doc: experiments/30-evacuation/34-docking-protocol.md
+base_sim_id: "6a5fbdf38318dd0f49308e6c"
+model_id: "6a5fbdf38318dd0f49308d38"
+n_reps: 30
+seed_base: 600
+seed_list: [601, 602, 603, 604, 605, 606, 607, 608, 609, 610,
+            611, 612, 613, 614, 615, 616, 617, 618, 619, 620,
+            621, 622, 623, 624, 625, 626, 627, 628, 629, 630]
+rep_mode: duplicate
+regenerate_per_rep: true
+run:
+  llm_execution_target: null
+  step_delay_ms: 1
+concurrency: 3
+poll:
+  interval_s: 5
+  timeout_s: 3600
+  llm_factor: 10
+collect:
+  export_format: csv
+  series: []
+  statistics: true
+  token_usage: false
+output_dir: results/exp-d/extension/e1

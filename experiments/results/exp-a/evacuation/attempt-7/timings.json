@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "attempt_id": "exp-a-evac-attempt-7",
+  "scenario": "evacuation",
+  "stages": [
+    {"name": "prompt_sent", "ts_iso": "2026-07-18T16:08:10.115+00:00"},
+    {"name": "draft_ready", "ts_iso": "2026-07-18T16:08:55.474+00:00"},
+    {"name": "valid_save", "ts_iso": "2026-07-18T16:09:44.871+00:00"},
+    {"name": "sim_generated", "ts_iso": "2026-07-18T16:10:56.190+00:00"},
+    {"name": "smoke_run_done", "ts_iso": "2026-07-18T16:12:23.266+00:00"}
+  ],
+  "dialogue_turns": 1,
+  "tokens": {"prompt": 0, "completion": 0, "reasoning": 0, "total": 0},
+  "cost_usd_estimate": 0.0,
+  "model_id": "6a5ba4f235e9bbebcf40392c",
+  "chat_id": "6a5ba4f235e9bbebcf40392d",
+  "sim_id": "6a5ba57535e9bbebcf403930",
+  "screenshots_dir": "screenshots/",
+  "outcome": "success",
+  "notes": "CLEAN BATTERY attempt #3 of 5, engine 0e69b09. Turn-1 draft (~45 s): 15/16, zero refinements. Richest architecture of the battery: DECLARED env global evacuated_count (default 0) + modify_property increment targeting environment on exit + global_property monitor & line-chart series - a correct counter design invented unprompted. Door 4 cells = 2 m (item 1 = 1); collision block, termination population==0, fill:false door, position-in removal - the now-standard pattern. Smoke (sim exp-A-evac-attempt-7, seed 424607, 300 steps, max_steps): movement + removals confirmed; slow drain (18/100 evacuated; free door cells = middle 2 of 4 after edge-touch), 82 wedged at end. Same calibration-territory dynamics as attempt 6. Tokens unknown (not persisted per message)."
+}

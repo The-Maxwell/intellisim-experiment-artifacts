@@ -1,0 +1,346 @@
+{
+  "id": "6a5fb7898318dd0f491888b8",
+  "chat_id": "6a5fb7898318dd0f491888b9",
+  "model": {
+    "name": "exp-D-bne-corridor",
+    "description": "Pedestrian evacuation in a rectangular hall with central obstacles and a single east wall exit. Pedestrian movement adapts to local density.",
+    "is_spatial": true,
+    "spatial_cell_size": 0,
+    "llm_config": {
+      "target": {
+        "provider_uid": "",
+        "model_uid": ""
+      }
+    },
+    "simulation_config": {
+      "update_mode": "sequential",
+      "llm_simulation_generation_config": {
+        "target": {
+          "provider_uid": "",
+          "model_uid": ""
+        }
+      },
+      "llm_simulation_execution_config": {
+        "target": {
+          "provider_uid": "",
+          "model_uid": ""
+        },
+        "perception_radius": 0,
+        "interaction_radius": 0,
+        "memory_size": 0,
+        "parallel_workers": 0,
+        "retry_timeout_ms": 0,
+        "max_retries": 0,
+        "stream_batch_size": 0,
+        "default_strategy": {
+          "type": "",
+          "batch_size": 0,
+          "use_for_movement": false,
+          "use_for_interaction": false,
+          "use_for_properties": false,
+          "use_for_decisions": false,
+          "decision_frequency": 0,
+          "archetype_mode": "distribution"
+        }
+      },
+      "termination": {
+        "type": "population",
+        "operator": "eq",
+        "value": 0,
+        "target_uid": "pedestrian"
+      }
+    },
+    "agents": [
+      {
+        "uid": "pedestrian",
+        "name": "Pedestrian",
+        "description": "",
+        "type": "agent",
+        "move_type": "movable",
+        "properties": [
+          {
+            "uid": "speed",
+            "name": "Speed",
+            "type": "number",
+            "description": "Current movement speed (cells per step).",
+            "immutable": false
+          },
+          {
+            "uid": "color",
+            "name": "color",
+            "type": "color",
+            "description": "",
+            "default_value": "#8B5CF6",
+            "immutable": false
+          }
+        ],
+        "states": null,
+        "initialization": {
+          "population_count": 300,
+          "placement": {
+            "type": "uniform",
+            "prompt_context": "Place pedestrians randomly in columns 0-11 (x=0..11), any row, uniformly."
+          }
+        },
+        "locked": false,
+        "created_at": "2026-07-21T18:16:56.084Z",
+        "updated_at": "2026-07-21T18:16:56.084Z"
+      }
+    ],
+    "environment": {
+      "uid": "environment",
+      "width": 69,
+      "height": 21,
+      "torus": false,
+      "shapes": [
+        {
+          "uid": "upper_block",
+          "name": "Upper Obstacle",
+          "description": "",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "color",
+              "type": "color",
+              "description": "",
+              "default_value": "#8B5CF6",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 29,
+              "y": 12
+            },
+            "width": {
+              "value": 36
+            },
+            "height": {
+              "value": 7
+            },
+            "fill": true
+          },
+          "locked": false
+        },
+        {
+          "uid": "lower_block",
+          "name": "Lower Obstacle",
+          "description": "",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "color",
+              "type": "color",
+              "description": "",
+              "default_value": "#3B82F6",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 29,
+              "y": 2
+            },
+            "width": {
+              "value": 36
+            },
+            "height": {
+              "value": 6
+            },
+            "fill": true
+          },
+          "locked": false
+        },
+        {
+          "uid": "exit_zone",
+          "name": "Exit Zone",
+          "description": "",
+          "type": "rectangle",
+          "layer": 2,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "color",
+              "type": "color",
+              "description": "",
+              "default_value": "#22C55E",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 68,
+              "y": 8
+            },
+            "width": {
+              "value": 1
+            },
+            "height": {
+              "value": 5
+            },
+            "fill": false
+          },
+          "locked": false
+        }
+      ],
+      "global_properties": null,
+      "collision_mode": "block"
+    },
+    "rules": [
+      {
+        "id": "remove_on_exit",
+        "name": "Remove Pedestrian Upon Reaching Exit",
+        "description": "",
+        "priority": 1,
+        "applies_to": [
+          "pedestrian"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "in",
+            "target_uid": "exit_zone"
+          }
+        ],
+        "actions": [
+          {
+            "type": "remove_agent"
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "remove_on_adjacent_exit",
+        "name": "Remove Pedestrian if Adjacent to Exit",
+        "description": "",
+        "priority": 1,
+        "applies_to": [
+          "pedestrian"
+        ],
+        "conditions": [
+          {
+            "type": "distance",
+            "operator": "lte",
+            "value": 1,
+            "target_uid": "exit_zone"
+          }
+        ],
+        "actions": [
+          {
+            "type": "remove_agent"
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_toward_exit_density_adjusted",
+        "name": "Move Toward Exit (density-adjusted speed)",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian"
+        ],
+        "conditions": [
+          {
+            "type": "composite",
+            "logic_operator": "NOT",
+            "sub_conditions": [
+              {
+                "type": "position",
+                "operator": "in",
+                "target_uid": "exit_zone"
+              }
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "exit_zone",
+            "speed": 0
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "density_dependent_speed",
+        "name": "Set Speed Based on Local Density",
+        "description": "",
+        "priority": 5,
+        "applies_to": [
+          "pedestrian"
+        ],
+        "conditions": [],
+        "actions": [
+          {
+            "type": "set_property",
+            "property_uid": "speed",
+            "value": {
+              "custom": "if local_density <= 4 then 1.0 else if local_density >= 8 then 0.07143 else 1.0 - 0.92857 * ((local_density - 4) / 4)"
+            }
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      }
+    ],
+    "interactions": null,
+    "events": null,
+    "images": null,
+    "widgets": [
+      {
+        "id": "remaining_pedestrians_monitor",
+        "type": "monitor",
+        "title": "Pedestrians Remaining",
+        "source": {
+          "type": "population",
+          "agent_uids": [
+            "pedestrian"
+          ]
+        },
+        "position": {
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 3
+        }
+      }
+    ]
+  },
+  "validation": {
+    "errors": null,
+    "warnings": null,
+    "simulation_ready": true
+  },
+  "created_at": "2026-07-21T18:16:41.455Z",
+  "updated_at": "2026-07-21T18:16:56.084Z",
+  "created_by": "dev.user",
+  "updated_by": "llm:openai"
+}

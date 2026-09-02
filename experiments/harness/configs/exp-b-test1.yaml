@@ -1,0 +1,32 @@
+# EXP-B Test 1 (RiMEA corridor, V1) — 3 deterministic integrity reps (32-rimea-protocol.md §1).
+experiment: exp-B1
+scenario: evacuation
+protocol_doc: experiments/30-evacuation/32-rimea-protocol.md
+
+base_sim_id: "6a5bb6dec44d001ef3a30eee"   # exp-B1-corridor-base (never run)
+model_id: "6a5bb6dec44d001ef3a30eea"
+
+n_reps: 3
+seed_base: 0
+seed_list: [1101, 1102, 1103]
+
+rep_mode: duplicate
+regenerate_per_rep: true
+
+run:
+  llm_execution_target: null
+  step_delay_ms: 1
+
+concurrency: 3
+poll:
+  interval_s: 2
+  timeout_s: null
+  llm_factor: 10
+
+collect:
+  export_format: csv
+  series: []
+  statistics: true
+  token_usage: false
+
+output_dir: results/exp-b/test-1/raw

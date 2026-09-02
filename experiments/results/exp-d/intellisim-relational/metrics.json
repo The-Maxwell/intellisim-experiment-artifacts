@@ -1,0 +1,29 @@
+{
+  "summary": {
+    "n": 10,
+    "mean_s": 416.8,
+    "ci95": [
+      414.97,
+      418.63
+    ],
+    "sd": 2.56,
+    "min": 413.5,
+    "max": 420.5,
+    "ratio_n600_over_n300_intellisim": 1.0922,
+    "ratio_n600_over_n300_netlogo": 1.0612,
+    "direction_match": true,
+    "relative_magnitude_comment": "IntelliSim +9.2% vs NetLogo +6.1%"
+  },
+  "egress_s": [
+    416.5,
+    415.0,
+    415.5,
+    415.0,
+    417.5,
+    420.5,
+    420.0,
+    413.5,
+    414.5,
+    420.0
+  ]
+}

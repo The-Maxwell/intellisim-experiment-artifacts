@@ -1,0 +1,18 @@
+Create an agent-based model of a contagious disease spreading through a
+population of people who move around an area.
+
+There are 200 people in a 50 x 50 grid area, and the area wraps around at
+the edges (a person who walks off one side reappears on the opposite
+side). Every step, each person takes one step in a random direction.
+
+Each person is either susceptible, infected, or recovered. At the start,
+just 2 people are infected and everyone else is susceptible. When a
+susceptible person is near at least one infected person (within a short
+distance), they become infected with a fixed probability each step. An
+infected person recovers after a fixed number of steps, and once
+recovered they are immune - they cannot be infected again and cannot
+infect anyone else.
+
+The simulation should stop automatically when there are no infected
+people left. I want to track how many people are susceptible, infected
+and recovered at every step.

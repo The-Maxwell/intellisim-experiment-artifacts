@@ -1,0 +1,24 @@
+{
+  "model_id": "6a6101f0ff82d466bfc892a1",
+  "sim_id": "6a6101f0ff82d466bfc892a7",
+  "termination": "condition_met",
+  "steps": 102,
+  "active_ms": 1498263,
+  "per_step_ms": 14688.9,
+  "final_counts": {
+    "ash": 10201
+  },
+  "completeness_all_ash": true,
+  "burning_first10": [
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36,
+    40
+  ]
+}

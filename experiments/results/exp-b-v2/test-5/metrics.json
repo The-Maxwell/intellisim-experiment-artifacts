@@ -1,0 +1,227 @@
+{
+ "test": "t5",
+ "n_obs": 300,
+ "reps": [
+  {
+   "rep": 1,
+   "seed": 1501,
+   "final_step": 231,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 2,
+   "seed": 1502,
+   "final_step": 337,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 3,
+   "seed": 1503,
+   "final_step": 311,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 4,
+   "seed": 1504,
+   "final_step": 337,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 5,
+   "seed": 1505,
+   "final_step": 330,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 6,
+   "seed": 1506,
+   "final_step": 320,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 7,
+   "seed": 1507,
+   "final_step": 314,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 8,
+   "seed": 1508,
+   "final_step": 329,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 9,
+   "seed": 1509,
+   "final_step": 323,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 10,
+   "seed": 1510,
+   "final_step": 338,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 11,
+   "seed": 1511,
+   "final_step": 337,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 12,
+   "seed": 1512,
+   "final_step": 317,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 13,
+   "seed": 1513,
+   "final_step": 280,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 14,
+   "seed": 1514,
+   "final_step": 336,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 15,
+   "seed": 1515,
+   "final_step": 328,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 16,
+   "seed": 1516,
+   "final_step": 321,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 17,
+   "seed": 1517,
+   "final_step": 316,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 18,
+   "seed": 1518,
+   "final_step": 326,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 19,
+   "seed": 1519,
+   "final_step": 286,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 20,
+   "seed": 1520,
+   "final_step": 244,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 21,
+   "seed": 1521,
+   "final_step": 327,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 22,
+   "seed": 1522,
+   "final_step": 296,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 23,
+   "seed": 1523,
+   "final_step": 330,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 24,
+   "seed": 1524,
+   "final_step": 314,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 25,
+   "seed": 1525,
+   "final_step": 335,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 26,
+   "seed": 1526,
+   "final_step": 291,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 27,
+   "seed": 1527,
+   "final_step": 313,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 28,
+   "seed": 1528,
+   "final_step": 327,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 29,
+   "seed": 1529,
+   "final_step": 317,
+   "termination": "condition_met"
+  },
+  {
+   "rep": 30,
+   "seed": 1530,
+   "final_step": 316,
+   "termination": "condition_met"
+  }
+ ],
+ "verdicts": {
+  "criterion_a_raw_first_displacement": {
+   "hits": 260,
+   "n": 300,
+   "pct": 86.7,
+   "wilson95": [
+    82.4,
+    90.1
+   ],
+   "pass": false
+  },
+  "walk_onset_metric": {
+   "hits": 279,
+   "n": 300,
+   "pct": 93.0,
+   "wilson95": [
+    89.5,
+    95.4
+   ],
+   "offsets": {
+    "-134": 1,
+    "-132": 1,
+    "-55": 1,
+    "-1": 1,
+    "0": 269,
+    "1": 9,
+    "2": 15,
+    "4": 3
+   },
+   "early_beyond_1": 3
+  },
+  "criterion_b_uniform_delays": {
+   "ks_D": 0.0602,
+   "p": 0.2185,
+   "range_steps": [
+    36.0,
+    331.9
+   ],
+   "pass": true
+  }
+ }
+}

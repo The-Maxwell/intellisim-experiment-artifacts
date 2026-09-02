@@ -1,0 +1,437 @@
+{
+  "id": "6a610e6dff82d466bf1f09bd",
+  "chat_id": "6a610e6dff82d466bf1f09be",
+  "model": {
+    "name": "exp-G-sir-attempt-5",
+    "description": "Spatial SIR (Susceptible-Infected-Recovered) contagion model with random movement. 200 people move randomly on a 50x50 toroidal grid. Susceptible become infected with fixed probability when near infected; infected recover after a set time and become immune. Stops when no infected remain. Dashboards show S/I/R counts by step.",
+    "is_spatial": true,
+    "spatial_cell_size": 0,
+    "llm_config": {
+      "target": {
+        "provider_uid": "",
+        "model_uid": ""
+      }
+    },
+    "simulation_config": {
+      "update_mode": "sequential",
+      "llm_simulation_generation_config": {
+        "target": {
+          "provider_uid": "",
+          "model_uid": ""
+        }
+      },
+      "llm_simulation_execution_config": {
+        "target": {
+          "provider_uid": "",
+          "model_uid": ""
+        },
+        "perception_radius": 0,
+        "interaction_radius": 0,
+        "memory_size": 0,
+        "parallel_workers": 0,
+        "retry_timeout_ms": 0,
+        "max_retries": 0,
+        "stream_batch_size": 0,
+        "default_strategy": {
+          "type": "",
+          "batch_size": 0,
+          "use_for_movement": false,
+          "use_for_interaction": false,
+          "use_for_properties": false,
+          "use_for_decisions": false,
+          "decision_frequency": 0,
+          "archetype_mode": "distribution"
+        }
+      },
+      "termination": {
+        "type": "population",
+        "operator": "eq",
+        "value": 0,
+        "target_uid": "person_infected"
+      }
+    },
+    "agents": [
+      {
+        "uid": "person_susceptible",
+        "name": "Susceptible Person",
+        "description": "A person who has never been infected and is susceptible to disease.",
+        "type": "agent",
+        "move_type": "movable",
+        "properties": [
+          {
+            "uid": "disease_state",
+            "name": "Disease State",
+            "type": "enum",
+            "description": "",
+            "default_value": "susceptible",
+            "allowed_values": [
+              "susceptible",
+              "infected",
+              "recovered"
+            ],
+            "immutable": false
+          },
+          {
+            "uid": "steps_infected",
+            "name": "Steps Infected",
+            "type": "number",
+            "description": "Steps since infection",
+            "min_value": 0,
+            "default_value": 0,
+            "immutable": false
+          },
+          {
+            "uid": "color",
+            "name": "color",
+            "type": "color",
+            "description": "",
+            "default_value": "#8B5CF6",
+            "immutable": false
+          }
+        ],
+        "states": [
+          "susceptible"
+        ],
+        "initialization": {
+          "population_count": 198,
+          "initial_state": "susceptible",
+          "placement": {
+            "type": "random"
+          }
+        },
+        "locked": false,
+        "created_at": "2026-07-22T18:39:53.286Z",
+        "updated_at": "2026-07-22T18:39:53.286Z"
+      },
+      {
+        "uid": "person_infected",
+        "name": "Infected Person",
+        "description": "A person who is currently infected and can spread the disease.",
+        "type": "agent",
+        "move_type": "movable",
+        "properties": [
+          {
+            "uid": "disease_state",
+            "name": "Disease State",
+            "type": "enum",
+            "description": "",
+            "default_value": "infected",
+            "allowed_values": [
+              "susceptible",
+              "infected",
+              "recovered"
+            ],
+            "immutable": false
+          },
+          {
+            "uid": "steps_infected",
+            "name": "Steps Infected",
+            "type": "number",
+            "description": "Steps since infection",
+            "min_value": 0,
+            "default_value": 0,
+            "immutable": false
+          },
+          {
+            "uid": "color",
+            "name": "color",
+            "type": "color",
+            "description": "",
+            "default_value": "#3B82F6",
+            "immutable": false
+          }
+        ],
+        "states": [
+          "infected"
+        ],
+        "initialization": {
+          "population_count": 2,
+          "initial_state": "infected",
+          "placement": {
+            "type": "random"
+          }
+        },
+        "locked": false,
+        "created_at": "2026-07-22T18:39:53.286Z",
+        "updated_at": "2026-07-22T18:39:53.286Z"
+      },
+      {
+        "uid": "person_recovered",
+        "name": "Recovered Person",
+        "description": "A person who has recovered from infection and is no longer susceptible or infectious.",
+        "type": "agent",
+        "move_type": "movable",
+        "properties": [
+          {
+            "uid": "disease_state",
+            "name": "Disease State",
+            "type": "enum",
+            "description": "",
+            "default_value": "recovered",
+            "allowed_values": [
+              "susceptible",
+              "infected",
+              "recovered"
+            ],
+            "immutable": false
+          },
+          {
+            "uid": "steps_infected",
+            "name": "Steps Infected",
+            "type": "number",
+            "description": "Steps since infection",
+            "min_value": 0,
+            "default_value": 0,
+            "immutable": false
+          },
+          {
+            "uid": "color",
+            "name": "color",
+            "type": "color",
+            "description": "",
+            "default_value": "#22C55E",
+            "immutable": false
+          }
+        ],
+        "states": [
+          "recovered"
+        ],
+        "initialization": {
+          "population_count": 0,
+          "initial_state": "recovered",
+          "placement": {
+            "type": "random"
+          }
+        },
+        "locked": false,
+        "created_at": "2026-07-22T18:39:53.286Z",
+        "updated_at": "2026-07-22T18:39:53.286Z"
+      }
+    ],
+    "environment": {
+      "uid": "environment",
+      "width": 50,
+      "height": 50,
+      "torus": true,
+      "shapes": null,
+      "global_properties": null
+    },
+    "rules": [
+      {
+        "id": "move_randomly",
+        "name": "Move Randomly",
+        "description": "",
+        "priority": 1,
+        "applies_to": [
+          "person_susceptible",
+          "person_infected",
+          "person_recovered"
+        ],
+        "conditions": null,
+        "actions": [
+          {
+            "type": "move",
+            "speed": 1,
+            "direction": 0
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "susceptible_infection",
+        "name": "Infect Susceptible When Near Infected",
+        "description": "",
+        "priority": 2,
+        "applies_to": [
+          "person_susceptible"
+        ],
+        "conditions": [
+          {
+            "type": "proximity",
+            "operator": "lte",
+            "radius": 1,
+            "target_uid": "person_infected"
+          }
+        ],
+        "actions": [
+          {
+            "type": "call_llm",
+            "llm_prompt_context": "With probability 0.3 each step, susceptible near infected become infected."
+          },
+          {
+            "type": "transition",
+            "new_state": "infected"
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "infected_tick",
+        "name": "Infected Step Counter",
+        "description": "",
+        "priority": 3,
+        "applies_to": [
+          "person_infected"
+        ],
+        "conditions": null,
+        "actions": [
+          {
+            "type": "modify_property",
+            "property_uid": "steps_infected",
+            "modifier": "increment"
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "infected_recovery",
+        "name": "Infected Recovery",
+        "description": "",
+        "priority": 4,
+        "applies_to": [
+          "person_infected"
+        ],
+        "conditions": [
+          {
+            "type": "property",
+            "property_uid": "steps_infected",
+            "operator": "gte",
+            "value": 10
+          }
+        ],
+        "actions": [
+          {
+            "type": "transition",
+            "new_state": "recovered"
+          },
+          {
+            "type": "set_property",
+            "property_uid": "steps_infected",
+            "value": 0
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      }
+    ],
+    "interactions": null,
+    "events": null,
+    "images": null,
+    "widgets": [
+      {
+        "id": "monitor_susceptible",
+        "type": "monitor",
+        "title": "Susceptible Count",
+        "source": {
+          "type": "population",
+          "agent_uids": [
+            "person_susceptible"
+          ]
+        },
+        "position": {
+          "x": 0,
+          "y": 0,
+          "w": 3,
+          "h": 2
+        }
+      },
+      {
+        "id": "monitor_infected",
+        "type": "monitor",
+        "title": "Infected Count",
+        "source": {
+          "type": "population",
+          "agent_uids": [
+            "person_infected"
+          ]
+        },
+        "position": {
+          "x": 0,
+          "y": 2,
+          "w": 3,
+          "h": 2
+        }
+      },
+      {
+        "id": "monitor_recovered",
+        "type": "monitor",
+        "title": "Recovered Count",
+        "source": {
+          "type": "population",
+          "agent_uids": [
+            "person_recovered"
+          ]
+        },
+        "position": {
+          "x": 0,
+          "y": 4,
+          "w": 3,
+          "h": 2
+        }
+      },
+      {
+        "id": "linechart_sir",
+        "type": "line_chart",
+        "title": "SIR Over Time",
+        "series": [
+          {
+            "label": "Susceptible",
+            "color": "#1f77b4",
+            "source": {
+              "type": "population",
+              "agent_uids": [
+                "person_susceptible"
+              ]
+            }
+          },
+          {
+            "label": "Infected",
+            "color": "#d62728",
+            "source": {
+              "type": "population",
+              "agent_uids": [
+                "person_infected"
+              ]
+            }
+          },
+          {
+            "label": "Recovered",
+            "color": "#2ca02c",
+            "source": {
+              "type": "population",
+              "agent_uids": [
+                "person_recovered"
+              ]
+            }
+          }
+        ],
+        "position": {
+          "x": 4,
+          "y": 0,
+          "w": 8,
+          "h": 6
+        }
+      }
+    ]
+  },
+  "validation": {
+    "errors": null,
+    "warnings": null,
+    "simulation_ready": true
+  },
+  "created_at": "2026-07-22T18:39:41.82Z",
+  "updated_at": "2026-07-22T18:39:53.286Z",
+  "created_by": "dev.user",
+  "updated_by": "llm:openai"
+}

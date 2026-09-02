@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "experiment": "exp-C-v2",
+  "protocol_doc": "experiments/30-evacuation/33-sfpe-protocol.md",
+  "protocol_commit": "907cadc72e0a97307b938a14d06b5372fb375b21",
+  "created_at": "2026-08-03T22:56:24+0300",
+  "engine_commit": "bc25188aad181d92a379c207292fcdcb8fa57279",
+  "engine_dirty": true,
+  "model_id": "6a70f047b89eb8c667ee539e",
+  "model_snapshot_path": "raw/model-snapshot.json",
+  "base_sim_id": "6a70f25bb89eb8c667f0a099",
+  "sim_ids": [
+    "6a70f25bb89eb8c667f0a099",
+    "6a70f268b89eb8c667f0a09a",
+    "6a70f268b89eb8c667f0a09b",
+    "6a70f268b89eb8c667f0a09c"
+  ],
+  "seeds": [
+    11,
+    12,
+    13
+  ],
+  "config_path": "harness/configs/exp-c-v2-pilot.yaml",
+  "harness_args": "harness/ensemble.py configs/exp-c-v2-pilot.yaml",
+  "notes": "",
+  "runs": [
+    {
+      "rep": 1,
+      "seed": 11,
+      "sim_id": "6a70f268b89eb8c667f0a09a",
+      "run_seq": 1,
+      "status": "finished",
+      "final_step": 288,
+      "termination_reason": "condition_met",
+      "active_duration_ms": 10461,
+      "files": {
+        "steps": "raw/6a70f268b89eb8c667f0a09a-rep1-steps.csv",
+        "simulation": "raw/6a70f268b89eb8c667f0a09a-rep1-simulation.json"
+      },
+      "token_usage_total": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0,
+        "calls": 0,
+        "latency_ms": 0
+      },
+      "error": null
+    },
+    {
+      "rep": 2,
+      "seed": 12,
+      "sim_id": "6a70f268b89eb8c667f0a09b",
+      "run_seq": 1,
+      "status": "finished",
+      "final_step": 287,
+      "termination_reason": "condition_met",
+      "active_duration_ms": 10425,
+      "files": {
+        "steps": "raw/6a70f268b89eb8c667f0a09b-rep2-steps.csv",
+        "simulation": "raw/6a70f268b89eb8c667f0a09b-rep2-simulation.json"
+      },
+      "token_usage_total": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0,
+        "calls": 0,
+        "latency_ms": 0
+      },
+      "error": null
+    },
+    {
+      "rep": 3,
+      "seed": 13,
+      "sim_id": "6a70f268b89eb8c667f0a09c",
+      "run_seq": 1,
+      "status": "finished",
+      "final_step": 286,
+      "termination_reason": "condition_met",
+      "active_duration_ms": 10316,
+      "files": {
+        "steps": "raw/6a70f268b89eb8c667f0a09c-rep3-steps.csv",
+        "simulation": "raw/6a70f268b89eb8c667f0a09c-rep3-simulation.json"
+      },
+      "token_usage_total": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0,
+        "calls": 0,
+        "latency_ms": 0
+      },
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "attempt": 4,
+  "model_id": "6a610e59ff82d466bf1e346e",
+  "chat_id": "6a610e59ff82d466bf1e346f",
+  "sim_id": "6a610e61ff82d466bf1e7d3e",
+  "sim_ready": true,
+  "sim_ok": true,
+  "gen_latency_ms": 7202,
+  "tokens": {
+    "prompt_tokens": 2821,
+    "completion_tokens": 950,
+    "reasoning_tokens": 0,
+    "total_tokens": 3771,
+    "calls": 1,
+    "latency_ms": 7202
+  }
+}

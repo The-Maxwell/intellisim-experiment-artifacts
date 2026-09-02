@@ -1,0 +1,134 @@
+{
+ "source": "results/exp-c-v2/pilot",
+ "n_reps": 3,
+ "n_censored": 0,
+ "T_first_mean_ci": [
+  1.2,
+  -0.09079581890884247,
+  2.4907958189088424
+ ],
+ "problems": [
+  "rep 1: t(100)=86.4 != final_step*dt=86.7",
+  "rep 2: t(100)=85.5 != final_step*dt=85.8",
+  "rep 3: t(100)=85.5 != final_step*dt=85.8"
+ ],
+ "verdicts": {
+  "criterion_1_T_drain": {
+   "band": [
+    72.6,
+    98.3
+   ],
+   "mean": 84.6,
+   "ci": [
+    NaN,
+    NaN
+   ],
+   "censored": 0,
+   "pass": false
+  },
+  "criterion_2_Fs": {
+   "band": [
+    1.0,
+    1.4
+   ],
+   "target_band": [
+    1.2,
+    1.3
+   ],
+   "mean": 1.2995451591942822,
+   "ci": [
+    NaN,
+    NaN
+   ],
+   "pass": false,
+   "target_holds": false
+  },
+  "criterion_3_vfree": {
+   "band": [
+    1.19,
+    1.34
+   ],
+   "mean": 1.3618726943880424,
+   "ci": [
+    NaN,
+    NaN
+   ],
+   "endpoint_mean": 1.240478372721602,
+   "endpoint_ci": [
+    NaN,
+    NaN
+   ],
+   "n_reps": 1,
+   "pass": false
+  },
+  "criterion_4_T_total": {
+   "band": [
+    73.7,
+    99.7
+   ],
+   "band_center": 86.7,
+   "mean": 85.8,
+   "ci": [
+    84.50920418109116,
+    87.09079581890883
+   ],
+   "pass": true
+  }
+ },
+ "reps": [
+  {
+   "rep": 1,
+   "seed": 11,
+   "sim_id": "6a70f1c7b89eb8c667efdba7",
+   "termination_reason": "condition_met",
+   "censored": false,
+   "final_step": 289,
+   "T_first": 1.7999999999999998,
+   "T_total": 86.39999999999999,
+   "T_drain": 84.6,
+   "Fc": 1.169590643274854,
+   "Fs": 1.2995451591942822,
+   "vfree": null,
+   "vfree_endpoint": null,
+   "n_vfree": 1,
+   "vfree_window": "insufficient",
+   "pen": 0
+  },
+  {
+   "rep": 2,
+   "seed": 12,
+   "sim_id": "6a70f1c7b89eb8c667efdba8",
+   "termination_reason": "condition_met",
+   "censored": false,
+   "final_step": 286,
+   "T_first": 0.8999999999999999,
+   "T_total": 85.5,
+   "T_drain": 84.6,
+   "Fc": 1.169590643274854,
+   "Fs": 1.2995451591942822,
+   "vfree": null,
+   "vfree_endpoint": null,
+   "n_vfree": 0,
+   "vfree_window": "insufficient",
+   "pen": 0
+  },
+  {
+   "rep": 3,
+   "seed": 13,
+   "sim_id": "6a70f1c7b89eb8c667efdba9",
+   "termination_reason": "condition_met",
+   "censored": false,
+   "final_step": 286,
+   "T_first": 0.8999999999999999,
+   "T_total": 85.5,
+   "T_drain": 84.6,
+   "Fc": 1.169590643274854,
+   "Fs": 1.2995451591942822,
+   "vfree": 1.3618726943880424,
+   "vfree_endpoint": 1.240478372721602,
+   "n_vfree": 6,
+   "vfree_window": "2-11",
+   "pen": 0
+  }
+ ]
+}

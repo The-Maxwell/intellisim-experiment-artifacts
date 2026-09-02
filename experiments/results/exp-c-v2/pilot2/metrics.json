@@ -1,0 +1,130 @@
+{
+ "source": "results/exp-c-v2/pilot2",
+ "n_reps": 3,
+ "n_censored": 0,
+ "T_first_mean_ci": [
+  1.2,
+  0.4547586864841362,
+  1.9452413135158637
+ ],
+ "problems": [],
+ "verdicts": {
+  "criterion_1_T_drain": {
+   "band": [
+    72.6,
+    98.3
+   ],
+   "mean": 84.6,
+   "ci": [
+    84.6,
+    84.6
+   ],
+   "censored": 0,
+   "pass": true
+  },
+  "criterion_2_Fs": {
+   "band": [
+    1.0,
+    1.4
+   ],
+   "target_band": [
+    1.2,
+    1.3
+   ],
+   "mean": 1.299545159194282,
+   "ci": [
+    1.2995451591942815,
+    1.2995451591942824
+   ],
+   "pass": true,
+   "target_holds": true
+  },
+  "criterion_3_vfree": {
+   "band": [
+    1.19,
+    1.34
+   ],
+   "mean": 1.2902607016226733,
+   "ci": [
+    1.2902607016226733,
+    1.2902607016226733
+   ],
+   "endpoint_mean": 1.1306418645838183,
+   "endpoint_ci": [
+    1.1306418645838183,
+    1.1306418645838183
+   ],
+   "n_reps": 1,
+   "pass": true
+  },
+  "criterion_4_T_total": {
+   "band": [
+    73.7,
+    99.7
+   ],
+   "band_center": 86.7,
+   "mean": 85.8,
+   "ci": [
+    85.05475868648413,
+    86.54524131351586
+   ],
+   "pass": true
+  }
+ },
+ "reps": [
+  {
+   "rep": 1,
+   "seed": 11,
+   "sim_id": "6a70f268b89eb8c667f0a09a",
+   "termination_reason": "condition_met",
+   "censored": false,
+   "final_step": 288,
+   "T_first": 1.5,
+   "T_total": 86.1,
+   "T_drain": 84.6,
+   "Fc": 1.169590643274854,
+   "Fs": 1.2995451591942822,
+   "vfree": 1.2902607016226733,
+   "vfree_endpoint": 1.1306418645838183,
+   "n_vfree": 5,
+   "vfree_window": "2-11",
+   "pen": 0
+  },
+  {
+   "rep": 2,
+   "seed": 12,
+   "sim_id": "6a70f268b89eb8c667f0a09b",
+   "termination_reason": "condition_met",
+   "censored": false,
+   "final_step": 287,
+   "T_first": 1.2,
+   "T_total": 85.8,
+   "T_drain": 84.6,
+   "Fc": 1.1695906432748537,
+   "Fs": 1.299545159194282,
+   "vfree": null,
+   "vfree_endpoint": null,
+   "n_vfree": 0,
+   "vfree_window": "insufficient",
+   "pen": 0
+  },
+  {
+   "rep": 3,
+   "seed": 13,
+   "sim_id": "6a70f268b89eb8c667f0a09c",
+   "termination_reason": "condition_met",
+   "censored": false,
+   "final_step": 286,
+   "T_first": 0.8999999999999999,
+   "T_total": 85.5,
+   "T_drain": 84.6,
+   "Fc": 1.169590643274854,
+   "Fs": 1.2995451591942822,
+   "vfree": null,
+   "vfree_endpoint": null,
+   "n_vfree": 0,
+   "vfree_window": "insufficient",
+   "pen": 0
+  }
+ ]
+}

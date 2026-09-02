@@ -1,0 +1,218 @@
+<experiments>
+  <!-- EXP-D baseline ensembles (34-docking-protocol.md §3.1; config = FACTSHEET.md
+       "EXP-D fixed configuration", D31). Pure Shortest Route mode, Narrow
+       Corridors-Horizontal width 4, N=300, Exit-width 4, Moving-speed 1.0,
+       Initial-position 15. Every slider pinned explicitly so the saved interface
+       state cannot leak into runs. Per-tick metric: remaining evacuees.
+       Termination: none left (model's own), cap 5000 ticks.
+       Seeding (spec §6.2): pilot 19900+run (19901..19903), main 20000+run
+       (20001..20030, pre-registered in FACTSHEET/D31). -->
+  <experiment name="exp-d-pilot" repetitions="3" runMetricsEveryStep="true">
+    <setup>random-seed (19900 + behaviorspace-run-number)
+setup</setup>
+    <go>go</go>
+    <timeLimit steps="5000"/>
+    <exitCondition>not any? evacuees</exitCondition>
+    <metric>count evacuees</metric>
+    <enumeratedValueSet variable="Number-of-Evacuees">
+      <value value="300"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Moving-pattern">
+      <value value="&quot;Shortest Route&quot;"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Barriers-mode">
+      <value value="&quot;Narrow Corridors-Horizontal&quot;"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Corridor-width">
+      <value value="4"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Exit-width">
+      <value value="4"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Moving-speed">
+      <value value="1.0"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Initial-position">
+      <value value="15"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Probability-competing">
+      <value value="50"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Percent-of-BNE_evacuees">
+      <value value="50"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Percent-of-RFleaders">
+      <value value="20"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Radius">
+      <value value="2"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Barriers-side-length">
+      <value value="10"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="weight-Ud">
+      <value value="2.0"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="weight-Uec">
+      <value value="2.0"/>
+    </enumeratedValueSet>
+  </experiment>
+  <!-- Route-usage probe (differences-table evidence): counts evacuees inside each
+       passage band within the barrier span each tick. Expectation from Chebyshev
+       hop-count analysis: top/bottom stay ~0 - every spawn cell routes central. -->
+  <experiment name="exp-d-route-probe" repetitions="1" runMetricsEveryStep="true">
+    <setup>random-seed 19999
+setup</setup>
+    <go>go</go>
+    <timeLimit steps="5000"/>
+    <exitCondition>not any? evacuees</exitCondition>
+    <metric>count evacuees</metric>
+    <metric>count evacuees with [pxcor &gt;= -5 and pxcor &lt;= 30 and pycor &gt;= 9]</metric>
+    <metric>count evacuees with [pxcor &gt;= -5 and pxcor &lt;= 30 and pycor &lt;= -9]</metric>
+    <metric>count evacuees with [pxcor &gt;= -5 and pxcor &lt;= 30 and pycor &gt;= -2 and pycor &lt;= 1]</metric>
+    <enumeratedValueSet variable="Number-of-Evacuees">
+      <value value="300"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Moving-pattern">
+      <value value="&quot;Shortest Route&quot;"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Barriers-mode">
+      <value value="&quot;Narrow Corridors-Horizontal&quot;"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Corridor-width">
+      <value value="4"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Exit-width">
+      <value value="4"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Moving-speed">
+      <value value="1.0"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Initial-position">
+      <value value="15"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Probability-competing">
+      <value value="50"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Percent-of-BNE_evacuees">
+      <value value="50"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Percent-of-RFleaders">
+      <value value="20"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Radius">
+      <value value="2"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Barriers-side-length">
+      <value value="10"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="weight-Ud">
+      <value value="2.0"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="weight-Uec">
+      <value value="2.0"/>
+    </enumeratedValueSet>
+  </experiment>
+  <!-- Relational check (protocol §3.5 partial-docking fallback): double N -> 600,
+       10 reps, seeds 20101..20110; all other sliders identical. -->
+  <experiment name="exp-d-relational-n600" repetitions="10" runMetricsEveryStep="true">
+    <setup>random-seed (20100 + behaviorspace-run-number)
+setup</setup>
+    <go>go</go>
+    <timeLimit steps="8000"/>
+    <exitCondition>not any? evacuees</exitCondition>
+    <metric>count evacuees</metric>
+    <enumeratedValueSet variable="Number-of-Evacuees">
+      <value value="600"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Moving-pattern">
+      <value value="&quot;Shortest Route&quot;"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Barriers-mode">
+      <value value="&quot;Narrow Corridors-Horizontal&quot;"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Corridor-width">
+      <value value="4"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Exit-width">
+      <value value="4"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Moving-speed">
+      <value value="1.0"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Initial-position">
+      <value value="15"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Probability-competing">
+      <value value="50"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Percent-of-BNE_evacuees">
+      <value value="50"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Percent-of-RFleaders">
+      <value value="20"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Radius">
+      <value value="2"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Barriers-side-length">
+      <value value="10"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="weight-Ud">
+      <value value="2.0"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="weight-Uec">
+      <value value="2.0"/>
+    </enumeratedValueSet>
+  </experiment>
+  <experiment name="exp-d-baseline" repetitions="30" runMetricsEveryStep="true">
+    <setup>random-seed (20000 + behaviorspace-run-number)
+setup</setup>
+    <go>go</go>
+    <timeLimit steps="5000"/>
+    <exitCondition>not any? evacuees</exitCondition>
+    <metric>count evacuees</metric>
+    <enumeratedValueSet variable="Number-of-Evacuees">
+      <value value="300"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Moving-pattern">
+      <value value="&quot;Shortest Route&quot;"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Barriers-mode">
+      <value value="&quot;Narrow Corridors-Horizontal&quot;"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Corridor-width">
+      <value value="4"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Exit-width">
+      <value value="4"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Moving-speed">
+      <value value="1.0"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Initial-position">
+      <value value="15"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Probability-competing">
+      <value value="50"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Percent-of-BNE_evacuees">
+      <value value="50"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Percent-of-RFleaders">
+      <value value="20"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Radius">
+      <value value="2"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="Barriers-side-length">
+      <value value="10"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="weight-Ud">
+      <value value="2.0"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="weight-Uec">
+      <value value="2.0"/>
+    </enumeratedValueSet>
+  </experiment>
+</experiments>

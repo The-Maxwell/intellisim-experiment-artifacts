@@ -1,0 +1,85 @@
+[
+  {
+    "edit": "E1",
+    "field": "agents",
+    "old": [
+      "tree"
+    ],
+    "new": [
+      "tree",
+      "burning_tree",
+      "ash"
+    ],
+    "why": "no state-filtered proximity + no target-side interaction conditions -> encode fire state as archetype (transform-based)"
+  },
+  {
+    "edit": "E2",
+    "field": "rules",
+    "old": [
+      "ignite_left_edge_trees",
+      "spread_fire_to_neighbors",
+      "burn_out_tree"
+    ],
+    "new": [
+      "ignite_left_edge",
+      "spread_fire",
+      "burn_out"
+    ],
+    "why": "transform-based ignite/spread/burnout; r=1.0 inclusive = von Neumann; step lte 1 + execute_once is numbering-agnostic"
+  },
+  {
+    "edit": "E3",
+    "field": "interactions",
+    "old": [
+      "ignite_neighboring_tree"
+    ],
+    "new": [],
+    "why": "interaction target_actions apply unconditionally to every target in radius - would re-ignite ash"
+  },
+  {
+    "edit": "E4",
+    "field": "termination",
+    "old": {
+      "type": "population",
+      "operator": "eq",
+      "value": 0,
+      "target_uid": "tree",
+      "sub_conditions": [
+        {
+          "type": "state",
+          "operator": "eq",
+          "value": "burning"
+        }
+      ]
+    },
+    "new": {
+      "type": "population",
+      "operator": "eq",
+      "value": 0,
+      "target_uid": "burning_tree"
+    },
+    "why": "clean per-archetype count; the generated sub_conditions state filter is not honored by the population condition"
+  },
+  {
+    "edit": "E5",
+    "field": "widgets",
+    "old": [
+      "burn_fraction_monitor",
+      "fire_right_edge_monitor",
+      "final_summary_table"
+    ],
+    "new": [
+      "remaining_trees",
+      "burning_now",
+      "burned_total"
+    ],
+    "why": "generated widgets referenced the removed state/was_burned properties; replaced with per-archetype population monitors"
+  },
+  {
+    "edit": "E6",
+    "field": "simulation_config.update_mode",
+    "old": "sequential",
+    "new": "synchronous",
+    "why": "sequential mode makes spread order-dependent (a tree transformed to ash mid-step is invisible to later-evaluated neighbours); synchronous clone/commit gives complete one-ring-per-step propagation"
+  }
+]

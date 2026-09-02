@@ -1,0 +1,50 @@
+{
+  "netlogo": {
+    "n": 30,
+    "mean_s": 416.78,
+    "ci95": [
+      415.75,
+      417.82
+    ],
+    "sd": 2.78,
+    "min": 411.5,
+    "max": 422.0
+  },
+  "intellisim": {
+    "n": 30,
+    "mean_s": 381.63,
+    "ci95": [
+      381.06,
+      382.2
+    ],
+    "sd": 1.53,
+    "min": 378.5,
+    "max": 385.0,
+    "statuses": {
+      "finished": 30
+    }
+  },
+  "ks": {
+    "D": 1.0,
+    "p": 1.6911233892144742e-17,
+    "reject_at_0.05": true
+  },
+  "tost": {
+    "margin_abs_s": 62.52,
+    "diff_s": -35.15,
+    "diff_rel": -0.0843,
+    "p_lower": 0.0,
+    "p_upper": 4.939392047329779e-65,
+    "ci90": [
+      -36.12,
+      -34.18
+    ],
+    "equivalent": true
+  },
+  "parity": {
+    "pre_registered": "KS fail-to-reject AND TOST pass",
+    "ks_fail_to_reject": false,
+    "tost_pass": true,
+    "verdict": "partial docking (documented differences)"
+  }
+}

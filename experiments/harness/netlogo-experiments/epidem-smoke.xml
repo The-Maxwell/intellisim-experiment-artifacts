@@ -1,0 +1,27 @@
+<experiments>
+  <!-- Phase-1 smoke: 3 reps, per-tick S/I/R series (the EXP-G recording mode).
+       Reporters verified against the installed epiDEM Basic.nlogox (NetLogo
+       7.0.0, D22): turtles-own infected?/cured?; go stops when no infected.
+       No <?xml?> declaration: NetLogo's LabLoader prepends its own header. -->
+  <experiment name="epidem-smoke" repetitions="3" runMetricsEveryStep="true">
+    <setup>random-seed (425000 + behaviorspace-run-number)
+setup</setup>
+    <go>go</go>
+    <exitCondition>all? turtles [ not infected? ]</exitCondition>
+    <metric>count turtles with [ not infected? and not cured? ]</metric>
+    <metric>count turtles with [ infected? ]</metric>
+    <metric>count turtles with [ cured? ]</metric>
+    <enumeratedValueSet variable="initial-people">
+      <value value="150"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="infection-chance">
+      <value value="65"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="recovery-chance">
+      <value value="75"/>
+    </enumeratedValueSet>
+    <enumeratedValueSet variable="average-recovery-time">
+      <value value="30"/>
+    </enumeratedValueSet>
+  </experiment>
+</experiments>

@@ -1,0 +1,29 @@
+# Update repository-code and the preferred-citation DOI once the repository is
+# published and the article DOI is minted.
+cff-version: 1.2.0
+message: "If you use this software or the accompanying experiment data, please cite the article below."
+type: software
+title: "IntelliSim: an LLM-driven meta-system for agent-based modeling"
+version: 0.1.2
+date-released: 2026-08-08
+license: PolyForm-Noncommercial-1.0.0
+authors:
+  - family-names: Pryshchepa
+    given-names: Vladyslav
+    orcid: "https://orcid.org/0009-0002-7627-0456"
+repository-code: "https://github.com/The-Maxwell/intellisim-experiment-artifacts"
+preferred-citation:
+  type: conference-paper
+  title: "An LLM-Driven Metasystem for Agent-Based Modeling: Architecture, Execution Strategies, and Experimental Validation on Emergency Scenarios"
+  authors:
+    - family-names: Pryshchepa
+      given-names: Vladyslav
+      orcid: "https://orcid.org/0009-0002-7627-0456"
+    - family-names: Zadorozhnii
+      given-names: Artem
+      orcid: "https://orcid.org/0000-0002-3424-7293"
+  collection-title: "Lecture Notes in Networks and Systems (MODS 2026)"
+  publisher:
+    name: Springer
+  year: 2026
+  notes: "To appear. DOI to be added upon publication."

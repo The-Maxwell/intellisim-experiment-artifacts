@@ -1,0 +1,29 @@
+{
+ "test": "t7b",
+ "verdicts": {
+  "criterion_a_95pct_within_5pct": {
+   "within": 212,
+   "qualifying": 212,
+   "dropped": 1288,
+   "pct": 100.0,
+   "pass": true
+  },
+  "criterion_b_histogram_exact": {
+   "pass": true
+  },
+  "per_class_n": {
+   "class_v160": 37,
+   "class_v130": 46,
+   "class_v100": 46,
+   "class_v115": 44,
+   "class_v145": 39
+  },
+  "per_class_max_dev_pct": {
+   "class_v160": 0.0,
+   "class_v130": 0.51,
+   "class_v100": 1.33,
+   "class_v115": 0.29,
+   "class_v145": 1.15
+  }
+ }
+}

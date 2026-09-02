@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "experiment": "exp-B4-v2-N150",
+  "protocol_doc": "experiments/30-evacuation/32-rimea-protocol.md",
+  "protocol_commit": "f23b4ccb9c68fe5d6f1ab54b379b841ca2870109",
+  "created_at": "2026-08-03T23:09:49+0300",
+  "engine_commit": "55a7a6b5e1876b27e30f4b19716ef01532e789bb",
+  "engine_dirty": false,
+  "model_id": "6a70f418b89eb8c667f9100a",
+  "model_snapshot_path": "raw/model-snapshot.json",
+  "base_sim_id": "6a70f418b89eb8c667f9100c",
+  "sim_ids": [
+    "6a70f418b89eb8c667f9100c",
+    "6a70f58db89eb8c667034a3a",
+    "6a70f58db89eb8c667034a3b",
+    "6a70f58db89eb8c667034a39",
+    "6a70f5acb89eb8c667046fc3",
+    "6a70f5acb89eb8c667046fc4",
+    "6a70f5acb89eb8c667046fc5",
+    "6a70f5d1b89eb8c667058d5a",
+    "6a70f5d3b89eb8c667058eab",
+    "6a70f5d4b89eb8c667058eac",
+    "6a70f600b89eb8c66706ae9f"
+  ],
+  "seeds": [
+    411,
+    412,
+    413,
+    414,
+    415,
+    416,
+    417,
+    418,
+    419,
+    420
+  ],
+  "config_path": "harness/configs/exp-b-v2-t4-N150.yaml",
+  "harness_args": "harness/ensemble.py configs/exp-b-v2-t4-N150.yaml",
+  "notes": "",
+  "runs": [
+    {
+      "rep": 1,
+      "seed": 411,
+      "sim_id": "6a70f58db89eb8c667034a3b",
+      "run_seq": 1,
+      "status": "finished",
+      "final_step": 600,
+      "termination_reason": "max_steps",
+      "active_duration_ms": 27343,
+      "files": {
+        "steps": "raw/6a70f58db89eb8c667034a3b-rep1-steps.csv",
+        "simulation": "raw/6a70f58db89eb8c667034a3b-rep1-simulation.json"
+      },
+      "token_usage_total": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0,
+        "calls": 0,
+        "latency_ms": 0
+      },
+      "error": null
+    },
+    {
+      "rep": 2,
+      "seed": 412,
+      "sim_id": "6a70f58db89eb8c667034a39",
+      "run_seq": 1,
+      "status": "finished",
+      "final_step": 600,
+      "termination_reason": "max_steps",
+      "active_duration_ms": 27980,
+      "files": {
+        "steps": "raw/6a70f58db89eb8c667034a39-rep2-steps.csv",
+        "simulation": "raw/6a70f58db89eb8c667034a39-rep2-simulation.json"
+      },
+      "token_usage_total": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0,
+        "calls": 0,
+        "latency_ms": 0
+      },
+      "error": null
+    },
+    {
+      "rep": 3,
+      "seed": 413,
+      "sim_id": "6a70f58db89eb8c667034a3a",
+      "run_seq": 1,
+      "status": "finished",
+      "final_step": 600,
+      "termination_reason": "max_steps",
+      "active_duration_ms": 27703,
+      "files": {
+        "steps": "raw/6a70f58db89eb8c667034a3a-rep3-steps.csv",
+        "simulation": "raw/6a70f58db89eb8c667034a3a-rep3-simulation.json"
+      },
+      "token_usage_total": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0,
+        "calls": 0,
+        "latency_ms": 0
+      },
+      "error": null
+    },
+    {
+      "rep": 4,
+      "seed": 414,
+      "sim_id": "6a70f5acb89eb8c667046fc3",
+      "run_seq": 1,
+      "status": "finished",
+      "final_step": 600,
+      "termination_reason": "max_steps",
+      "active_duration_ms": 33093,
+      "files": {
+        "steps": "raw/6a70f5acb89eb8c667046fc3-rep4-steps.csv",
+        "simulation": "raw/6a70f5acb89eb8c667046fc3-rep4-simulation.json"
+      },
+      "token_usage_total": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0,
+        "calls": 0,
+        "latency_ms": 0
+      },
+      "error": null
+    },
+    {
+      "rep": 5,
+      "seed": 415,
+      "sim_id": "6a70f5acb89eb8c667046fc4",
+      "run_seq": 1,
+      "status": "finished",
+      "final_step": 600,
+      "termination_reason": "max_steps",
+      "active_duration_ms": 34311,
+      "files": {
+        "steps": "raw/6a70f5acb89eb8c667046fc4-rep5-steps.csv",
+        "simulation": "raw/6a70f5acb89eb8c667046fc4-rep5-simulation.json"
+      },
+      "token_usage_total": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0,
+        "calls": 0,
+        "latency_ms": 0
+      },
+      "error": null
+    },
+    {
+      "rep": 6,
+      "seed": 416,
+      "sim_id": "6a70f5acb89eb8c667046fc5",
+      "run_seq": 1,
+      "status": "finished",
+      "final_step": 600,
+      "termination_reason": "max_steps",
+      "active_duration_ms": 34449,
+      "files": {
+        "steps": "raw/6a70f5acb89eb8c667046fc5-rep6-steps.csv",
+        "simulation": "raw/6a70f5acb89eb8c667046fc5-rep6-simulation.json"
+      },
+      "token_usage_total": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0,
+        "calls": 0,
+        "latency_ms": 0
+      },
+      "error": null
+    },
+    {
+      "rep": 7,
+      "seed": 417,
+      "sim_id": "6a70f5d1b89eb8c667058d5a",
+      "run_seq": 1,
+      "status": "finished",
+      "final_step": 600,
+      "termination_reason": "max_steps",
+      "active_duration_ms": 43694,
+      "files": {
+        "steps": "raw/6a70f5d1b89eb8c667058d5a-rep7-steps.csv",
+        "simulation": "raw/6a70f5d1b89eb8c667058d5a-rep7-simulation.json"
+      },
+      "token_usage_total": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0,
+        "calls": 0,
+        "latency_ms": 0
+      },
+      "error": null
+    },
+    {
+      "rep": 8,
+      "seed": 418,
+      "sim_id": "6a70f5d3b89eb8c667058eab",
+      "run_seq": 1,
+      "status": "finished",
+      "final_step": 600,
+      "termination_reason": "max_steps",
+      "active_duration_ms": 42154,
+      "files": {
+        "steps": "raw/6a70f5d3b89eb8c667058eab-rep8-steps.csv",
+        "simulation": "raw/6a70f5d3b89eb8c667058eab-rep8-simulation.json"
+      },
+      "token_usage_total": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0,
+        "calls": 0,
+        "latency_ms": 0
+      },
+      "error": null
+    },
+    {
+      "rep": 9,
+      "seed": 419,
+      "sim_id": "6a70f5d4b89eb8c667058eac",
+      "run_seq": 1,
+      "status": "finished",
+      "final_step": 600,
+      "termination_reason": "max_steps",
+      "active_duration_ms": 41539,
+      "files": {
+        "steps": "raw/6a70f5d4b89eb8c667058eac-rep9-steps.csv",
+        "simulation": "raw/6a70f5d4b89eb8c667058eac-rep9-simulation.json"
+      },
+      "token_usage_total": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0,
+        "calls": 0,
+        "latency_ms": 0
+      },
+      "error": null
+    },
+    {
+      "rep": 10,
+      "seed": 420,
+      "sim_id": "6a70f600b89eb8c66706ae9f",
+      "run_seq": 1,
+      "status": "finished",
+      "final_step": 600,
+      "termination_reason": "max_steps",
+      "active_duration_ms": 38496,
+      "files": {
+        "steps": "raw/6a70f600b89eb8c66706ae9f-rep10-steps.csv",
+        "simulation": "raw/6a70f600b89eb8c66706ae9f-rep10-simulation.json"
+      },
+      "token_usage_total": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0,
+        "calls": 0,
+        "latency_ms": 0
+      },
+      "error": null
+    }
+  ]
+}

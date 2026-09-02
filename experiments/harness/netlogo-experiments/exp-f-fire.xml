@@ -1,0 +1,107 @@
+<experiments>
+  <!-- EXP-F NetLogo Fire docking (41-protocol.md §3). Model: Fire-101.nlogox
+       (canonical Fire, world resized 101x101; code untouched). Metric notes
+       (smoke-verified semantics): setup ignites EVERY left-column patch (tree
+       or not); initial-trees = green count AFTER that (= non-left-column trees);
+       dying embers repaint their patch a dark red -> burned patch = shade-of?
+       red pcolor. Docked burned fraction = burned non-left-column tree patches
+       / initial-trees; percolation = any red-shaded patch at max-pxcor.
+       Seeds: pilot 29900+run, main 30000+run. -->
+  <experiment name="exp-f-pilot" repetitions="3" runMetricsEveryStep="false">
+    <setup>random-seed (29900 + behaviorspace-run-number)
+setup</setup>
+    <go>go</go>
+    <timeLimit steps="2000"/>
+    <exitCondition>not any? turtles</exitCondition>
+    <metric>initial-trees</metric>
+    <metric>burned-trees</metric>
+    <metric>count patches with [(shade-of? red pcolor) and (pxcor &gt; min-pxcor)]</metric>
+    <metric>ifelse-value any? patches with [(pxcor = max-pxcor) and (shade-of? red pcolor)] [1] [0]</metric>
+    <metric>ticks</metric>
+    <enumeratedValueSet variable="density">
+      <value value="50"/>
+      <value value="59"/>
+      <value value="70"/>
+    </enumeratedValueSet>
+  </experiment>
+  <!-- 61x61 fallback experiments (D34) - run against Fire-61.nlogox. -->
+  <experiment name="exp-f-pilot-61" repetitions="3" runMetricsEveryStep="false">
+    <setup>random-seed (29950 + behaviorspace-run-number)
+setup</setup>
+    <go>go</go>
+    <timeLimit steps="2000"/>
+    <exitCondition>not any? turtles</exitCondition>
+    <metric>initial-trees</metric>
+    <metric>burned-trees</metric>
+    <metric>count patches with [(shade-of? red pcolor) and (pxcor &gt; min-pxcor)]</metric>
+    <metric>ifelse-value any? patches with [(pxcor = max-pxcor) and (shade-of? red pcolor)] [1] [0]</metric>
+    <metric>ticks</metric>
+    <enumeratedValueSet variable="density">
+      <value value="50"/>
+      <value value="59"/>
+      <value value="70"/>
+    </enumeratedValueSet>
+  </experiment>
+  <experiment name="exp-f-fire-61" repetitions="30" runMetricsEveryStep="false">
+    <setup>random-seed (30000 + behaviorspace-run-number)
+setup</setup>
+    <go>go</go>
+    <timeLimit steps="2000"/>
+    <exitCondition>not any? turtles</exitCondition>
+    <metric>initial-trees</metric>
+    <metric>burned-trees</metric>
+    <metric>count patches with [(shade-of? red pcolor) and (pxcor &gt; min-pxcor)]</metric>
+    <metric>ifelse-value any? patches with [(pxcor = max-pxcor) and (shade-of? red pcolor)] [1] [0]</metric>
+    <metric>ticks</metric>
+    <enumeratedValueSet variable="density">
+      <value value="40"/>
+      <value value="45"/>
+      <value value="50"/>
+      <value value="55"/>
+      <value value="56"/>
+      <value value="57"/>
+      <value value="58"/>
+      <value value="59"/>
+      <value value="60"/>
+      <value value="61"/>
+      <value value="62"/>
+      <value value="63"/>
+      <value value="64"/>
+      <value value="65"/>
+      <value value="70"/>
+      <value value="75"/>
+      <value value="80"/>
+    </enumeratedValueSet>
+  </experiment>
+  <experiment name="exp-f-fire" repetitions="30" runMetricsEveryStep="false">
+    <setup>random-seed (30000 + behaviorspace-run-number)
+setup</setup>
+    <go>go</go>
+    <timeLimit steps="2000"/>
+    <exitCondition>not any? turtles</exitCondition>
+    <metric>initial-trees</metric>
+    <metric>burned-trees</metric>
+    <metric>count patches with [(shade-of? red pcolor) and (pxcor &gt; min-pxcor)]</metric>
+    <metric>ifelse-value any? patches with [(pxcor = max-pxcor) and (shade-of? red pcolor)] [1] [0]</metric>
+    <metric>ticks</metric>
+    <enumeratedValueSet variable="density">
+      <value value="40"/>
+      <value value="45"/>
+      <value value="50"/>
+      <value value="55"/>
+      <value value="56"/>
+      <value value="57"/>
+      <value value="58"/>
+      <value value="59"/>
+      <value value="60"/>
+      <value value="61"/>
+      <value value="62"/>
+      <value value="63"/>
+      <value value="64"/>
+      <value value="65"/>
+      <value value="70"/>
+      <value value="75"/>
+      <value value="80"/>
+    </enumeratedValueSet>
+  </experiment>
+</experiments>

@@ -1,0 +1,29 @@
+# EXP-D IntelliSim pilot — 3 reps, gen seeds 291-293 (34-docking-protocol.md §3.4).
+experiment: exp-D-pilot
+scenario: evacuation
+protocol_doc: experiments/30-evacuation/34-docking-protocol.md
+base_sim_id: "6a5fb9ab8318dd0f491888bc"
+model_id: "6a5fb7898318dd0f491888b8"
+n_reps: 3
+seed_base: 290
+seed_list: [291, 292, 293]
+rep_mode: duplicate
+regenerate_per_rep: true
+run:
+  llm_execution_target: null
+  step_delay_ms: 1
+concurrency: 3
+# NOTE: this model's per-step compute is ~0.5 s (300 agents x proximity-tier rules),
+# far above computed_timeout_s()'s 20 ms/step assumption -> explicit timeout required.
+# The first pilot attempt (output_dir .../pilot) was stopped at ~step 342 by the
+# harness poll timeout; reps rerun fresh below (same seeds, fresh duplicates).
+poll:
+  interval_s: 5
+  timeout_s: 3600
+  llm_factor: 10
+collect:
+  export_format: csv
+  series: []
+  statistics: true
+  token_usage: false
+output_dir: results/exp-d/intellisim/pilot2

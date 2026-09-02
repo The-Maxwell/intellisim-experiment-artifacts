@@ -1,0 +1,27 @@
+# EXP-D IntelliSim main ensemble — 30 reps, gen seeds 201-230 (D31; 34-docking-protocol §3.4).
+experiment: exp-D-main
+scenario: evacuation
+protocol_doc: experiments/30-evacuation/34-docking-protocol.md
+base_sim_id: "6a5fb9ab8318dd0f491888bc"
+model_id: "6a5fb7898318dd0f491888b8"
+n_reps: 30
+seed_base: 200
+seed_list: [201, 202, 203, 204, 205, 206, 207, 208, 209, 210,
+            211, 212, 213, 214, 215, 216, 217, 218, 219, 220,
+            221, 222, 223, 224, 225, 226, 227, 228, 229, 230]
+rep_mode: duplicate
+regenerate_per_rep: true
+run:
+  llm_execution_target: null
+  step_delay_ms: 1
+concurrency: 3
+poll:
+  interval_s: 5
+  timeout_s: 3600   # ~0.5 s/step engine compute at N=300 (see exp-d-pilot.yaml note)
+  llm_factor: 10
+collect:
+  export_format: csv
+  series: []
+  statistics: true
+  token_usage: false
+output_dir: results/exp-d/intellisim

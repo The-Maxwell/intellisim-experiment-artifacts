@@ -1,0 +1,22 @@
+{
+  "attempt": 3,
+  "model_id": "6a60ff9fff82d466bfb7005d",
+  "chat_id": "6a60ff9fff82d466bfb7005e",
+  "sim_id": null,
+  "sim_ready_validation": false,
+  "sim_generated_ok": true,
+  "gen_latency_ms": 12213,
+  "sim_gen_latency_s": null,
+  "tokens": {
+    "prompt_tokens": 6820,
+    "completion_tokens": 1459,
+    "reasoning_tokens": 0,
+    "total_tokens": 8279,
+    "calls": 2,
+    "latency_ms": 25199
+  },
+  "created_at_epoch": 1784741791.5056238,
+  "sim_id_final": "6a60ffd0ff82d466bfb80d72",
+  "iterations": 2,
+  "sim_ready_validation_final": true
+}

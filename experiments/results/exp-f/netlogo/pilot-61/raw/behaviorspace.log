@@ -1,0 +1,8 @@
+$ <NETLOGO_HOME>\netlogo-headless.bat --model results\exp-f\netlogo\Fire-61.nlogox --setup-file harness\netlogo-experiments\exp-f-fire.xml --experiment exp-f-pilot-61 --table results\exp-f\netlogo\pilot-61\raw\behaviorspace.csv --threads 4
+
+--- stdout ---
+JAVA_HOME not defined, using java on PATH.
+If you encounter errors, set JAVA_HOME or update your PATH to include java.exe.
+
+--- stderr ---
+

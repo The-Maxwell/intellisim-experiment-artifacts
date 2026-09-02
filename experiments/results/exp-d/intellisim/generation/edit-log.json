@@ -1,0 +1,84 @@
+[
+  {
+    "edit": "E1",
+    "field": "environment.collision_mode",
+    "old": "block",
+    "new": "(empty = none)",
+    "why": "baseline allows multi-occupancy; crowding acts only via SGEM speed term"
+  },
+  {
+    "edit": "E2",
+    "field": "agents[pedestrian].initialization",
+    "old": {
+      "population_count": 300,
+      "placement": {
+        "type": "uniform",
+        "prompt_context": "Place pedestrians randomly in columns 0-11 (x=0..11), any row, uniformly."
+      }
+    },
+    "new": {
+      "population_count": 300,
+      "placement": {
+        "type": "at_shape",
+        "shape_uid": "spawn_strip"
+      },
+      "count_mode": "fixed"
+    },
+    "why": "generated 'uniform' placement covers the whole world; baseline spawns in columns 0..11 only"
+  },
+  {
+    "edit": "E3",
+    "field": "agents[pedestrian].properties",
+    "old": [
+      "speed",
+      "color"
+    ],
+    "new": [
+      "color"
+    ],
+    "why": "engine movement speed is a rule-action literal; property was driven by an inexpressible custom expression"
+  },
+  {
+    "edit": "E4",
+    "field": "environment.shapes",
+    "old": [
+      "upper_block",
+      "lower_block",
+      "exit_zone"
+    ],
+    "new": [
+      "upper_block",
+      "lower_block",
+      "exit_zone",
+      "spawn_strip",
+      "zone_corridor",
+      "gate_mid"
+    ],
+    "why": "unfilled markers: spawn strip; corridor zone + west gate for 2-stage routing (route probe: baseline uses ONLY the central corridor - top/bottom bands 0 agents)"
+  },
+  {
+    "edit": "E5",
+    "field": "rules",
+    "old": [
+      "remove_on_exit",
+      "remove_on_adjacent_exit",
+      "move_toward_exit_density_adjusted",
+      "density_dependent_speed"
+    ],
+    "new": [
+      "remove_on_exit",
+      "remove_on_adjacent_exit",
+      "move_approach_t1_free",
+      "move_approach_t2_rho4_5",
+      "move_approach_t3_rho5_6",
+      "move_approach_t4_rho6_8",
+      "move_approach_t5_jam",
+      "move_corridor_t1_free",
+      "move_corridor_t2_rho4_5",
+      "move_corridor_t3_rho5_6",
+      "move_corridor_t4_rho6_8",
+      "move_corridor_t5_jam"
+    ],
+    "why": "SGEM Eq. S5 as 5 piecewise tiers x 2 route stages; generated custom-expression speed rule + speed-0 move rule are inexpressible/no-op"
+  }
+]

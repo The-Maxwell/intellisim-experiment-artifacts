@@ -1,0 +1,432 @@
+{
+  "id": "6a60ff9fff82d466bfb7005d",
+  "chat_id": "6a60ff9fff82d466bfb7005e",
+  "model": {
+    "name": "exp-F-fire-attempt-3",
+    "description": "Forest fire cell grid model. 101x101 grid, ~60% tree density, left edge ignites, fire spreads to N/S/E/W neighbors, trees burn one step. Stops when no burning trees remain.",
+    "is_spatial": true,
+    "spatial_cell_size": 0,
+    "llm_config": {
+      "target": {
+        "provider_uid": "",
+        "model_uid": ""
+      }
+    },
+    "simulation_config": {
+      "update_mode": "sequential",
+      "llm_simulation_generation_config": {
+        "target": {
+          "provider_uid": "",
+          "model_uid": ""
+        }
+      },
+      "llm_simulation_execution_config": {
+        "target": {
+          "provider_uid": "",
+          "model_uid": ""
+        },
+        "perception_radius": 0,
+        "interaction_radius": 0,
+        "memory_size": 0,
+        "parallel_workers": 0,
+        "retry_timeout_ms": 0,
+        "max_retries": 0,
+        "stream_batch_size": 0,
+        "default_strategy": {
+          "type": "",
+          "batch_size": 0,
+          "use_for_movement": false,
+          "use_for_interaction": false,
+          "use_for_properties": false,
+          "use_for_decisions": false,
+          "decision_frequency": 0,
+          "archetype_mode": "distribution"
+        }
+      },
+      "termination": {
+        "type": "population",
+        "operator": "eq",
+        "value": 0,
+        "target_uid": "tree"
+      }
+    },
+    "agents": [
+      {
+        "uid": "tree",
+        "name": "Tree",
+        "description": "A tree occupying one grid cell. Static; may be unburned, burning, or burned-out (ash).",
+        "type": "agent",
+        "move_type": "static",
+        "properties": [
+          {
+            "uid": "state",
+            "name": "State",
+            "type": "enum",
+            "description": "",
+            "default_value": "unburned",
+            "allowed_values": [
+              "unburned",
+              "burning",
+              "burned"
+            ],
+            "immutable": false
+          },
+          {
+            "uid": "color",
+            "name": "color",
+            "type": "color",
+            "description": "",
+            "default_value": "#8B5CF6",
+            "immutable": false
+          }
+        ],
+        "states": [
+          "unburned",
+          "burning",
+          "burned"
+        ],
+        "initialization": {
+          "population_count": 6138,
+          "initial_state": "unburned",
+          "placement": {
+            "type": "uniform"
+          },
+          "count_mode": "fixed"
+        },
+        "locked": false,
+        "created_at": "2026-07-22T17:36:43.771Z",
+        "updated_at": "2026-07-22T17:37:19.274Z"
+      }
+    ],
+    "environment": {
+      "uid": "environment",
+      "width": 101,
+      "height": 101,
+      "torus": false,
+      "shapes": [
+        {
+          "uid": "left_column",
+          "name": "Leftmost column",
+          "description": "",
+          "type": "rectangle",
+          "layer": 0,
+          "visible": false,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "color",
+              "type": "color",
+              "description": "",
+              "default_value": "#8B5CF6",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 0,
+              "y": 0
+            },
+            "width": {
+              "value": 1
+            },
+            "height": {
+              "value": 101
+            },
+            "fill": false
+          },
+          "locked": false
+        }
+      ],
+      "global_properties": [
+        {
+          "uid": "fire_reached_right_edge",
+          "name": "Fire reached right edge",
+          "type": "boolean",
+          "description": "True if any tree on the right edge burned.",
+          "default_value": false,
+          "immutable": false
+        },
+        {
+          "uid": "fraction_trees_burned",
+          "name": "Fraction of trees burned",
+          "type": "number",
+          "description": "Fraction of initial trees that have ended up in 'burned' state.",
+          "default_value": 0,
+          "immutable": false
+        }
+      ]
+    },
+    "rules": [
+      {
+        "id": "ignite_left_edge_trees",
+        "name": "Ignite left-edge trees at start",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "tree"
+        ],
+        "conditions": [
+          {
+            "type": "step",
+            "operator": "eq",
+            "value": 0
+          },
+          {
+            "type": "position",
+            "operator": "in",
+            "target_uid": "left_column"
+          }
+        ],
+        "actions": [
+          {
+            "type": "set_property",
+            "property_uid": "state",
+            "value": "burning"
+          }
+        ],
+        "execute_once": true,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "spread_fire_to_neighbors",
+        "name": "Unburned tree ignites if N/S/E/W neighbor is burning",
+        "description": "",
+        "priority": 5,
+        "applies_to": [
+          "tree"
+        ],
+        "conditions": [
+          {
+            "type": "property",
+            "property_uid": "state",
+            "operator": "eq",
+            "value": "unburned"
+          },
+          {
+            "type": "composite",
+            "logic_operator": "OR",
+            "sub_conditions": [
+              {
+                "type": "proximity",
+                "property_uid": "state",
+                "operator": "eq",
+                "value": "burning",
+                "radius": 1,
+                "target_uid": "tree",
+                "parameters": {
+                  "direction": "N"
+                },
+                "description": "N neighbor burning"
+              },
+              {
+                "type": "proximity",
+                "property_uid": "state",
+                "operator": "eq",
+                "value": "burning",
+                "radius": 1,
+                "target_uid": "tree",
+                "parameters": {
+                  "direction": "S"
+                },
+                "description": "S neighbor burning"
+              },
+              {
+                "type": "proximity",
+                "property_uid": "state",
+                "operator": "eq",
+                "value": "burning",
+                "radius": 1,
+                "target_uid": "tree",
+                "parameters": {
+                  "direction": "E"
+                },
+                "description": "E neighbor burning"
+              },
+              {
+                "type": "proximity",
+                "property_uid": "state",
+                "operator": "eq",
+                "value": "burning",
+                "radius": 1,
+                "target_uid": "tree",
+                "parameters": {
+                  "direction": "W"
+                },
+                "description": "W neighbor burning"
+              }
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "set_property",
+            "property_uid": "state",
+            "value": "burning"
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "tree_burns_out",
+        "name": "Burning tree turns to ash",
+        "description": "",
+        "priority": 2,
+        "applies_to": [
+          "tree"
+        ],
+        "conditions": [
+          {
+            "type": "property",
+            "property_uid": "state",
+            "operator": "eq",
+            "value": "burning"
+          }
+        ],
+        "actions": [
+          {
+            "type": "set_property",
+            "property_uid": "state",
+            "value": "burned"
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 1,
+        "enabled": true,
+        "locked": false
+      }
+    ],
+    "interactions": [
+      {
+        "id": "fire_spreads_n4n",
+        "name": "Fire spreads to N4 neighbors",
+        "description": "",
+        "type": "agent_agent",
+        "initiator_uids": [
+          "tree"
+        ],
+        "target_uids": [
+          "tree"
+        ],
+        "radius": 1,
+        "conditions": [
+          {
+            "type": "property",
+            "property_uid": "state",
+            "operator": "eq",
+            "value": "burning"
+          },
+          {
+            "type": "custom",
+            "description": "Target must be directly N, S, E, W, not diagonal."
+          },
+          {
+            "type": "property",
+            "property_uid": "state",
+            "operator": "eq",
+            "value": "unburned"
+          }
+        ],
+        "initiator_actions": null,
+        "target_actions": [
+          {
+            "type": "set_property",
+            "property_uid": "state",
+            "value": "burning"
+          }
+        ],
+        "bidirectional": false,
+        "use_llm": false,
+        "enabled": true,
+        "locked": false
+      }
+    ],
+    "events": null,
+    "images": null,
+    "widgets": [
+      {
+        "id": "burned_fraction_monitor",
+        "type": "monitor",
+        "title": "Fraction of Trees Burned",
+        "source": {
+          "type": "global_property",
+          "property_uid": "fraction_trees_burned"
+        },
+        "position": {
+          "x": 0,
+          "y": 0,
+          "w": 6,
+          "h": 2
+        }
+      },
+      {
+        "id": "fire_right_edge_monitor",
+        "type": "monitor",
+        "title": "Fire Reached Right Edge",
+        "source": {
+          "type": "global_property",
+          "property_uid": "fire_reached_right_edge"
+        },
+        "position": {
+          "x": 0,
+          "y": 3,
+          "w": 6,
+          "h": 2
+        }
+      },
+      {
+        "id": "burn_count_line_chart",
+        "type": "line_chart",
+        "title": "Burning & Burned Trees Over Time",
+        "series": [
+          {
+            "label": "Burning Trees",
+            "color": "#ff8000",
+            "source": {
+              "type": "agent_property",
+              "property_uid": "state",
+              "agent_uids": [
+                "tree"
+              ],
+              "aggregation": "count"
+            }
+          },
+          {
+            "label": "Burned Trees",
+            "color": "#777777",
+            "source": {
+              "type": "agent_property",
+              "property_uid": "state",
+              "agent_uids": [
+                "tree"
+              ],
+              "aggregation": "count"
+            }
+          }
+        ],
+        "position": {
+          "x": 7,
+          "y": 0,
+          "w": 10,
+          "h": 5
+        }
+      }
+    ]
+  },
+  "validation": {
+    "errors": null,
+    "warnings": null,
+    "simulation_ready": true
+  },
+  "created_at": "2026-07-22T17:36:31.527Z",
+  "updated_at": "2026-07-22T17:37:19.274Z",
+  "created_by": "dev.user",
+  "updated_by": "llm:openai"
+}

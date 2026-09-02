@@ -1,0 +1,279 @@
+{
+  "id": "6a60ffe2ff82d466bfb898c4",
+  "chat_id": "6a60ffe2ff82d466bfb898c5",
+  "model": {
+    "name": "exp-F-fire-attempt-4",
+    "description": "Forest fire on a 101x101 grid. 60% density of trees. Fire started along the left edge, spreads orthogonally. Burned trees don't reignite. Stops when no trees burning. Outputs: burned fraction, right edge reach.",
+    "is_spatial": true,
+    "spatial_cell_size": 0,
+    "llm_config": {
+      "target": {
+        "provider_uid": "",
+        "model_uid": ""
+      }
+    },
+    "simulation_config": {
+      "update_mode": "sequential",
+      "llm_simulation_generation_config": {
+        "target": {
+          "provider_uid": "",
+          "model_uid": ""
+        }
+      },
+      "llm_simulation_execution_config": {
+        "target": {
+          "provider_uid": "",
+          "model_uid": ""
+        },
+        "perception_radius": 0,
+        "interaction_radius": 0,
+        "memory_size": 0,
+        "parallel_workers": 0,
+        "retry_timeout_ms": 0,
+        "max_retries": 0,
+        "stream_batch_size": 0,
+        "default_strategy": {
+          "type": "",
+          "batch_size": 0,
+          "use_for_movement": false,
+          "use_for_interaction": false,
+          "use_for_properties": false,
+          "use_for_decisions": false,
+          "decision_frequency": 0,
+          "archetype_mode": "distribution"
+        }
+      },
+      "termination": {
+        "type": "population",
+        "operator": "eq",
+        "value": 0,
+        "target_uid": "tree",
+        "sub_conditions": [
+          {
+            "type": "property",
+            "property_uid": "state",
+            "operator": "eq",
+            "value": "burning"
+          }
+        ]
+      }
+    },
+    "agents": [
+      {
+        "uid": "tree",
+        "name": "Tree",
+        "description": "A tree occupies a cell; may be unburned, burning, or burned out (ash).",
+        "type": "agent",
+        "move_type": "static",
+        "properties": [
+          {
+            "uid": "state",
+            "name": "State",
+            "type": "enum",
+            "description": "Tree state: unburned, burning, or burned out.",
+            "default_value": "unburned",
+            "allowed_values": [
+              "unburned",
+              "burning",
+              "burned"
+            ],
+            "immutable": false
+          },
+          {
+            "uid": "edge",
+            "name": "At Right Edge",
+            "type": "boolean",
+            "description": "True if tree is at the right edge of the forest.",
+            "default_value": false,
+            "immutable": false
+          },
+          {
+            "uid": "color",
+            "name": "color",
+            "type": "color",
+            "description": "",
+            "default_value": "#8B5CF6",
+            "immutable": false
+          }
+        ],
+        "states": [
+          "unburned",
+          "burning",
+          "burned"
+        ],
+        "initialization": {
+          "population_count": 6121,
+          "placement": {
+            "type": "random"
+          },
+          "count_mode": "fixed"
+        },
+        "locked": false,
+        "created_at": "2026-07-22T17:37:50.403Z",
+        "updated_at": "2026-07-22T17:37:50.403Z"
+      }
+    ],
+    "environment": {
+      "uid": "environment",
+      "width": 101,
+      "height": 101,
+      "torus": false,
+      "shapes": null,
+      "global_properties": [
+        {
+          "uid": "tree_density",
+          "name": "Tree Density",
+          "type": "number",
+          "description": "Fraction of cells occupied by a tree (editable parameter).",
+          "min_value": 0,
+          "max_value": 1,
+          "default_value": 0.6,
+          "immutable": false
+        }
+      ]
+    },
+    "rules": [
+      {
+        "id": "ignite_left_edge_trees",
+        "name": "Ignite left edge trees at start",
+        "description": "",
+        "priority": 1,
+        "applies_to": [
+          "tree"
+        ],
+        "conditions": [
+          {
+            "type": "step",
+            "operator": "eq",
+            "value": 0
+          },
+          {
+            "type": "position",
+            "operator": "eq",
+            "value": {
+              "x": 0
+            }
+          }
+        ],
+        "actions": [
+          {
+            "type": "set_property",
+            "property_uid": "state",
+            "value": "burning",
+            "modifier": "set"
+          }
+        ],
+        "execute_once": true,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "spread_fire",
+        "name": "Spread fire to orthogonal neighbors",
+        "description": "",
+        "priority": 2,
+        "applies_to": [
+          "tree"
+        ],
+        "conditions": [
+          {
+            "type": "property",
+            "property_uid": "state",
+            "operator": "eq",
+            "value": "burning"
+          }
+        ],
+        "actions": [
+          {
+            "type": "custom",
+            "parameters": {
+              "action": "ignite_neighbors"
+            }
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "burning_becomes_burned",
+        "name": "Burning tree becomes burned out (ash)",
+        "description": "",
+        "priority": 3,
+        "applies_to": [
+          "tree"
+        ],
+        "conditions": [
+          {
+            "type": "property",
+            "property_uid": "state",
+            "operator": "eq",
+            "value": "burning"
+          }
+        ],
+        "actions": [
+          {
+            "type": "set_property",
+            "property_uid": "state",
+            "value": "burned",
+            "modifier": "set"
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      }
+    ],
+    "interactions": null,
+    "events": null,
+    "images": null,
+    "widgets": [
+      {
+        "id": "tree_table",
+        "type": "agent_table",
+        "title": "Tree States",
+        "source": {
+          "type": "agent_property",
+          "agent_uids": [
+            "tree"
+          ]
+        },
+        "columns": [
+          "state",
+          "edge"
+        ],
+        "position": {
+          "x": 6,
+          "y": 0,
+          "w": 6,
+          "h": 4
+        }
+      }
+    ]
+  },
+  "validation": {
+    "errors": [
+      {
+        "path": "rules[0].conditions[1]",
+        "code": "unsupported_form",
+        "message": "position condition must be either operator \"in\"/\"not_in\" with a shape target_uid, or \"in_range\" with min_value+max_value (any other form always evaluates false)",
+        "severity": "error"
+      },
+      {
+        "path": "rules[1].actions[0].parameters.set_properties",
+        "code": "missing_field",
+        "message": "parameters[\"set_properties\"] is required for a custom action",
+        "severity": "error"
+      }
+    ],
+    "warnings": null,
+    "simulation_ready": false
+  },
+  "created_at": "2026-07-22T17:37:38.648Z",
+  "updated_at": "2026-07-22T17:37:50.404Z",
+  "created_by": "dev.user",
+  "updated_by": "llm:openai"
+}

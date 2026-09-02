@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "attempt_id": "exp-a-evac-attempt-1",
+  "scenario": "evacuation",
+  "stages": [
+    {"name": "prompt_sent", "ts_iso": "2026-07-18T14:21:56.459+00:00"}
+  ],
+  "dialogue_turns": 3,
+  "tokens": {"prompt": 0, "completion": 0, "reasoning": 0, "total": 0},
+  "cost_usd_estimate": 0.0,
+  "model_id": "6a5b8c0ac1ff0f92f913d9f1",
+  "chat_id": "6a5b8c0ac1ff0f92f913d9f2",
+  "sim_id": null,
+  "screenshots_dir": "screenshots/",
+  "outcome": "gave_up",
+  "notes": "PRE-FIX attempt (D24). All 3 dialogue turns (initial prompt + 2 verbatim resends per the UI's own 'Try sending your message again' hint) failed at the ENVELOPE PARSE level before any model draft materialized: 'parse llm response: unmarshal envelope: json: cannot unmarshal number 1.2 into Go struct field LLMShapeGeometry.model.environment.shapes.geometry.width.value of type uint64' (turn 1: 1.2; turn 2: 0.1; turn 3: 1.2). gpt-4.1 consistently expresses shape geometry (the 1.2 m door / thin walls) as fractional numbers while the core LLM envelope requires integer (uint64) values, and the parse error is not fed back to the LLM, so retries cannot converge. Attempt stopped at 3 turns (before the 6-turn cap) because the failure is systematic (engine-enabler defect class, not generation quality) -> classified gave_up; fidelity checklist not scorable (no draft). Server-side turn timing: user 14:22:02.31Z -> fail 14:22:12.349Z; 14:24:00.431Z -> 14:24:06.194Z; 14:25:26.053Z -> 14:25:32.233Z (LLM turnaround ~6-10 s per turn). TOKENS UNKNOWN (recorded as 0): the app persists no token usage for parse-failed generation turns (assistant message carries only the error) - cost-accounting gap noted for the report. Fix: U6 tolerant envelope numeric decoding on core feature/experiment-enablers; the pre-registered N=5 battery re-runs post-fix as attempts 2-6 (D24)."
+}

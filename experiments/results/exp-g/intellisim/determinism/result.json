@@ -1,0 +1,21 @@
+{
+  "beta": 0.18,
+  "seed": 8888,
+  "identical": true,
+  "runs": [
+    {
+      "run": 1,
+      "sim_id": "6a637ad44ccaa6983ac7c457",
+      "steps": 24,
+      "sha256": "af76400848fc7e324edf17133aff2deec74f1638e7aff33c862ef7a8fb5d40dd",
+      "It_len": 24
+    },
+    {
+      "run": 2,
+      "sim_id": "6a637ada4ccaa6983ac7d730",
+      "steps": 24,
+      "sha256": "af76400848fc7e324edf17133aff2deec74f1638e7aff33c862ef7a8fb5d40dd",
+      "It_len": 24
+    }
+  ]
+}

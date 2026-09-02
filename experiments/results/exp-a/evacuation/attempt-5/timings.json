@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "attempt_id": "exp-a-evac-attempt-5",
+  "scenario": "evacuation",
+  "stages": [
+    {"name": "prompt_sent", "ts_iso": "2026-07-18T15:47:22.312+00:00"},
+    {"name": "draft_ready", "ts_iso": "2026-07-18T15:47:58.446+00:00"},
+    {"name": "valid_save", "ts_iso": "2026-07-18T15:48:43.843+00:00"},
+    {"name": "sim_generated", "ts_iso": "2026-07-18T15:55:50.967+00:00"},
+    {"name": "smoke_run_done", "ts_iso": "2026-07-18T15:57:33.836+00:00"}
+  ],
+  "dialogue_turns": 2,
+  "tokens": {"prompt": 0, "completion": 0, "reasoning": 0, "total": 0},
+  "cost_usd_estimate": 0.0,
+  "model_id": "6a5ba01135e9bbebcf3f4740",
+  "chat_id": "6a5ba01135e9bbebcf3f4741",
+  "sim_id": "6a5ba1ee35e9bbebcf3fc37f",
+  "screenshots_dir": "screenshots/",
+  "outcome": "success",
+  "notes": "CLEAN BATTERY attempt #1 of 5 (D26), engine 0e69b09 (U6..U8 frozen). Turn-1 draft (36 s): 15/16 - U8 door pattern authored NATIVELY (exit_door fill:false in a wall gap), collision block + termination population==0 again unprompted, all 3 widgets semantically correct. valid_save = turn-1 threshold-passing validated draft (no UI Save - front strips termination). Smoke 1 (sim exp-A-evac-attempt-5, seed 424605, ready 15:50:31.659Z, run max_steps): only 1 evacuation in 300 steps - the 2-cell door's free cell exactly TOUCHES the flanking wall edges (touching counts as overlap), so approaching agents are collision-evicted; a >=3-cell opening is needed at 0.5 m/cell. Refinement 1 (template 2: door width exactly 1.2 m): LLM claimed '1.2 m (3 cells)' (0.4 m/cell claim inconsistent with its 0.5 m/cell hall) and widened the WALL GAP to 5 cells (2.5 m) with the door sensor w3 h2 at rows 13-14 -> item 1 stays 1. Smoke 2 (sim2, seed 424615): evacuations WORK - 100->9 by step 12 (91 out); 9 stragglers wedged at walls for the rest (default collision revert policy; U5 best_effort tuning is the pre-planned Phase-2 calibration item), so termination did not fire and the run ended max_steps. Protocol smoke criteria met (movement + removals). sim1 stages in-notes: ready 15:50:31.659Z; sim_generated stamps the FINAL runnable sim2. Tokens unknown (per-message usage not persisted - known gap)."
+}

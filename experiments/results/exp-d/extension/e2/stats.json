@@ -1,0 +1,85 @@
+{
+ "config": {
+  "N": 60,
+  "decision_frequency": 10,
+  "reps": 3,
+  "seeds": [
+   651,
+   652,
+   653
+  ],
+  "note": "D40 feasibility scale-down from N=300/F=5/5reps (capability demo, not parity)"
+ },
+ "all_condition_met": true,
+ "statuses": {
+  "finished": 3
+ },
+ "e2_total_egress_s": {
+  "values": [
+   256.0,
+   393.5,
+   270.0
+  ],
+  "mean": 306.5,
+  "sd": 61.78,
+  "min": 256.0,
+  "max": 393.5
+ },
+ "e2_per_agent_egress_s": {
+  "mean_sd": 44.92,
+  "mean_p95": 234.8,
+  "mean_max": 305.5
+ },
+ "ref_rules_n60": {
+  "egress_mean_s": 166.5,
+  "egress_sd_s": 0.71,
+  "per_agent_sd_mean": 19.86,
+  "n": 3
+ },
+ "docked_n300_context": {
+  "egress_mean_s": 381.63,
+  "sd_s": 1.53
+ },
+ "hypotheses": {
+  "a_variance_up": {
+   "metric": "per-agent egress SD (within-run)",
+   "e2": 44.92,
+   "ref": 19.86,
+   "pass": true
+  },
+  "b_mean_ge_ref": {
+   "e2_mean": 306.5,
+   "ref_mean": 166.5,
+   "pass": true
+  },
+  "c_nondegenerate_mix": {
+   "label_share": {
+    "proceed_to_exit": 0.6722,
+    "follow_crowd": 0.2013,
+    "wait_briefly": 0.0639,
+    "seek_alternate_route": 0.0626
+   },
+   "max_share": 0.6722,
+   "pass": true
+  },
+  "d_fallback_lt_5pct": {
+   "proxy": "no engine fallback counter; all condition_met + decisions recorded",
+   "all_condition_met": true
+  }
+ },
+ "cost": {
+  "api_calls_total": 185,
+  "prompt_tokens": 2275161,
+  "completion_tokens": 13926,
+  "reasoning_tokens": 0,
+  "total_tokens": 2289087,
+  "usd_list": 0.9323,
+  "price_per_1M": [
+   0.4,
+   1.6
+  ],
+  "active_s_mean": 210.0,
+  "discovery_pilot_n300_usd": 3.53,
+  "note": "going-forward E2 spend (N=60 reps) only; the stopped N=300 discovery pilot cost ~$3.53 separately (D40)"
+ }
+}

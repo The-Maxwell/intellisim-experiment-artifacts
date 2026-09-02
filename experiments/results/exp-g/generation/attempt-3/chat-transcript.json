@@ -1,0 +1,33 @@
+[
+  {
+    "id": "6a610e3eff82d466bf1d8fe0",
+    "chat_id": "6a610e3eff82d466bf1d8fdf",
+    "role": "user",
+    "content": "Create an agent-based model of a contagious disease spreading through a\npopulation of people who move around an area.\n\nThere are 200 people in a 50 x 50 grid area, and the area wraps around at\nthe edges (a person who walks off one side reappears on the opposite\nside). Every step, each person takes one step in a random direction.\n\nEach person is either susceptible, infected, or recovered. At the start,\njust 2 people are infected and everyone else is susceptible. When a\nsusceptible person is near at least one infected person (within a short\ndistance), they become infected with a fixed probability each step. An\ninfected person recovers after a fixed number of steps, and once\nrecovered they are immune - they cannot be infected again and cannot\ninfect anyone else.\n\nThe simulation should stop automatically when there are no infected\npeople left. I want to track how many people are susceptible, infected\nand recovered at every step.",
+    "created_at": "2026-07-22T18:38:54.365Z",
+    "created_by": "dev.user"
+  },
+  {
+    "id": "6a610e47ff82d466bf1dca21",
+    "chat_id": "6a610e3eff82d466bf1d8fdf",
+    "role": "assistant",
+    "content": "Created a spatial model of disease spread with 200 people, SIR states, infection and recovery dynamics, toroidal 50x50 grid, and auto-stop. Progress monitoring widgets added.",
+    "raw": "{\"display_message\":\"Created a spatial model of disease spread with 200 people, SIR states, infection and recovery dynamics, toroidal 50x50 grid, and auto-stop. Progress monitoring widgets added.\",\"model\":{\"description\":\"Contagious disease spread: people move randomly on a toroidal grid. SIR states; fixed infection probability and recovery time. Simulation stops when no one is infected.\",\"is_spatial\":true,\"agents\":[{\"uid\":\"person\",\"name\":\"Person\",\"type\":\"agent\",\"move_type\":\"movable\",\"states\":[\"susceptible\",\"infected\",\"recovered\"],\"properties\":[{\"uid\":\"infection_timer\",\"name\":\"Infection Timer\",\"type\":\"number\",\"description\":\"Steps remaining until recovery\",\"min_value\":0,\"default_value\":0}],\"initialization\":{\"population_count\":200,\"initial_state\":\"susceptible\",\"placement\":{\"type\":\"random\"}}}],\"environment\":{\"width\":50,\"height\":50,\"torus\":true},\"rules\":[{\"id\":\"random_walk\",\"name\":\"Random Walk\",\"priority\":1,\"applies_to\":[\"person\"],\"conditions\":[],\"actions\":[{\"type\":\"move\",\"speed\":1}],\"enabled\":true},{\"id\":\"infection_transmission\",\"name\":\"Infection Transmission\",\"priority\":2,\"applies_to\":[\"person\"],\"conditions\":[{\"type\":\"state\",\"operator\":\"eq\",\"value\":\"susceptible\"},{\"type\":\"proximity\",\"target_uid\":\"person\",\"radius\":1.5},{\"type\":\"count\",\"target_uid\":\"person\",\"radius\":1.5,\"operator\":\"gte\",\"value\":1,\"parameters\":{\"state\":\"infected\"}},{\"type\":\"random\",\"value\":0.25}],\"actions\":[{\"type\":\"transition\",\"new_state\":\"infected\"},{\"type\":\"set_property\",\"property_uid\":\"infection_timer\",\"value\":20,\"modifier\":\"set\"}],\"enabled\":true},{\"id\":\"recovery_progression\",\"name\":\"Recovery Progression\",\"priority\":3,\"applies_to\":[\"person\"],\"conditions\":[{\"type\":\"state\",\"operator\":\"eq\",\"value\":\"infected\"},{\"type\":\"property\",\"property_uid\":\"infection_timer\",\"operator\":\"gt\",\"value\":0}],\"actions\":[{\"type\":\"modify_property\",\"property_uid\":\"infection_timer\",\"modifier\":\"decrement\"}],\"enabled\":true},{\"id\":\"recover_after_timer\",\"name\":\"Recover After Infection Period\",\"priority\":4,\"applies_to\":[\"person\"],\"conditions\":[{\"type\":\"state\",\"operator\":\"eq\",\"value\":\"infected\"},{\"type\":\"property\",\"property_uid\":\"infection_timer\",\"operator\":\"eq\",\"value\":0}],\"actions\":[{\"type\":\"transition\",\"new_state\":\"recovered\"}],\"enabled\":true}],\"termination\":{\"type\":\"population\",\"target_uid\":\"person\",\"operator\":\"eq\",\"value\":0,\"parameters\":{\"state\":\"infected\"}},\"widgets\":[{\"id\":\"monitor_susceptible\",\"type\":\"monitor\",\"title\":\"Susceptible Count\",\"source\":{\"type\":\"state_distribution\",\"agent_uids\":[\"person\"]}},{\"id\":\"monitor_infected\",\"type\":\"monitor\",\"title\":\"Infected Count\",\"source\":{\"type\":\"state_distribution\",\"agent_uids\":[\"person\"]}},{\"id\":\"monitor_recovered\",\"type\":\"monitor\",\"title\":\"Recovered Count\",\"source\":{\"type\":\"state_distribution\",\"agent_uids\":[\"person\"]}},{\"id\":\"line_counts\",\"type\":\"line_chart\",\"title\":\"SIR Over Time\",\"series\":[{\"label\":\"Susceptible\",\"color\":\"#1f77b4\",\"source\":{\"type\":\"state_distribution\",\"agent_uids\":[\"person\"]}},{\"label\":\"Infected\",\"color\":\"#d62728\",\"source\":{\"type\":\"state_distribution\",\"agent_uids\":[\"person\"]}},{\"label\":\"Recovered\",\"color\":\"#2ca02c\",\"source\":{\"type\":\"state_distribution\",\"agent_uids\":[\"person\"]}}]}]}}",
+    "llm_target": {
+      "provider_uid": "openai",
+      "model_uid": "gpt-4.1"
+    },
+    "usage": {
+      "provider_uid": "openai",
+      "model_uid": "gpt-4.1-2025-04-14",
+      "prompt_tokens": 2821,
+      "completion_tokens": 764,
+      "reasoning_tokens": 0,
+      "total_tokens": 3585,
+      "calls": 1,
+      "latency_ms": 9048
+    },
+    "created_at": "2026-07-22T18:39:03.427Z",
+    "created_by": "llm:openai"
+  }
+]

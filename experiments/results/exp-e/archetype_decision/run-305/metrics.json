@@ -1,0 +1,24 @@
+{
+ "sim_id": "6a6384a24ccaa6983ac8a2b8",
+ "seed": 305,
+ "condition": "archetype_decision",
+ "status": "finished",
+ "termination_reason": "condition_met",
+ "steps": 87,
+ "D_T": 17,
+ "active_duration_ms": 42859,
+ "api_calls_total": 18,
+ "api_calls_decision": 18,
+ "prompt_tokens": 141344,
+ "completion_tokens": 1330,
+ "reasoning_tokens": 0,
+ "total_tokens": 142674,
+ "logical_consultations_pred": 17,
+ "decision_events_measured": 767,
+ "label_counts": {
+  "proceed_to_exit": 454,
+  "follow_crowd": 226,
+  "wait_briefly": 57,
+  "seek_alternate_route": 30
+ }
+}

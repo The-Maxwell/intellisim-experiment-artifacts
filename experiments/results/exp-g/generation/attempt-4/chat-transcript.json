@@ -1,0 +1,33 @@
+[
+  {
+    "id": "6a610e59ff82d466bf1e3470",
+    "chat_id": "6a610e59ff82d466bf1e346f",
+    "role": "user",
+    "content": "Create an agent-based model of a contagious disease spreading through a\npopulation of people who move around an area.\n\nThere are 200 people in a 50 x 50 grid area, and the area wraps around at\nthe edges (a person who walks off one side reappears on the opposite\nside). Every step, each person takes one step in a random direction.\n\nEach person is either susceptible, infected, or recovered. At the start,\njust 2 people are infected and everyone else is susceptible. When a\nsusceptible person is near at least one infected person (within a short\ndistance), they become infected with a fixed probability each step. An\ninfected person recovers after a fixed number of steps, and once\nrecovered they are immune - they cannot be infected again and cannot\ninfect anyone else.\n\nThe simulation should stop automatically when there are no infected\npeople left. I want to track how many people are susceptible, infected\nand recovered at every step.",
+    "created_at": "2026-07-22T18:39:21.633Z",
+    "created_by": "dev.user"
+  },
+  {
+    "id": "6a610e60ff82d466bf1e76b0",
+    "chat_id": "6a610e59ff82d466bf1e346f",
+    "role": "assistant",
+    "content": "Created a spatial SIR disease spreading model with 200 people, random movement, infection and recovery dynamics, toroidal 50x50 grid, and automatic stop when no infected remain. Added widgets to track susceptible, infected, and recovered counts over time.",
+    "raw": "{\"display_message\":\"Created a spatial SIR disease spreading model with 200 people, random movement, infection and recovery dynamics, toroidal 50x50 grid, and automatic stop when no infected remain. Added widgets to track susceptible, infected, and recovered counts over time.\",\"model\":{\"description\":\"A spatial SIR (Susceptible-Infected-Recovered) disease spread model where 200 people move randomly in a 50x50 toroidal grid. Infection spreads through proximity, recovery confers immunity, and simulation ends when all infected have recovered.\",\"is_spatial\":true,\"termination\":{\"type\":\"population\",\"target_uid\":\"person_infected\",\"operator\":\"eq\",\"value\":0},\"agents\":[{\"uid\":\"person_susceptible\",\"name\":\"Susceptible Person\",\"type\":\"agent\",\"move_type\":\"movable\",\"states\":[\"susceptible\"],\"properties\":[{\"uid\":\"infection_timer\",\"name\":\"Infection Timer\",\"type\":\"number\",\"default_value\":0}],\"initialization\":{\"population_count\":198,\"initial_state\":\"susceptible\",\"placement\":{\"type\":\"random\"}}},{\"uid\":\"person_infected\",\"name\":\"Infected Person\",\"type\":\"agent\",\"move_type\":\"movable\",\"states\":[\"infected\"],\"properties\":[{\"uid\":\"infection_timer\",\"name\":\"Infection Timer\",\"type\":\"number\",\"default_value\":0}],\"initialization\":{\"population_count\":2,\"initial_state\":\"infected\",\"placement\":{\"type\":\"random\"}}},{\"uid\":\"person_recovered\",\"name\":\"Recovered Person\",\"type\":\"agent\",\"move_type\":\"movable\",\"states\":[\"recovered\"],\"properties\":[{\"uid\":\"infection_timer\",\"name\":\"Infection Timer\",\"type\":\"number\",\"default_value\":0}],\"initialization\":{\"population_count\":0,\"initial_state\":\"recovered\"}}],\"environment\":{\"width\":50,\"height\":50,\"torus\":true,\"collision_mode\":\"none\"},\"rules\":[{\"id\":\"move_randomly\",\"name\":\"Move Randomly\",\"priority\":1,\"applies_to\":[\"person_susceptible\",\"person_infected\",\"person_recovered\"],\"conditions\":[],\"actions\":[{\"type\":\"move\",\"direction\":\"random\",\"speed\":1}],\"enabled\":true},{\"id\":\"susceptible_gets_infected\",\"name\":\"Susceptible gets Infected if Near Infected\",\"priority\":5,\"applies_to\":[\"person_susceptible\"],\"conditions\":[{\"type\":\"proximity\",\"target_uid\":\"person_infected\",\"radius\":1},{\"type\":\"random\",\"value\":0.3}],\"actions\":[{\"type\":\"transform\",\"spawn_agent_uid\":\"person_infected\",\"spawn_properties\":{\"infection_timer\":0}}],\"enabled\":true},{\"id\":\"increment_infection_timer\",\"name\":\"Infected increments infection timer\",\"priority\":10,\"applies_to\":[\"person_infected\"],\"conditions\":[],\"actions\":[{\"type\":\"modify_property\",\"property_uid\":\"infection_timer\",\"modifier\":\"increment\"}],\"enabled\":true},{\"id\":\"infected_recovers\",\"name\":\"Infected becomes Recovered after duration\",\"priority\":15,\"applies_to\":[\"person_infected\"],\"conditions\":[{\"type\":\"property\",\"property_uid\":\"infection_timer\",\"operator\":\"gte\",\"value\":20}],\"actions\":[{\"type\":\"transform\",\"spawn_agent_uid\":\"person_recovered\"}],\"enabled\":true}],\"widgets\":[{\"id\":\"monitor_susceptible\",\"type\":\"monitor\",\"title\":\"Susceptible Count\",\"source\":{\"type\":\"population\",\"agent_uids\":[\"person_susceptible\"]},\"position\":{\"x\":0,\"y\":0,\"w\":3,\"h\":2}},{\"id\":\"monitor_infected\",\"type\":\"monitor\",\"title\":\"Infected Count\",\"source\":{\"type\":\"population\",\"agent_uids\":[\"person_infected\"]},\"position\":{\"x\":3,\"y\":0,\"w\":3,\"h\":2}},{\"id\":\"monitor_recovered\",\"type\":\"monitor\",\"title\":\"Recovered Count\",\"source\":{\"type\":\"population\",\"agent_uids\":[\"person_recovered\"]},\"position\":{\"x\":6,\"y\":0,\"w\":3,\"h\":2}},{\"id\":\"line_chart_sir\",\"type\":\"line_chart\",\"title\":\"SIR Over Time\",\"series\":[{\"label\":\"Susceptible\",\"color\":\"#377eb8\",\"source\":{\"type\":\"population\",\"agent_uids\":[\"person_susceptible\"]}},{\"label\":\"Infected\",\"color\":\"#e41a1c\",\"source\":{\"type\":\"population\",\"agent_uids\":[\"person_infected\"]}},{\"label\":\"Recovered\",\"color\":\"#4daf4a\",\"source\":{\"type\":\"population\",\"agent_uids\":[\"person_recovered\"]}}],\"position\":{\"x\":0,\"y\":2,\"w\":10,\"h\":4}}]}}",
+    "llm_target": {
+      "provider_uid": "openai",
+      "model_uid": "gpt-4.1"
+    },
+    "usage": {
+      "provider_uid": "openai",
+      "model_uid": "gpt-4.1-2025-04-14",
+      "prompt_tokens": 2821,
+      "completion_tokens": 950,
+      "reasoning_tokens": 0,
+      "total_tokens": 3771,
+      "calls": 1,
+      "latency_ms": 7202
+    },
+    "created_at": "2026-07-22T18:39:28.858Z",
+    "created_by": "llm:openai"
+  }
+]

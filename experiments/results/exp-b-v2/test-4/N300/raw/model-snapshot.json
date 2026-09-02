@@ -1,0 +1,661 @@
+{
+  "id": "6a70f418b89eb8c667f9100a",
+  "model": {
+    "name": "exp-B4-v2-flow",
+    "description": "EXP-B stretch Test 4 / V9 (30-model-spec.md \u00a78): 16x12 m holding room feeding a 4.0 m (10-cell) opening; assigned speed 1.10 m/s = 0.825 cells/step; density measured in a 4x2 m rectangle upstream; specific flow vs density curve vs RiMEA reference points. N varied 50/150/300 between batteries. | EXP-B v2 (D50): U10 speed-density globals (SFPE parameterization), collision defaults pinned.",
+    "is_spatial": true,
+    "spatial_cell_size": 0,
+    "llm_config": {
+      "target": {
+        "provider_uid": "",
+        "model_uid": ""
+      }
+    },
+    "simulation_config": {
+      "update_mode": "sequential",
+      "llm_simulation_generation_config": {
+        "target": {
+          "provider_uid": "",
+          "model_uid": ""
+        }
+      },
+      "llm_simulation_execution_config": {
+        "target": {
+          "provider_uid": "",
+          "model_uid": ""
+        },
+        "perception_radius": 0,
+        "interaction_radius": 0,
+        "memory_size": 0,
+        "parallel_workers": 0,
+        "retry_timeout_ms": 0,
+        "max_retries": 0,
+        "stream_batch_size": 0,
+        "default_strategy": {
+          "type": "",
+          "batch_size": 0,
+          "use_for_movement": false,
+          "use_for_interaction": false,
+          "use_for_properties": false,
+          "use_for_decisions": false,
+          "decision_frequency": 0,
+          "archetype_mode": "distribution"
+        }
+      },
+      "termination": {
+        "type": "population",
+        "operator": "eq",
+        "value": 0,
+        "target_uid": "person"
+      }
+    },
+    "agents": [
+      {
+        "uid": "person",
+        "name": "Person",
+        "description": "A person in the hall evacuating through the exit door.",
+        "type": "agent",
+        "move_type": "movable",
+        "properties": [
+          {
+            "uid": "has_exited",
+            "name": "Has exited",
+            "type": "boolean",
+            "description": "True if the visitor has exited through the door.",
+            "default_value": false,
+            "immutable": false
+          },
+          {
+            "uid": "color",
+            "name": "color",
+            "type": "color",
+            "description": "",
+            "default_value": "#8B5CF6",
+            "immutable": false
+          }
+        ],
+        "states": null,
+        "initialization": {
+          "population_count": 300,
+          "placement": {
+            "type": "at_shape",
+            "shape_uid": "spawn_zone"
+          },
+          "count_mode": "fixed"
+        },
+        "footprint": {
+          "kind": "circle",
+          "radius": 0.5
+        },
+        "locked": false,
+        "created_at": "2026-07-18T16:08:36.389Z",
+        "updated_at": "2026-07-18T16:08:36.389Z"
+      }
+    ],
+    "environment": {
+      "uid": "environment",
+      "width": 48,
+      "height": 32,
+      "torus": false,
+      "shapes": [
+        {
+          "uid": "wall_north",
+          "name": "North wall",
+          "description": "",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "Color",
+              "type": "color",
+              "description": "",
+              "default_value": "#555555",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 0,
+              "y": 0
+            },
+            "width": {
+              "value": 48
+            },
+            "height": {
+              "value": 1
+            },
+            "fill": true,
+            "stroke": false
+          },
+          "locked": false
+        },
+        {
+          "uid": "wall_south",
+          "name": "South wall",
+          "description": "",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "Color",
+              "type": "color",
+              "description": "",
+              "default_value": "#555555",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 0,
+              "y": 31
+            },
+            "width": {
+              "value": 48
+            },
+            "height": {
+              "value": 1
+            },
+            "fill": true,
+            "stroke": false
+          },
+          "locked": false
+        },
+        {
+          "uid": "wall_west",
+          "name": "West wall",
+          "description": "",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "Color",
+              "type": "color",
+              "description": "",
+              "default_value": "#555555",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 0,
+              "y": 1
+            },
+            "width": {
+              "value": 1
+            },
+            "height": {
+              "value": 30
+            },
+            "fill": true,
+            "stroke": false
+          },
+          "locked": false
+        },
+        {
+          "uid": "wall_east_upper",
+          "name": "Opening wall upper",
+          "description": "",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "Color",
+              "type": "color",
+              "description": "",
+              "default_value": "#555555",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 41,
+              "y": 1
+            },
+            "width": {
+              "value": 1
+            },
+            "height": {
+              "value": 10
+            },
+            "fill": true,
+            "stroke": false
+          },
+          "locked": false
+        },
+        {
+          "uid": "wall_east_lower",
+          "name": "Opening wall lower",
+          "description": "",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "Color",
+              "type": "color",
+              "description": "",
+              "default_value": "#555555",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 41,
+              "y": 21
+            },
+            "width": {
+              "value": 1
+            },
+            "height": {
+              "value": 10
+            },
+            "fill": true,
+            "stroke": false
+          },
+          "locked": false
+        },
+        {
+          "uid": "opening_zone",
+          "name": "Opening (4 m)",
+          "description": "",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "Color",
+              "type": "color",
+              "description": "",
+              "default_value": "#33cc33",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 41,
+              "y": 11
+            },
+            "width": {
+              "value": 1
+            },
+            "height": {
+              "value": 10
+            },
+            "fill": false,
+            "stroke": true
+          },
+          "locked": false
+        },
+        {
+          "uid": "removal_zone",
+          "name": "Removal zone",
+          "description": "",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "Color",
+              "type": "color",
+              "description": "",
+              "default_value": "#3366cc",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 44,
+              "y": 1
+            },
+            "width": {
+              "value": 4
+            },
+            "height": {
+              "value": 30
+            },
+            "fill": false,
+            "stroke": true
+          },
+          "locked": false
+        },
+        {
+          "uid": "room_zone",
+          "name": "Holding room region",
+          "description": "",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": false,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "Color",
+              "type": "color",
+              "description": "",
+              "default_value": "#eeeeee",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 1,
+              "y": 1
+            },
+            "width": {
+              "value": 41
+            },
+            "height": {
+              "value": 30
+            },
+            "fill": false,
+            "stroke": true
+          },
+          "locked": false
+        },
+        {
+          "uid": "spawn_zone",
+          "name": "Spawn region",
+          "description": "",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": false,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "Color",
+              "type": "color",
+              "description": "",
+              "default_value": "#eeeeee",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 1,
+              "y": 1
+            },
+            "width": {
+              "value": 40
+            },
+            "height": {
+              "value": 30
+            },
+            "fill": false,
+            "stroke": true
+          },
+          "locked": false
+        }
+      ],
+      "global_properties": [
+        {
+          "uid": "evacuated_count",
+          "name": "Evacuated Count",
+          "type": "number",
+          "description": "Total number of visitors who have exited.",
+          "default_value": 0,
+          "immutable": false
+        },
+        {
+          "uid": "congestion.speed_density.radius",
+          "name": "congestion.speed_density.radius",
+          "type": "number",
+          "description": "U10 density kernel radius (cells)",
+          "default_value": 2,
+          "immutable": true
+        },
+        {
+          "uid": "congestion.speed_density.onset_density",
+          "name": "congestion.speed_density.onset_density",
+          "type": "number",
+          "description": "U10 onset density (agents/cell^2; SFPE 0.54 P/m^2)",
+          "default_value": 0.086,
+          "immutable": true
+        },
+        {
+          "uid": "congestion.speed_density.jam_density",
+          "name": "congestion.speed_density.jam_density",
+          "type": "number",
+          "description": "U10 jam density (agents/cell^2; SFPE ~3.44 P/m^2)",
+          "default_value": 0.55,
+          "immutable": true
+        },
+        {
+          "uid": "congestion.speed_density.min_speed_factor",
+          "name": "congestion.speed_density.min_speed_factor",
+          "type": "number",
+          "description": "U10 speed-factor floor (anti-deadlock, D30)",
+          "default_value": 0.5,
+          "immutable": true
+        }
+      ],
+      "collision_mode": "block",
+      "collision_config": {
+        "max_iterations": 4
+      }
+    },
+    "rules": [
+      {
+        "id": "walk_to_opening",
+        "name": "Room -> opening",
+        "description": "",
+        "priority": 1,
+        "applies_to": [
+          "person"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "in",
+            "target_uid": "room_zone"
+          },
+          {
+            "type": "property",
+            "property_uid": "has_exited",
+            "operator": "eq",
+            "value": false
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "opening_zone",
+            "speed": 0.825
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "walk_out",
+        "name": "Past opening -> removal",
+        "description": "",
+        "priority": 50,
+        "applies_to": [
+          "person"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "not_in",
+            "target_uid": "room_zone"
+          },
+          {
+            "type": "property",
+            "property_uid": "has_exited",
+            "operator": "eq",
+            "value": false
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "removal_zone",
+            "speed": 0.825
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "exit_when_at_door",
+        "name": "Exit when at the exit door",
+        "description": "",
+        "priority": 2,
+        "applies_to": [
+          "person"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "in",
+            "target_uid": "removal_zone"
+          },
+          {
+            "type": "property",
+            "property_uid": "has_exited",
+            "operator": "eq",
+            "value": false
+          }
+        ],
+        "actions": [
+          {
+            "type": "set_property",
+            "property_uid": "has_exited",
+            "value": true
+          },
+          {
+            "type": "modify_property",
+            "property_uid": "evacuated_count",
+            "modifier": "increment",
+            "target_uid": "environment"
+          },
+          {
+            "type": "remove_agent"
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      }
+    ],
+    "interactions": null,
+    "events": null,
+    "images": null,
+    "widgets": [
+      {
+        "id": "people_remaining_monitor",
+        "type": "monitor",
+        "title": "People Remaining in Hall",
+        "source": {
+          "type": "population",
+          "agent_uids": [
+            "person"
+          ]
+        },
+        "position": {
+          "x": 0,
+          "y": 0,
+          "w": 6,
+          "h": 2
+        }
+      },
+      {
+        "id": "people_evacuated_monitor",
+        "type": "monitor",
+        "title": "People Evacuated",
+        "source": {
+          "type": "global_property",
+          "property_uid": "evacuated_count"
+        },
+        "position": {
+          "x": 0,
+          "y": 2,
+          "w": 6,
+          "h": 2
+        }
+      },
+      {
+        "id": "evacuation_time_series",
+        "type": "line_chart",
+        "title": "Evacuation Progress Over Time",
+        "series": [
+          {
+            "label": "People Remaining",
+            "color": "#3366cc",
+            "source": {
+              "type": "population",
+              "agent_uids": [
+                "person"
+              ]
+            }
+          },
+          {
+            "label": "People Evacuated",
+            "color": "#dc3912",
+            "source": {
+              "type": "global_property",
+              "property_uid": "evacuated_count"
+            }
+          }
+        ],
+        "position": {
+          "x": 6,
+          "y": 0,
+          "w": 10,
+          "h": 5
+        }
+      }
+    ]
+  },
+  "validation": {
+    "errors": null,
+    "warnings": null,
+    "simulation_ready": false
+  },
+  "created_at": "2026-08-03T20:03:36.305Z",
+  "updated_at": "2026-08-03T20:03:38.502Z",
+  "created_by": "dev.user",
+  "updated_by": "dev.user"
+}

@@ -1,0 +1,25 @@
+# EXP-B v2 t7b — D50 re-run on the U10 engine (32-rimea-protocol.md; criteria unchanged).
+experiment: exp-B7b-v2
+scenario: evacuation
+protocol_doc: experiments/30-evacuation/32-rimea-protocol.md
+base_sim_id: "6a70f416b89eb8c667f91007"
+model_id: "6a70f416b89eb8c667f91006"
+n_reps: 30
+seed_base: 1700
+seed_list: [1701,1702,1703,1704,1705,1706,1707,1708,1709,1710,1711,1712,1713,1714,1715,1716,1717,1718,1719,1720,1721,1722,1723,1724,1725,1726,1727,1728,1729,1730]
+rep_mode: duplicate
+regenerate_per_rep: true
+run:
+  llm_execution_target: null
+  step_delay_ms: 1
+concurrency: 3
+poll:
+  interval_s: 2
+  timeout_s: null
+  llm_factor: 10
+collect:
+  export_format: csv
+  series: []
+  statistics: true
+  token_usage: false
+output_dir: results/exp-b-v2/test-7b

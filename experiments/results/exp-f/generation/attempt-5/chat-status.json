@@ -1,0 +1,32 @@
+{
+  "model_id": "6a61003aff82d466bfbbb9e6",
+  "chat_id": "6a61003aff82d466bfbbb9e7",
+  "llm_target": {
+    "provider_uid": "openai",
+    "model_uid": "gpt-4.1"
+  },
+  "model_available": true,
+  "status": "idle",
+  "token_usage": {
+    "total": {
+      "prompt_tokens": 2818,
+      "completion_tokens": 899,
+      "reasoning_tokens": 0,
+      "total_tokens": 3717,
+      "calls": 1,
+      "latency_ms": 12327
+    },
+    "by_model": [
+      {
+        "provider_uid": "openai",
+        "model_uid": "gpt-4.1-2025-04-14",
+        "prompt_tokens": 2818,
+        "completion_tokens": 899,
+        "reasoning_tokens": 0,
+        "total_tokens": 3717,
+        "calls": 1,
+        "latency_ms": 12327
+      }
+    ]
+  }
+}

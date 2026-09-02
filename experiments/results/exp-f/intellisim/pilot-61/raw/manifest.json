@@ -1,0 +1,162 @@
+{
+  "experiment": "exp-F-pilot-61",
+  "model_id": "6a61096cff82d466bffc5105",
+  "base_sim_id": "6a61096cff82d466bffc510b",
+  "world": "61x61",
+  "steps_cap": 400,
+  "runs": [
+    {
+      "density": 0.5,
+      "rep": 1,
+      "seed": 45001,
+      "sim_id": "6a6109a8ff82d466bffc510c",
+      "status": "finished",
+      "steps": 11,
+      "error": null,
+      "termination_reason": "condition_met",
+      "active_ms": 37977,
+      "burned_frac": 0.05847,
+      "percolated": false,
+      "n_trees": 1861,
+      "files": {
+        "steps": "6a6109a8ff82d466bffc510c-p0.50-rep1-steps.csv.gz"
+      }
+    },
+    {
+      "density": 0.5,
+      "rep": 2,
+      "seed": 45002,
+      "sim_id": "6a6109a8ff82d466bffc510d",
+      "status": "finished",
+      "steps": 16,
+      "error": null,
+      "termination_reason": "condition_met",
+      "active_ms": 57875,
+      "burned_frac": 0.089471,
+      "percolated": false,
+      "n_trees": 1861,
+      "files": {
+        "steps": "6a6109a8ff82d466bffc510d-p0.50-rep2-steps.csv.gz"
+      }
+    },
+    {
+      "density": 0.5,
+      "rep": 3,
+      "seed": 45003,
+      "sim_id": "6a6109a8ff82d466bffc510e",
+      "status": "finished",
+      "steps": 17,
+      "error": null,
+      "termination_reason": "condition_met",
+      "active_ms": 58558,
+      "burned_frac": 0.094875,
+      "percolated": false,
+      "n_trees": 1861,
+      "files": {
+        "steps": "6a6109a8ff82d466bffc510e-p0.50-rep3-steps.csv.gz"
+      }
+    },
+    {
+      "density": 0.59,
+      "rep": 3,
+      "seed": 45903,
+      "sim_id": "6a6109e7ff82d466bffdc4f5",
+      "status": "finished",
+      "steps": 64,
+      "error": null,
+      "termination_reason": "condition_met",
+      "active_ms": 147178,
+      "burned_frac": 0.424411,
+      "percolated": false,
+      "n_trees": 2195,
+      "files": {
+        "steps": "6a6109e7ff82d466bffdc4f5-p0.59-rep3-steps.csv.gz"
+      }
+    },
+    {
+      "density": 0.59,
+      "rep": 2,
+      "seed": 45902,
+      "sim_id": "6a6109e7ff82d466bffdc4f4",
+      "status": "finished",
+      "steps": 85,
+      "error": null,
+      "termination_reason": "condition_met",
+      "active_ms": 193996,
+      "burned_frac": 0.414589,
+      "percolated": false,
+      "n_trees": 2195,
+      "files": {
+        "steps": "6a6109e7ff82d466bffdc4f4-p0.59-rep2-steps.csv.gz"
+      }
+    },
+    {
+      "density": 0.59,
+      "rep": 1,
+      "seed": 45901,
+      "sim_id": "6a6109d2ff82d466bffd5e77",
+      "status": "finished",
+      "steps": 121,
+      "error": null,
+      "termination_reason": "condition_met",
+      "active_ms": 285763,
+      "burned_frac": 0.565942,
+      "percolated": true,
+      "n_trees": 2195,
+      "files": {
+        "steps": "6a6109d2ff82d466bffd5e77-p0.59-rep1-steps.csv.gz"
+      }
+    },
+    {
+      "density": 0.7,
+      "rep": 1,
+      "seed": 47001,
+      "sim_id": "6a610a84ff82d466bf048b52",
+      "status": "finished",
+      "steps": 86,
+      "error": null,
+      "termination_reason": "condition_met",
+      "active_ms": 291798,
+      "burned_frac": 0.977344,
+      "percolated": true,
+      "n_trees": 2605,
+      "files": {
+        "steps": "6a610a84ff82d466bf048b52-p0.70-rep1-steps.csv.gz"
+      }
+    },
+    {
+      "density": 0.7,
+      "rep": 2,
+      "seed": 47002,
+      "sim_id": "6a610ab2ff82d466bf066d9b",
+      "status": "finished",
+      "steps": 91,
+      "error": null,
+      "termination_reason": "condition_met",
+      "active_ms": 305114,
+      "burned_frac": 0.978898,
+      "percolated": true,
+      "n_trees": 2605,
+      "files": {
+        "steps": "6a610ab2ff82d466bf066d9b-p0.70-rep2-steps.csv.gz"
+      }
+    },
+    {
+      "density": 0.7,
+      "rep": 3,
+      "seed": 47003,
+      "sim_id": "6a610afbff82d466bf0972f8",
+      "status": "finished",
+      "steps": 100,
+      "error": null,
+      "termination_reason": "condition_met",
+      "active_ms": 330757,
+      "burned_frac": 0.981662,
+      "percolated": true,
+      "n_trees": 2605,
+      "files": {
+        "steps": "6a610afbff82d466bf0972f8-p0.70-rep3-steps.csv.gz"
+      }
+    }
+  ]
+}

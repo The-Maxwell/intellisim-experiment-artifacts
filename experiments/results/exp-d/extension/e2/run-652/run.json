@@ -1,0 +1,1286 @@
+{
+ "id": "6a63b2a54ccaa6983acd8135",
+ "name": "exp-D-E2-decision-rep652",
+ "model_id": "6a63aa764ccaa6983ac98337",
+ "seed": 652,
+ "steps": 1000,
+ "termination": {
+  "type": "population",
+  "operator": "eq",
+  "value": 0,
+  "target_uid": "pedestrian"
+ },
+ "agents": [
+  {
+   "id": 1,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #1",
+   "position": {
+    "x": 11,
+    "y": 12
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 2,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #2",
+   "position": {
+    "x": 11,
+    "y": 11
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 3,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #3",
+   "position": {
+    "x": 5,
+    "y": 6
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 4,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #4",
+   "position": {
+    "x": 3,
+    "y": 4
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 5,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #5",
+   "position": {
+    "x": 2,
+    "y": 5
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 6,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #6",
+   "position": {
+    "x": 3,
+    "y": 14
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 7,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #7",
+   "position": {
+    "x": 8,
+    "y": 19
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 8,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #8",
+   "position": {
+    "x": 9,
+    "y": 5
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 9,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #9",
+   "position": {
+    "x": 10,
+    "y": 17
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 10,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #10",
+   "position": {
+    "x": 9,
+    "y": 19
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 11,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #11",
+   "position": {
+    "x": 3,
+    "y": 2
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 12,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #12",
+   "position": {
+    "x": 11,
+    "y": 6
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 13,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #13",
+   "position": {
+    "x": 5,
+    "y": 16
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 14,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #14",
+   "position": {
+    "x": 1,
+    "y": 12
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 15,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #15",
+   "position": {
+    "x": 7,
+    "y": 6
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 16,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #16",
+   "position": {
+    "x": 7,
+    "y": 20
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 17,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #17",
+   "position": {
+    "x": 3,
+    "y": 8
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 18,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #18",
+   "position": {
+    "x": 8,
+    "y": 4
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 19,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #19",
+   "position": {
+    "x": 4,
+    "y": 11
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 20,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #20",
+   "position": {
+    "x": 11,
+    "y": 18
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 21,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #21",
+   "position": {
+    "x": 10,
+    "y": 17
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 22,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #22",
+   "position": {
+    "x": 9,
+    "y": 5
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 23,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #23",
+   "position": {
+    "x": 7,
+    "y": 20
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 24,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #24",
+   "position": {
+    "x": 10,
+    "y": 2
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 25,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #25",
+   "position": {
+    "x": 4,
+    "y": 4
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 26,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #26",
+   "position": {
+    "x": 2,
+    "y": 2
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 27,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #27",
+   "position": {
+    "x": 9,
+    "y": 12
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 28,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #28",
+   "position": {
+    "x": 7,
+    "y": 5
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 29,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #29",
+   "position": {
+    "x": 10,
+    "y": 11
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 30,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #30",
+   "position": {
+    "x": 4,
+    "y": 7
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 31,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #31",
+   "position": {
+    "x": 4,
+    "y": 8
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 32,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #32",
+   "position": {
+    "x": 6,
+    "y": 18
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 33,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #33",
+   "position": {
+    "x": 7,
+    "y": 20
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 34,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #34",
+   "position": {
+    "x": 9,
+    "y": 16
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 35,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #35",
+   "position": {
+    "x": 11,
+    "y": 11
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 36,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #36",
+   "position": {
+    "x": 9,
+    "y": 5
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 37,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #37",
+   "position": {
+    "x": 10,
+    "y": 11
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 38,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #38",
+   "position": {
+    "x": 11,
+    "y": 14
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 39,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #39",
+   "position": {
+    "x": 10,
+    "y": 6
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 40,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #40",
+   "position": {
+    "x": 1,
+    "y": 16
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 41,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #41",
+   "position": {
+    "x": 10,
+    "y": 0
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 42,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #42",
+   "position": {
+    "x": 6,
+    "y": 16
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 43,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #43",
+   "position": {
+    "x": 6,
+    "y": 16
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 44,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #44",
+   "position": {
+    "x": 3,
+    "y": 18
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 45,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #45",
+   "position": {
+    "x": 7,
+    "y": 8
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 46,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #46",
+   "position": {
+    "x": 9,
+    "y": 17
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 47,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #47",
+   "position": {
+    "x": 7,
+    "y": 7
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 48,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #48",
+   "position": {
+    "x": 9,
+    "y": 10
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 49,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #49",
+   "position": {
+    "x": 1,
+    "y": 20
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 50,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #50",
+   "position": {
+    "x": 9,
+    "y": 13
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 51,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #51",
+   "position": {
+    "x": 9,
+    "y": 4
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 52,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #52",
+   "position": {
+    "x": 6,
+    "y": 1
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 53,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #53",
+   "position": {
+    "x": 5,
+    "y": 4
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 54,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #54",
+   "position": {
+    "x": 8,
+    "y": 13
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 55,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #55",
+   "position": {
+    "x": 11,
+    "y": 17
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 56,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #56",
+   "position": {
+    "x": 9,
+    "y": 4
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 57,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #57",
+   "position": {
+    "x": 5,
+    "y": 8
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 58,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #58",
+   "position": {
+    "x": 4,
+    "y": 17
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 59,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #59",
+   "position": {
+    "x": 8,
+    "y": 0
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  },
+  {
+   "id": 60,
+   "agent_uid": "pedestrian",
+   "name": "Pedestrian #60",
+   "position": {
+    "x": 0,
+    "y": 11
+   },
+   "properties": {
+    "color": "#8B5CF6"
+   },
+   "state": ""
+  }
+ ],
+ "environment": {
+  "width": 69,
+  "height": 21,
+  "torus": false,
+  "shapes": [
+   {
+    "id": 1,
+    "shape_uid": "upper_block",
+    "name": "Upper Obstacle",
+    "type": "rectangle",
+    "layer": 1,
+    "visible": true,
+    "properties": {
+     "color": "#8B5CF6"
+    },
+    "position": {
+     "x": 29,
+     "y": 12
+    },
+    "width": 36,
+    "height": 7,
+    "fill": true
+   },
+   {
+    "id": 2,
+    "shape_uid": "lower_block",
+    "name": "Lower Obstacle",
+    "type": "rectangle",
+    "layer": 1,
+    "visible": true,
+    "properties": {
+     "color": "#3B82F6"
+    },
+    "position": {
+     "x": 29,
+     "y": 2
+    },
+    "width": 36,
+    "height": 6,
+    "fill": true
+   },
+   {
+    "id": 3,
+    "shape_uid": "exit_zone",
+    "name": "Exit Zone",
+    "type": "rectangle",
+    "layer": 2,
+    "visible": true,
+    "properties": {
+     "color": "#22C55E"
+    },
+    "position": {
+     "x": 68,
+     "y": 8
+    },
+    "width": 1,
+    "height": 5,
+    "fill": false
+   },
+   {
+    "id": 4,
+    "shape_uid": "spawn_strip",
+    "name": "Spawn strip (marker)",
+    "type": "rectangle",
+    "layer": 0,
+    "visible": false,
+    "position": {
+     "x": 0,
+     "y": 0
+    },
+    "width": 12,
+    "height": 21,
+    "fill": false,
+    "stroke": false
+   },
+   {
+    "id": 5,
+    "shape_uid": "zone_corridor",
+    "name": "Central corridor zone (marker)",
+    "type": "rectangle",
+    "layer": 0,
+    "visible": false,
+    "position": {
+     "x": 28,
+     "y": 8
+    },
+    "width": 41,
+    "height": 4,
+    "fill": false,
+    "stroke": false
+   },
+   {
+    "id": 6,
+    "shape_uid": "gate_mid",
+    "name": "Central corridor west gate (marker)",
+    "type": "rectangle",
+    "layer": 0,
+    "visible": false,
+    "position": {
+     "x": 28,
+     "y": 8
+    },
+    "width": 1,
+    "height": 4,
+    "fill": false,
+    "stroke": false
+   }
+  ]
+ },
+ "widgets": [
+  {
+   "id": "remaining_pedestrians_monitor",
+   "type": "monitor",
+   "title": "Pedestrians Remaining",
+   "source": {
+    "type": "population",
+    "agent_uids": [
+     "pedestrian"
+    ]
+   },
+   "position": {
+    "x": 0,
+    "y": 0,
+    "w": 4,
+    "h": 3
+   }
+  }
+ ],
+ "status": "finished",
+ "status_text": "finished",
+ "status_history": [
+  {
+   "status": "ready",
+   "at": "2026-07-24T18:44:53.92Z",
+   "by": "dev.user"
+  },
+  {
+   "status": "running",
+   "at": "2026-07-24T18:44:53.982Z",
+   "by": "system"
+  },
+  {
+   "status": "finished",
+   "at": "2026-07-24T18:48:50.273Z",
+   "by": "system"
+  }
+ ],
+ "token_usage": {
+  "total": {
+   "prompt_tokens": 763031,
+   "completion_tokens": 5906,
+   "reasoning_tokens": 0,
+   "total_tokens": 768937,
+   "calls": 79,
+   "latency_ms": 214075
+  },
+  "by_model": [
+   {
+    "provider_uid": "openai",
+    "model_uid": "gpt-4.1-mini-2025-04-14",
+    "prompt_tokens": 763031,
+    "completion_tokens": 5906,
+    "reasoning_tokens": 0,
+    "total_tokens": 768937,
+    "calls": 79,
+    "latency_ms": 214075
+   }
+  ],
+  "by_purpose": [
+   {
+    "purpose": "simulation_decision",
+    "prompt_tokens": 763031,
+    "completion_tokens": 5906,
+    "reasoning_tokens": 0,
+    "total_tokens": 768937,
+    "calls": 79,
+    "latency_ms": 214075
+   }
+  ],
+  "by_run": [
+   {
+    "provider_uid": "openai",
+    "model_uid": "gpt-4.1-mini-2025-04-14",
+    "prompt_tokens": 763031,
+    "completion_tokens": 5906,
+    "reasoning_tokens": 0,
+    "total_tokens": 768937,
+    "calls": 79,
+    "latency_ms": 214075
+   }
+  ]
+ },
+ "execution_runs": [
+  {
+   "seq": 1,
+   "started_at": "2026-07-24T18:44:53.982Z",
+   "finished_at": "2026-07-24T18:48:50.273Z",
+   "steps_completed": 787,
+   "status": "finished",
+   "active_duration_ms": 236291,
+   "termination_reason": "condition_met"
+  }
+ ],
+ "statistics": {
+  "steps_completed": 787,
+  "total_agents": 0,
+  "population": [
+   {
+    "agent_uid": "pedestrian",
+    "current": 0,
+    "peak": 60,
+    "min": 1,
+    "spawned": 0,
+    "removed": 60
+   }
+  ],
+  "agents_spawned": 0,
+  "agents_removed": 60,
+  "interactions": 0,
+  "events": 0,
+  "rule_executions": 5672,
+  "movement_distance": 9278.526404320424,
+  "by_rule": [
+   {
+    "rule_id": "decide_follow_crowd",
+    "executions": 459
+   },
+   {
+    "rule_id": "decide_seek_alternate_route",
+    "executions": 48
+   },
+   {
+    "rule_id": "decide_wait_briefly",
+    "executions": 158
+   },
+   {
+    "rule_id": "move_approach_t1_free",
+    "executions": 583
+   },
+   {
+    "rule_id": "move_approach_t2_rho4_5",
+    "executions": 329
+   },
+   {
+    "rule_id": "move_approach_t3_rho5_6",
+    "executions": 329
+   },
+   {
+    "rule_id": "move_approach_t4_rho6_8",
+    "executions": 329
+   },
+   {
+    "rule_id": "move_corridor_t1_free",
+    "executions": 890
+   },
+   {
+    "rule_id": "move_corridor_t2_rho4_5",
+    "executions": 829
+   },
+   {
+    "rule_id": "move_corridor_t3_rho5_6",
+    "executions": 829
+   },
+   {
+    "rule_id": "move_corridor_t4_rho6_8",
+    "executions": 829
+   },
+   {
+    "rule_id": "remove_on_adjacent_exit",
+    "executions": 60
+   }
+  ]
+ },
+ "current_step": 787,
+ "created_at": "2026-07-24T18:44:53.92Z",
+ "created_by": "dev.user",
+ "updated_at": "2026-07-24T18:48:50.273Z",
+ "updated_by": "dev.user",
+ "started_at": "2026-07-24T18:44:53.982Z",
+ "finished_at": "2026-07-24T18:48:50.273Z",
+ "model_snapshot": {
+  "name": "exp-D-E2-decision",
+  "description": "Pedestrian evacuation in a rectangular hall with central obstacles and a single east wall exit. Pedestrian movement adapts to local density.",
+  "is_spatial": true,
+  "agents": [
+   {
+    "uid": "pedestrian",
+    "name": "Pedestrian",
+    "type": "archetype",
+    "move_type": "movable",
+    "properties": [
+     {
+      "uid": "color",
+      "name": "color",
+      "type": "color",
+      "default_value": "#8B5CF6",
+      "immutable": false
+     }
+    ],
+    "initialization": {
+     "population_count": 60,
+     "count_mode": "fixed",
+     "placement": {
+      "type": "at_shape",
+      "shape_uid": "spawn_strip"
+     }
+    }
+   }
+  ],
+  "environment": {
+   "uid": "environment",
+   "width": 69,
+   "height": 21,
+   "torus": false,
+   "shapes": [
+    {
+     "uid": "upper_block",
+     "name": "Upper Obstacle",
+     "type": "rectangle",
+     "layer": 1,
+     "visible": true,
+     "properties": [
+      {
+       "uid": "color",
+       "name": "color",
+       "type": "color",
+       "default_value": "#8B5CF6",
+       "immutable": false
+      }
+     ],
+     "initialization": {
+      "population_count": 1
+     },
+     "geometry": {
+      "position": {
+       "x": 29,
+       "y": 12
+      },
+      "width": {
+       "value": 36
+      },
+      "height": {
+       "value": 7
+      },
+      "fill": true
+     }
+    },
+    {
+     "uid": "lower_block",
+     "name": "Lower Obstacle",
+     "type": "rectangle",
+     "layer": 1,
+     "visible": true,
+     "properties": [
+      {
+       "uid": "color",
+       "name": "color",
+       "type": "color",
+       "default_value": "#3B82F6",
+       "immutable": false
+      }
+     ],
+     "initialization": {
+      "population_count": 1
+     },
+     "geometry": {
+      "position": {
+       "x": 29,
+       "y": 2
+      },
+      "width": {
+       "value": 36
+      },
+      "height": {
+       "value": 6
+      },
+      "fill": true
+     }
+    },
+    {
+     "uid": "exit_zone",
+     "name": "Exit Zone",
+     "type": "rectangle",
+     "layer": 2,
+     "visible": true,
+     "properties": [
+      {
+       "uid": "color",
+       "name": "color",
+       "type": "color",
+       "default_value": "#22C55E",
+       "immutable": false
+      }
+     ],
+     "initialization": {
+      "population_count": 1
+     },
+     "geometry": {
+      "position": {
+       "x": 68,
+       "y": 8
+      },
+      "width": {
+       "value": 1
+      },
+      "height": {
+       "value": 5
+      },
+      "fill": false
+     }
+    },
+    {
+     "uid": "spawn_strip",
+     "name": "Spawn strip (marker)",
+     "type": "rectangle",
+     "layer": 0,
+     "visible": false,
+     "initialization": {
+      "population_count": 1
+     },
+     "geometry": {
+      "position": {
+       "x": 0,
+       "y": 0
+      },
+      "width": {
+       "value": 12
+      },
+      "height": {
+       "value": 21
+      },
+      "fill": false,
+      "stroke": false
+     }
+    },
+    {
+     "uid": "zone_corridor",
+     "name": "Central corridor zone (marker)",
+     "type": "rectangle",
+     "layer": 0,
+     "visible": false,
+     "initialization": {
+      "population_count": 1
+     },
+     "geometry": {
+      "position": {
+       "x": 28,
+       "y": 8
+      },
+      "width": {
+       "value": 41
+      },
+      "height": {
+       "value": 4
+      },
+      "fill": false,
+      "stroke": false
+     }
+    },
+    {
+     "uid": "gate_mid",
+     "name": "Central corridor west gate (marker)",
+     "type": "rectangle",
+     "layer": 0,
+     "visible": false,
+     "initialization": {
+      "population_count": 1
+     },
+     "geometry": {
+      "position": {
+       "x": 28,
+       "y": 8
+      },
+      "width": {
+       "value": 1
+      },
+      "height": {
+       "value": 4
+      },
+      "fill": false,
+      "stroke": false
+     }
+    }
+   ]
+  }
+ },
+ "validation": {
+  "errors": null,
+  "warnings": null,
+  "start_ready": true
+ }
+}

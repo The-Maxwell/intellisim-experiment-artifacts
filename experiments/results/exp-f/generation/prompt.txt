@@ -1,0 +1,16 @@
+Create an agent-based model of a forest fire on a square grid.
+
+The forest is a 101 x 101 grid of cells. Each cell may contain a tree.
+About 60% of the cells contain a tree (this density is a parameter I will
+vary later). Trees do not move.
+
+At the very start, every tree along the left edge of the forest catches
+fire. Fire then spreads from a burning tree to the unburned trees
+immediately next to it - the four trees directly up, down, left and right
+(not diagonally). A tree that is on fire burns for one step and then
+becomes burned-out (ash); a burned-out tree cannot catch fire again and
+cannot spread fire.
+
+The simulation should stop automatically when there are no burning trees
+left. I want to be able to read off, at the end, the fraction of trees
+that burned and whether the fire reached the right edge of the forest.

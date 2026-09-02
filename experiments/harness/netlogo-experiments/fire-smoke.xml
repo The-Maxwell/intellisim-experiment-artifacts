@@ -1,0 +1,18 @@
+<experiments>
+  <!-- Phase-1 pilot check 4: 1 density point x 3 reps, end-of-run metrics.
+       Reporters verified against the installed Fire.nlogox (NetLogo 7.0.0, D22):
+       globals initial-trees / burned-trees, slider density (percent);
+       percolation = any burned (black) patch on the right world edge.
+       Seeding: seed_base 424000 + behaviorspace-run-number (spec 6.2). -->
+  <experiment name="fire-smoke" repetitions="3" runMetricsEveryStep="false">
+    <setup>random-seed (424000 + behaviorspace-run-number)
+setup</setup>
+    <go>go</go>
+    <exitCondition>not any? turtles</exitCondition>
+    <metric>burned-trees / initial-trees</metric>
+    <metric>ifelse-value any? patches with [(pxcor = max-pxcor) and (pcolor = black)] [1] [0]</metric>
+    <enumeratedValueSet variable="density">
+      <value value="59"/>
+    </enumeratedValueSet>
+  </experiment>
+</experiments>

@@ -1,0 +1,33 @@
+# Phase-1 pilot check 3: 3-rep mini-ensemble on the smoke base sim (spec §10).
+experiment: exp-smoke-mini
+scenario: smoke
+protocol_doc: harness/20-harness-spec.md
+
+base_sim_id: "6a5b850bc1ff0f92f913d269"   # exp-smoke-base (see results/ARTIFACTS.md)
+model_id: null
+
+n_reps: 3
+seed_base: 424200
+seed_list: []
+
+rep_mode: duplicate
+seed_mode: put
+regenerate_per_rep: false
+
+run:
+  llm_execution_target: null
+  step_delay_ms: 10
+
+concurrency: 2
+poll:
+  interval_s: 2
+  timeout_s: null
+  llm_factor: 10
+
+collect:
+  export_format: csv
+  series: []
+  statistics: true
+  token_usage: true
+
+output_dir: results/_smoke/mini-ensemble

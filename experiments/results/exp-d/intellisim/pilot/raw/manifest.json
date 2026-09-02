@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "experiment": "exp-D-pilot",
+  "protocol_doc": "experiments/30-evacuation/34-docking-protocol.md",
+  "protocol_commit": "9b5d3c04f110d362e6b8f6f7b9a3b62b174b10ac",
+  "created_at": "2026-07-21T21:26:28+0300",
+  "engine_commit": "525dca0e74ce3983932818dfd33ae3fd3d4b9897",
+  "engine_dirty": false,
+  "model_id": "6a5fb7898318dd0f491888b8",
+  "model_snapshot_path": "raw/model-snapshot.json",
+  "base_sim_id": "6a5fb9ab8318dd0f491888bc",
+  "sim_ids": [
+    "6a5fb9ab8318dd0f491888bc",
+    "6a5fbaae8318dd0f491d29a2",
+    "6a5fb9d48318dd0f491888bf",
+    "6a5fb9d48318dd0f491888be"
+  ],
+  "seeds": [
+    291,
+    292,
+    293
+  ],
+  "config_path": "harness/configs/exp-d-pilot.yaml",
+  "harness_args": "-c",
+  "notes": " Step exports gzipped post-battery (content byte-identical inside .gz).",
+  "runs": [
+    {
+      "rep": 1,
+      "seed": 291,
+      "sim_id": "6a5fbaae8318dd0f491d29a2",
+      "run_seq": 1,
+      "status": "finished",
+      "final_step": 766,
+      "termination_reason": "condition_met",
+      "active_duration_ms": 178353,
+      "files": {
+        "steps": "raw/6a5fbaae8318dd0f491d29a2-rep1-steps.csv.gz",
+        "simulation": "raw/6a5fbaae8318dd0f491d29a2-rep1-simulation.json"
+      },
+      "token_usage_total": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "reasoning_tokens": 0,
+        "total_tokens": 0,
+        "calls": 0,
+        "latency_ms": 0
+      },
+      "error": null
+    },
+    {
+      "rep": 2,
+      "seed": 292,
+      "sim_id": "6a5fb9d48318dd0f491888bf",
+      "run_seq": null,
+      "status": "harness_error",
+      "final_step": null,
+      "termination_reason": null,
+      "active_duration_ms": null,
+      "files": {},
+      "token_usage_total": null,
+      "error": "simulation 6a5fb9d48318dd0f491888bf not in {'finished', 'stopped', 'failed'} after 217.5s (status=running)"
+    },
+    {
+      "rep": 3,
+      "seed": 293,
+      "sim_id": "6a5fb9d48318dd0f491888be",
+      "run_seq": null,
+      "status": "harness_error",
+      "final_step": null,
+      "termination_reason": null,
+      "active_duration_ms": null,
+      "files": {},
+      "token_usage_total": null,
+      "error": "simulation 6a5fb9d48318dd0f491888be not in {'finished', 'stopped', 'failed'} after 217.5s (status=running)"
+    }
+  ]
+}

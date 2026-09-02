@@ -1,0 +1,35 @@
+{
+ "n": 3,
+ "egress_mean_s": 166.5,
+ "egress_sd_s": 0.71,
+ "per_agent_sd_mean": 19.86,
+ "reps": [
+  {
+   "sim_id": "6a63b1c94ccaa6983acc66e1",
+   "seed": 671,
+   "status": "finished",
+   "termination_reason": "condition_met",
+   "steps": 337,
+   "egress_time_s": 167.5,
+   "per_agent_egress_sd": 17.99
+  },
+  {
+   "sim_id": "6a63b1dc4ccaa6983accc186",
+   "seed": 672,
+   "status": "finished",
+   "termination_reason": "condition_met",
+   "steps": 334,
+   "egress_time_s": 166.0,
+   "per_agent_egress_sd": 14.13
+  },
+  {
+   "sim_id": "6a63b1f04ccaa6983acd11d9",
+   "seed": 673,
+   "status": "finished",
+   "termination_reason": "condition_met",
+   "steps": 334,
+   "egress_time_s": 166.0,
+   "per_agent_egress_sd": 27.47
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+# EXP-D relational check — N doubled to 600, 10 reps, gen seeds 501-510
+# (34-docking-protocol.md §3.5 partial-docking fallback; D31).
+experiment: exp-D-relational
+scenario: evacuation
+protocol_doc: experiments/30-evacuation/34-docking-protocol.md
+base_sim_id: "6a5fbda78318dd0f492f61f7"
+model_id: "6a5fbda78318dd0f492f61f3"
+n_reps: 10
+seed_base: 500
+seed_list: [501, 502, 503, 504, 505, 506, 507, 508, 509, 510]
+rep_mode: duplicate
+regenerate_per_rep: true
+run:
+  llm_execution_target: null
+  step_delay_ms: 1
+concurrency: 3
+poll:
+  interval_s: 5
+  timeout_s: 5400   # N=600 -> heavier steps + longer drains
+  llm_factor: 10
+collect:
+  export_format: csv
+  series: []
+  statistics: true
+  token_usage: false
+output_dir: results/exp-d/intellisim-relational

@@ -1,0 +1,1583 @@
+{
+  "id": "6a5fbdf38318dd0f49308d38",
+  "chat_id": "6a5fbdf38318dd0f49308d39",
+  "model": {
+    "name": "exp-D-E1-heterospeed",
+    "description": "Pedestrian evacuation in a rectangular hall with central obstacles and a single east wall exit. Pedestrian movement adapts to local density.",
+    "is_spatial": true,
+    "spatial_cell_size": 0,
+    "llm_config": {
+      "target": {
+        "provider_uid": "",
+        "model_uid": ""
+      }
+    },
+    "simulation_config": {
+      "update_mode": "sequential",
+      "llm_simulation_generation_config": {
+        "target": {
+          "provider_uid": "",
+          "model_uid": ""
+        }
+      },
+      "llm_simulation_execution_config": {
+        "target": {
+          "provider_uid": "",
+          "model_uid": ""
+        },
+        "perception_radius": 0,
+        "interaction_radius": 0,
+        "memory_size": 0,
+        "parallel_workers": 0,
+        "retry_timeout_ms": 0,
+        "max_retries": 0,
+        "stream_batch_size": 0,
+        "default_strategy": {
+          "type": "",
+          "batch_size": 0,
+          "use_for_movement": false,
+          "use_for_interaction": false,
+          "use_for_properties": false,
+          "use_for_decisions": false,
+          "decision_frequency": 0,
+          "archetype_mode": "distribution"
+        }
+      },
+      "termination": {
+        "type": "population",
+        "operator": "eq",
+        "value": 0
+      }
+    },
+    "agents": [
+      {
+        "uid": "pedestrian_fast",
+        "name": "Pedestrian (fast, 1.6 m/s)",
+        "description": "",
+        "type": "agent",
+        "move_type": "movable",
+        "properties": [
+          {
+            "uid": "color",
+            "name": "color",
+            "type": "color",
+            "description": "",
+            "default_value": "#EF4444",
+            "immutable": false
+          }
+        ],
+        "states": null,
+        "initialization": {
+          "population_count": 60,
+          "placement": {
+            "type": "at_shape",
+            "shape_uid": "spawn_strip"
+          },
+          "count_mode": "fixed"
+        },
+        "locked": false,
+        "created_at": "2026-07-21T18:16:56.084Z",
+        "updated_at": "2026-07-21T18:16:56.084Z"
+      },
+      {
+        "uid": "pedestrian",
+        "name": "Pedestrian (1.33 m/s)",
+        "description": "",
+        "type": "agent",
+        "move_type": "movable",
+        "properties": [
+          {
+            "uid": "color",
+            "name": "color",
+            "type": "color",
+            "description": "",
+            "default_value": "#8B5CF6",
+            "immutable": false
+          }
+        ],
+        "states": null,
+        "initialization": {
+          "population_count": 180,
+          "placement": {
+            "type": "at_shape",
+            "shape_uid": "spawn_strip"
+          },
+          "count_mode": "fixed"
+        },
+        "locked": false,
+        "created_at": "2026-07-21T18:16:56.084Z",
+        "updated_at": "2026-07-21T18:16:56.084Z"
+      },
+      {
+        "uid": "pedestrian_slow",
+        "name": "Pedestrian (slow, 1.1 m/s)",
+        "description": "",
+        "type": "agent",
+        "move_type": "movable",
+        "properties": [
+          {
+            "uid": "color",
+            "name": "color",
+            "type": "color",
+            "description": "",
+            "default_value": "#0EA5E9",
+            "immutable": false
+          }
+        ],
+        "states": null,
+        "initialization": {
+          "population_count": 60,
+          "placement": {
+            "type": "at_shape",
+            "shape_uid": "spawn_strip"
+          },
+          "count_mode": "fixed"
+        },
+        "locked": false,
+        "created_at": "2026-07-21T18:16:56.084Z",
+        "updated_at": "2026-07-21T18:16:56.084Z"
+      }
+    ],
+    "environment": {
+      "uid": "environment",
+      "width": 69,
+      "height": 21,
+      "torus": false,
+      "shapes": [
+        {
+          "uid": "upper_block",
+          "name": "Upper Obstacle",
+          "description": "",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "color",
+              "type": "color",
+              "description": "",
+              "default_value": "#8B5CF6",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 29,
+              "y": 12
+            },
+            "width": {
+              "value": 36
+            },
+            "height": {
+              "value": 7
+            },
+            "fill": true
+          },
+          "locked": false
+        },
+        {
+          "uid": "lower_block",
+          "name": "Lower Obstacle",
+          "description": "",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "color",
+              "type": "color",
+              "description": "",
+              "default_value": "#3B82F6",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 29,
+              "y": 2
+            },
+            "width": {
+              "value": 36
+            },
+            "height": {
+              "value": 6
+            },
+            "fill": true
+          },
+          "locked": false
+        },
+        {
+          "uid": "exit_zone",
+          "name": "Exit Zone",
+          "description": "",
+          "type": "rectangle",
+          "layer": 2,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "color",
+              "type": "color",
+              "description": "",
+              "default_value": "#22C55E",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 68,
+              "y": 8
+            },
+            "width": {
+              "value": 1
+            },
+            "height": {
+              "value": 5
+            },
+            "fill": false
+          },
+          "locked": false
+        },
+        {
+          "uid": "spawn_strip",
+          "name": "Spawn strip (marker)",
+          "description": "",
+          "type": "rectangle",
+          "layer": 0,
+          "visible": false,
+          "properties": [],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 0,
+              "y": 0
+            },
+            "width": {
+              "value": 12
+            },
+            "height": {
+              "value": 21
+            },
+            "fill": false,
+            "stroke": false
+          },
+          "locked": false
+        },
+        {
+          "uid": "zone_corridor",
+          "name": "Central corridor zone (marker)",
+          "description": "",
+          "type": "rectangle",
+          "layer": 0,
+          "visible": false,
+          "properties": [],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 28,
+              "y": 8
+            },
+            "width": {
+              "value": 41
+            },
+            "height": {
+              "value": 4
+            },
+            "fill": false,
+            "stroke": false
+          },
+          "locked": false
+        },
+        {
+          "uid": "gate_mid",
+          "name": "Central corridor west gate (marker)",
+          "description": "",
+          "type": "rectangle",
+          "layer": 0,
+          "visible": false,
+          "properties": [],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 28,
+              "y": 8
+            },
+            "width": {
+              "value": 1
+            },
+            "height": {
+              "value": 4
+            },
+            "fill": false,
+            "stroke": false
+          },
+          "locked": false
+        }
+      ],
+      "global_properties": null
+    },
+    "rules": [
+      {
+        "id": "remove_on_exit",
+        "name": "Remove Pedestrian Upon Reaching Exit",
+        "description": "",
+        "priority": 1,
+        "applies_to": [
+          "pedestrian_fast",
+          "pedestrian",
+          "pedestrian_slow"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "in",
+            "target_uid": "exit_zone"
+          }
+        ],
+        "actions": [
+          {
+            "type": "remove_agent"
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "remove_on_adjacent_exit",
+        "name": "Remove Pedestrian if Adjacent to Exit",
+        "description": "",
+        "priority": 1,
+        "applies_to": [
+          "pedestrian_fast",
+          "pedestrian",
+          "pedestrian_slow"
+        ],
+        "conditions": [
+          {
+            "type": "distance",
+            "operator": "lte",
+            "value": 1,
+            "target_uid": "exit_zone"
+          }
+        ],
+        "actions": [
+          {
+            "type": "remove_agent"
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_fast_approach_t1_free",
+        "name": "Move pedestrian_fast (approach) t1_free v=1.1429",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian_fast"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "not_in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "lte",
+            "value": 16,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "gate_mid",
+            "speed": 1.1429
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_fast_approach_t2_rho4_5",
+        "name": "Move pedestrian_fast (approach) t2_rho4_5 v=0.8457",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian_fast"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "not_in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "in_range",
+            "min_value": 17,
+            "max_value": 22,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "gate_mid",
+            "speed": 0.8457
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_fast_approach_t3_rho5_6",
+        "name": "Move pedestrian_fast (approach) t3_rho5_6 v=0.4914",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian_fast"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "not_in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "in_range",
+            "min_value": 23,
+            "max_value": 28,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "gate_mid",
+            "speed": 0.4914
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_fast_approach_t4_rho6_8",
+        "name": "Move pedestrian_fast (approach) t4_rho6_8 v=0.2286",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian_fast"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "not_in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "in_range",
+            "min_value": 29,
+            "max_value": 34,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "gate_mid",
+            "speed": 0.2286
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_fast_approach_t5_jam",
+        "name": "Move pedestrian_fast (approach) t5_jam v=0.0816",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian_fast"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "not_in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "gte",
+            "value": 35,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "gate_mid",
+            "speed": 0.0816
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_fast_corridor_t1_free",
+        "name": "Move pedestrian_fast (corridor) t1_free v=1.1429",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian_fast"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "lte",
+            "value": 16,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "exit_zone",
+            "speed": 1.1429
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_fast_corridor_t2_rho4_5",
+        "name": "Move pedestrian_fast (corridor) t2_rho4_5 v=0.8457",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian_fast"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "in_range",
+            "min_value": 17,
+            "max_value": 22,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "exit_zone",
+            "speed": 0.8457
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_fast_corridor_t3_rho5_6",
+        "name": "Move pedestrian_fast (corridor) t3_rho5_6 v=0.4914",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian_fast"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "in_range",
+            "min_value": 23,
+            "max_value": 28,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "exit_zone",
+            "speed": 0.4914
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_fast_corridor_t4_rho6_8",
+        "name": "Move pedestrian_fast (corridor) t4_rho6_8 v=0.2286",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian_fast"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "in_range",
+            "min_value": 29,
+            "max_value": 34,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "exit_zone",
+            "speed": 0.2286
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_fast_corridor_t5_jam",
+        "name": "Move pedestrian_fast (corridor) t5_jam v=0.0816",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian_fast"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "gte",
+            "value": 35,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "exit_zone",
+            "speed": 0.0816
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_approach_t1_free",
+        "name": "Move pedestrian (approach) t1_free v=0.95",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "not_in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "lte",
+            "value": 16,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "gate_mid",
+            "speed": 0.95
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_approach_t2_rho4_5",
+        "name": "Move pedestrian (approach) t2_rho4_5 v=0.703",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "not_in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "in_range",
+            "min_value": 17,
+            "max_value": 22,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "gate_mid",
+            "speed": 0.703
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_approach_t3_rho5_6",
+        "name": "Move pedestrian (approach) t3_rho5_6 v=0.4085",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "not_in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "in_range",
+            "min_value": 23,
+            "max_value": 28,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "gate_mid",
+            "speed": 0.4085
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_approach_t4_rho6_8",
+        "name": "Move pedestrian (approach) t4_rho6_8 v=0.19",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "not_in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "in_range",
+            "min_value": 29,
+            "max_value": 34,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "gate_mid",
+            "speed": 0.19
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_approach_t5_jam",
+        "name": "Move pedestrian (approach) t5_jam v=0.0679",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "not_in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "gte",
+            "value": 35,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "gate_mid",
+            "speed": 0.0679
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_corridor_t1_free",
+        "name": "Move pedestrian (corridor) t1_free v=0.95",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "lte",
+            "value": 16,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "exit_zone",
+            "speed": 0.95
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_corridor_t2_rho4_5",
+        "name": "Move pedestrian (corridor) t2_rho4_5 v=0.703",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "in_range",
+            "min_value": 17,
+            "max_value": 22,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "exit_zone",
+            "speed": 0.703
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_corridor_t3_rho5_6",
+        "name": "Move pedestrian (corridor) t3_rho5_6 v=0.4085",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "in_range",
+            "min_value": 23,
+            "max_value": 28,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "exit_zone",
+            "speed": 0.4085
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_corridor_t4_rho6_8",
+        "name": "Move pedestrian (corridor) t4_rho6_8 v=0.19",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "in_range",
+            "min_value": 29,
+            "max_value": 34,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "exit_zone",
+            "speed": 0.19
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_corridor_t5_jam",
+        "name": "Move pedestrian (corridor) t5_jam v=0.0679",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "gte",
+            "value": 35,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "exit_zone",
+            "speed": 0.0679
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_slow_approach_t1_free",
+        "name": "Move pedestrian_slow (approach) t1_free v=0.7857",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian_slow"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "not_in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "lte",
+            "value": 16,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "gate_mid",
+            "speed": 0.7857
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_slow_approach_t2_rho4_5",
+        "name": "Move pedestrian_slow (approach) t2_rho4_5 v=0.5814",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian_slow"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "not_in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "in_range",
+            "min_value": 17,
+            "max_value": 22,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "gate_mid",
+            "speed": 0.5814
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_slow_approach_t3_rho5_6",
+        "name": "Move pedestrian_slow (approach) t3_rho5_6 v=0.3379",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian_slow"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "not_in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "in_range",
+            "min_value": 23,
+            "max_value": 28,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "gate_mid",
+            "speed": 0.3379
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_slow_approach_t4_rho6_8",
+        "name": "Move pedestrian_slow (approach) t4_rho6_8 v=0.1571",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian_slow"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "not_in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "in_range",
+            "min_value": 29,
+            "max_value": 34,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "gate_mid",
+            "speed": 0.1571
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_slow_approach_t5_jam",
+        "name": "Move pedestrian_slow (approach) t5_jam v=0.0561",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian_slow"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "not_in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "gte",
+            "value": 35,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "gate_mid",
+            "speed": 0.0561
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_slow_corridor_t1_free",
+        "name": "Move pedestrian_slow (corridor) t1_free v=0.7857",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian_slow"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "lte",
+            "value": 16,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "exit_zone",
+            "speed": 0.7857
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_slow_corridor_t2_rho4_5",
+        "name": "Move pedestrian_slow (corridor) t2_rho4_5 v=0.5814",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian_slow"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "in_range",
+            "min_value": 17,
+            "max_value": 22,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "exit_zone",
+            "speed": 0.5814
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_slow_corridor_t3_rho5_6",
+        "name": "Move pedestrian_slow (corridor) t3_rho5_6 v=0.3379",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian_slow"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "in_range",
+            "min_value": 23,
+            "max_value": 28,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "exit_zone",
+            "speed": 0.3379
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_slow_corridor_t4_rho6_8",
+        "name": "Move pedestrian_slow (corridor) t4_rho6_8 v=0.1571",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian_slow"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "in_range",
+            "min_value": 29,
+            "max_value": 34,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "exit_zone",
+            "speed": 0.1571
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      },
+      {
+        "id": "move_pedestrian_slow_corridor_t5_jam",
+        "name": "Move pedestrian_slow (corridor) t5_jam v=0.0561",
+        "description": "",
+        "priority": 10,
+        "applies_to": [
+          "pedestrian_slow"
+        ],
+        "conditions": [
+          {
+            "type": "position",
+            "operator": "in",
+            "target_uid": "zone_corridor"
+          },
+          {
+            "type": "proximity",
+            "operator": "gte",
+            "value": 35,
+            "radius": 1.45,
+            "target_uids": [
+              "pedestrian_fast",
+              "pedestrian",
+              "pedestrian_slow"
+            ]
+          }
+        ],
+        "actions": [
+          {
+            "type": "move_toward",
+            "target_uid": "exit_zone",
+            "speed": 0.0561
+          }
+        ],
+        "execute_once": false,
+        "cooldown_steps": 0,
+        "enabled": true,
+        "locked": false
+      }
+    ],
+    "interactions": null,
+    "events": null,
+    "images": null,
+    "widgets": [
+      {
+        "id": "remaining_pedestrians_monitor",
+        "type": "monitor",
+        "title": "Pedestrians Remaining",
+        "source": {
+          "type": "population",
+          "agent_uids": [
+            "pedestrian"
+          ]
+        },
+        "position": {
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 3
+        }
+      }
+    ]
+  },
+  "validation": {
+    "errors": null,
+    "warnings": null,
+    "simulation_ready": false
+  },
+  "created_at": "2026-07-21T18:44:03.53Z",
+  "updated_at": "2026-07-21T18:44:03.595Z",
+  "created_by": "dev.user",
+  "updated_by": "dev.user"
+}

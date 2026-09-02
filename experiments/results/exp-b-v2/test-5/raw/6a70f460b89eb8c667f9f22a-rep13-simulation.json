@@ -1,0 +1,829 @@
+{
+  "id": "6a70f460b89eb8c667f9f22a",
+  "name": "exp-B5-v2-rep13",
+  "description": "EXP-B v2 ensemble base (exp-B5-v2-reaction-room-base, D50)",
+  "model_id": "6a70f415b89eb8c667f91002",
+  "seed": 1513,
+  "steps": 600,
+  "termination": {
+    "type": "population",
+    "operator": "eq",
+    "value": 0,
+    "target_uid": "person"
+  },
+  "agents": [
+    {
+      "id": 11,
+      "agent_uid": "person",
+      "name": "Person #1",
+      "position": {
+        "x": 8,
+        "y": 9
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false,
+        "reaction_left": 141.2628465768729
+      },
+      "state": ""
+    },
+    {
+      "id": 12,
+      "agent_uid": "person",
+      "name": "Person #2",
+      "position": {
+        "x": 17,
+        "y": 6
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false,
+        "reaction_left": 70.64093082281616
+      },
+      "state": ""
+    },
+    {
+      "id": 13,
+      "agent_uid": "person",
+      "name": "Person #3",
+      "position": {
+        "x": 6,
+        "y": 12
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false,
+        "reaction_left": 106.693869506727
+      },
+      "state": ""
+    },
+    {
+      "id": 14,
+      "agent_uid": "person",
+      "name": "Person #4",
+      "position": {
+        "x": 18,
+        "y": 3
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false,
+        "reaction_left": 100.7547598374998
+      },
+      "state": ""
+    },
+    {
+      "id": 15,
+      "agent_uid": "person",
+      "name": "Person #5",
+      "position": {
+        "x": 20,
+        "y": 13
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false,
+        "reaction_left": 177.7251707532389
+      },
+      "state": ""
+    },
+    {
+      "id": 16,
+      "agent_uid": "person",
+      "name": "Person #6",
+      "position": {
+        "x": 20,
+        "y": 2
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false,
+        "reaction_left": 214.3420520396633
+      },
+      "state": ""
+    },
+    {
+      "id": 17,
+      "agent_uid": "person",
+      "name": "Person #7",
+      "position": {
+        "x": 5,
+        "y": 13
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false,
+        "reaction_left": 120.17159163622982
+      },
+      "state": ""
+    },
+    {
+      "id": 18,
+      "agent_uid": "person",
+      "name": "Person #8",
+      "position": {
+        "x": 7,
+        "y": 12
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false,
+        "reaction_left": 263.78737964154624
+      },
+      "state": ""
+    },
+    {
+      "id": 19,
+      "agent_uid": "person",
+      "name": "Person #9",
+      "position": {
+        "x": 12,
+        "y": 5
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false,
+        "reaction_left": 254.57922083722747
+      },
+      "state": ""
+    },
+    {
+      "id": 20,
+      "agent_uid": "person",
+      "name": "Person #10",
+      "position": {
+        "x": 18,
+        "y": 2
+      },
+      "properties": {
+        "color": "#8B5CF6",
+        "has_exited": false,
+        "reaction_left": 213.60983596112885
+      },
+      "state": ""
+    }
+  ],
+  "environment": {
+    "width": 22,
+    "height": 15,
+    "torus": false,
+    "collision_mode": "block",
+    "collision_config": {
+      "max_iterations": 4
+    },
+    "global_properties": {
+      "congestion.speed_density.jam_density": 0.55,
+      "congestion.speed_density.min_speed_factor": 0.5,
+      "congestion.speed_density.onset_density": 0.086,
+      "congestion.speed_density.radius": 2,
+      "evacuated_count": 0
+    },
+    "shapes": [
+      {
+        "id": 1,
+        "shape_uid": "wall_north",
+        "name": "North wall",
+        "type": "rectangle",
+        "layer": 1,
+        "visible": true,
+        "properties": {
+          "color": "#555555"
+        },
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "width": 22,
+        "height": 1,
+        "fill": true,
+        "stroke": false
+      },
+      {
+        "id": 2,
+        "shape_uid": "wall_south",
+        "name": "South wall",
+        "type": "rectangle",
+        "layer": 1,
+        "visible": true,
+        "properties": {
+          "color": "#555555"
+        },
+        "position": {
+          "x": 0,
+          "y": 14
+        },
+        "width": 22,
+        "height": 1,
+        "fill": true,
+        "stroke": false
+      },
+      {
+        "id": 3,
+        "shape_uid": "wall_west",
+        "name": "West wall",
+        "type": "rectangle",
+        "layer": 1,
+        "visible": true,
+        "properties": {
+          "color": "#555555"
+        },
+        "position": {
+          "x": 0,
+          "y": 1
+        },
+        "width": 1,
+        "height": 13,
+        "fill": true,
+        "stroke": false
+      },
+      {
+        "id": 4,
+        "shape_uid": "wall_east_upper",
+        "name": "East wall upper",
+        "type": "rectangle",
+        "layer": 1,
+        "visible": true,
+        "properties": {
+          "color": "#555555"
+        },
+        "position": {
+          "x": 21,
+          "y": 1
+        },
+        "width": 1,
+        "height": 5,
+        "fill": true,
+        "stroke": false
+      },
+      {
+        "id": 5,
+        "shape_uid": "wall_east_lower",
+        "name": "East wall lower",
+        "type": "rectangle",
+        "layer": 1,
+        "visible": true,
+        "properties": {
+          "color": "#555555"
+        },
+        "position": {
+          "x": 21,
+          "y": 9
+        },
+        "width": 1,
+        "height": 6,
+        "fill": true,
+        "stroke": false
+      },
+      {
+        "id": 6,
+        "shape_uid": "exit_door",
+        "name": "Exit door",
+        "type": "rectangle",
+        "layer": 1,
+        "visible": true,
+        "properties": {
+          "color": "#33cc33"
+        },
+        "position": {
+          "x": 21,
+          "y": 6
+        },
+        "width": 1,
+        "height": 3,
+        "fill": false,
+        "stroke": true
+      },
+      {
+        "id": 7,
+        "shape_uid": "interior",
+        "name": "Interior region",
+        "type": "rectangle",
+        "layer": 1,
+        "visible": false,
+        "properties": {
+          "color": "#eeeeee"
+        },
+        "position": {
+          "x": 1,
+          "y": 1
+        },
+        "width": 20,
+        "height": 13,
+        "fill": false,
+        "stroke": true
+      }
+    ]
+  },
+  "widgets": [
+    {
+      "id": "people_remaining_monitor",
+      "type": "monitor",
+      "title": "People Remaining in Hall",
+      "source": {
+        "type": "population",
+        "agent_uids": [
+          "person"
+        ]
+      },
+      "position": {
+        "x": 0,
+        "y": 0,
+        "w": 6,
+        "h": 2
+      }
+    },
+    {
+      "id": "people_evacuated_monitor",
+      "type": "monitor",
+      "title": "People Evacuated",
+      "source": {
+        "type": "global_property",
+        "property_uid": "evacuated_count"
+      },
+      "position": {
+        "x": 0,
+        "y": 2,
+        "w": 6,
+        "h": 2
+      }
+    },
+    {
+      "id": "evacuation_time_series",
+      "type": "line_chart",
+      "title": "Evacuation Progress Over Time",
+      "series": [
+        {
+          "label": "People Remaining",
+          "color": "#3366cc",
+          "source": {
+            "type": "population",
+            "agent_uids": [
+              "person"
+            ]
+          }
+        },
+        {
+          "label": "People Evacuated",
+          "color": "#dc3912",
+          "source": {
+            "type": "global_property",
+            "property_uid": "evacuated_count"
+          }
+        }
+      ],
+      "position": {
+        "x": 6,
+        "y": 0,
+        "w": 10,
+        "h": 5
+      }
+    }
+  ],
+  "status": "finished",
+  "status_text": "finished",
+  "status_history": [
+    {
+      "status": "ready",
+      "at": "2026-08-03T20:04:48.494Z",
+      "by": "dev.user"
+    },
+    {
+      "status": "generating",
+      "at": "2026-08-03T20:04:48.549Z",
+      "by": "dev.user"
+    },
+    {
+      "status": "ready",
+      "at": "2026-08-03T20:04:48.552Z",
+      "by": "system"
+    },
+    {
+      "status": "running",
+      "at": "2026-08-03T20:04:48.561Z",
+      "by": "system"
+    },
+    {
+      "status": "finished",
+      "at": "2026-08-03T20:04:51.772Z",
+      "by": "system"
+    }
+  ],
+  "generation_runs": [
+    {
+      "seq": 1,
+      "seed": 1513,
+      "scope": {
+        "kind": "full"
+      },
+      "status": "completed",
+      "started_at": "2026-08-03T20:04:48.549Z",
+      "finished_at": "2026-08-03T20:04:48.552Z",
+      "requests": 0
+    }
+  ],
+  "token_usage": {
+    "total": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "reasoning_tokens": 0,
+      "total_tokens": 0,
+      "calls": 0,
+      "latency_ms": 0
+    }
+  },
+  "execution_runs": [
+    {
+      "seq": 1,
+      "started_at": "2026-08-03T20:04:48.561Z",
+      "finished_at": "2026-08-03T20:04:51.772Z",
+      "steps_completed": 280,
+      "status": "finished",
+      "active_duration_ms": 3211,
+      "termination_reason": "condition_met"
+    }
+  ],
+  "statistics": {
+    "steps_completed": 280,
+    "total_agents": 0,
+    "population": [
+      {
+        "agent_uid": "person",
+        "current": 0,
+        "peak": 10,
+        "min": 1,
+        "spawned": 0,
+        "removed": 10
+      }
+    ],
+    "agents_spawned": 0,
+    "agents_removed": 10,
+    "interactions": 0,
+    "events": 0,
+    "rule_executions": 1773,
+    "movement_distance": 104.3460438442419,
+    "by_rule": [
+      {
+        "rule_id": "exit_when_at_door",
+        "executions": 10
+      },
+      {
+        "rule_id": "move_towards_exit_door",
+        "executions": 95
+      },
+      {
+        "rule_id": "reaction_countdown",
+        "executions": 1668
+      }
+    ]
+  },
+  "current_step": 280,
+  "created_at": "2026-08-03T20:04:48.494Z",
+  "created_by": "dev.user",
+  "updated_at": "2026-08-03T20:04:51.772Z",
+  "updated_by": "dev.user",
+  "started_at": "2026-08-03T20:04:48.561Z",
+  "finished_at": "2026-08-03T20:04:51.772Z",
+  "model_snapshot": {
+    "name": "exp-B5-v2-reaction-room",
+    "description": "EXP-B Test 5 / V3 reaction-time room (30-model-spec.md \u00a78): 22x15 @ 0.4 m/cell, interior 20x13 = 8.0x5.2 m, 3-cell east door centered (rows 6-8), 10 persons with reaction_left ~ uniform [34,333] steps (10.2-99.9 s); countdown rule gates walking. Derived from exp-evac-V2-reference (D27). | EXP-B v2 (D50): U10 speed-density globals (SFPE parameterization), collision defaults pinned.",
+    "is_spatial": true,
+    "agents": [
+      {
+        "uid": "person",
+        "name": "Person",
+        "type": "agent",
+        "move_type": "movable",
+        "properties": [
+          {
+            "uid": "has_exited",
+            "name": "Has exited",
+            "type": "boolean",
+            "description": "True if the visitor has exited through the door.",
+            "default_value": false,
+            "immutable": false
+          },
+          {
+            "uid": "color",
+            "name": "color",
+            "type": "color",
+            "default_value": "#8B5CF6",
+            "immutable": false
+          },
+          {
+            "uid": "reaction_left",
+            "name": "Reaction countdown",
+            "type": "number",
+            "description": "Pre-movement reaction delay in steps; decremented once per step.",
+            "default_value": 0,
+            "immutable": false,
+            "generation": {
+              "mode": "random",
+              "distribution": "uniform",
+              "min": 34,
+              "max": 333
+            }
+          }
+        ],
+        "initialization": {
+          "population_count": 10,
+          "count_mode": "fixed",
+          "placement": {
+            "type": "at_shape",
+            "shape_uid": "interior"
+          }
+        },
+        "footprint": {
+          "kind": "circle",
+          "radius": 0.5
+        }
+      }
+    ],
+    "environment": {
+      "uid": "environment",
+      "width": 22,
+      "height": 15,
+      "torus": false,
+      "collision_mode": "block",
+      "global_properties": [
+        {
+          "uid": "evacuated_count",
+          "name": "Evacuated Count",
+          "type": "number",
+          "description": "Total number of visitors who have exited.",
+          "default_value": 0,
+          "immutable": false
+        },
+        {
+          "uid": "congestion.speed_density.radius",
+          "name": "congestion.speed_density.radius",
+          "type": "number",
+          "description": "U10 density kernel radius (cells)",
+          "default_value": 2,
+          "immutable": true
+        },
+        {
+          "uid": "congestion.speed_density.onset_density",
+          "name": "congestion.speed_density.onset_density",
+          "type": "number",
+          "description": "U10 onset density (agents/cell^2; SFPE 0.54 P/m^2)",
+          "default_value": 0.086,
+          "immutable": true
+        },
+        {
+          "uid": "congestion.speed_density.jam_density",
+          "name": "congestion.speed_density.jam_density",
+          "type": "number",
+          "description": "U10 jam density (agents/cell^2; SFPE ~3.44 P/m^2)",
+          "default_value": 0.55,
+          "immutable": true
+        },
+        {
+          "uid": "congestion.speed_density.min_speed_factor",
+          "name": "congestion.speed_density.min_speed_factor",
+          "type": "number",
+          "description": "U10 speed-factor floor (anti-deadlock, D30)",
+          "default_value": 0.5,
+          "immutable": true
+        }
+      ],
+      "shapes": [
+        {
+          "uid": "wall_north",
+          "name": "North wall",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "Color",
+              "type": "color",
+              "default_value": "#555555",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 0,
+              "y": 0
+            },
+            "width": {
+              "value": 22
+            },
+            "height": {
+              "value": 1
+            },
+            "fill": true,
+            "stroke": false
+          }
+        },
+        {
+          "uid": "wall_south",
+          "name": "South wall",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "Color",
+              "type": "color",
+              "default_value": "#555555",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 0,
+              "y": 14
+            },
+            "width": {
+              "value": 22
+            },
+            "height": {
+              "value": 1
+            },
+            "fill": true,
+            "stroke": false
+          }
+        },
+        {
+          "uid": "wall_west",
+          "name": "West wall",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "Color",
+              "type": "color",
+              "default_value": "#555555",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 0,
+              "y": 1
+            },
+            "width": {
+              "value": 1
+            },
+            "height": {
+              "value": 13
+            },
+            "fill": true,
+            "stroke": false
+          }
+        },
+        {
+          "uid": "wall_east_upper",
+          "name": "East wall upper",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "Color",
+              "type": "color",
+              "default_value": "#555555",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 21,
+              "y": 1
+            },
+            "width": {
+              "value": 1
+            },
+            "height": {
+              "value": 5
+            },
+            "fill": true,
+            "stroke": false
+          }
+        },
+        {
+          "uid": "wall_east_lower",
+          "name": "East wall lower",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "Color",
+              "type": "color",
+              "default_value": "#555555",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 21,
+              "y": 9
+            },
+            "width": {
+              "value": 1
+            },
+            "height": {
+              "value": 6
+            },
+            "fill": true,
+            "stroke": false
+          }
+        },
+        {
+          "uid": "exit_door",
+          "name": "Exit door",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": true,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "Color",
+              "type": "color",
+              "default_value": "#33cc33",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 21,
+              "y": 6
+            },
+            "width": {
+              "value": 1
+            },
+            "height": {
+              "value": 3
+            },
+            "fill": false,
+            "stroke": true
+          }
+        },
+        {
+          "uid": "interior",
+          "name": "Interior region",
+          "type": "rectangle",
+          "layer": 1,
+          "visible": false,
+          "properties": [
+            {
+              "uid": "color",
+              "name": "Color",
+              "type": "color",
+              "default_value": "#eeeeee",
+              "immutable": false
+            }
+          ],
+          "initialization": {
+            "population_count": 1
+          },
+          "geometry": {
+            "position": {
+              "x": 1,
+              "y": 1
+            },
+            "width": {
+              "value": 20
+            },
+            "height": {
+              "value": 13
+            },
+            "fill": false,
+            "stroke": true
+          }
+        }
+      ]
+    }
+  },
+  "validation": {
+    "errors": null,
+    "warnings": null,
+    "start_ready": true
+  }
+}

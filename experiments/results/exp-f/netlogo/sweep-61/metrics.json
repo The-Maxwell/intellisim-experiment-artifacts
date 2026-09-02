@@ -1,0 +1,129 @@
+{
+  "points": [
+    {
+      "p": 0.4,
+      "n": 30,
+      "burned_mean": 0.0462,
+      "burned_sd": 0.0143,
+      "perc_prob": 0.0
+    },
+    {
+      "p": 0.45,
+      "n": 30,
+      "burned_mean": 0.0604,
+      "burned_sd": 0.0188,
+      "perc_prob": 0.0
+    },
+    {
+      "p": 0.5,
+      "n": 30,
+      "burned_mean": 0.0937,
+      "burned_sd": 0.0565,
+      "perc_prob": 0.0
+    },
+    {
+      "p": 0.55,
+      "n": 30,
+      "burned_mean": 0.2552,
+      "burned_sd": 0.1338,
+      "perc_prob": 0.0667
+    },
+    {
+      "p": 0.56,
+      "n": 30,
+      "burned_mean": 0.2804,
+      "burned_sd": 0.1537,
+      "perc_prob": 0.1
+    },
+    {
+      "p": 0.57,
+      "n": 30,
+      "burned_mean": 0.2652,
+      "burned_sd": 0.1648,
+      "perc_prob": 0.1
+    },
+    {
+      "p": 0.58,
+      "n": 30,
+      "burned_mean": 0.344,
+      "burned_sd": 0.1594,
+      "perc_prob": 0.2667
+    },
+    {
+      "p": 0.59,
+      "n": 30,
+      "burned_mean": 0.4548,
+      "burned_sd": 0.215,
+      "perc_prob": 0.3
+    },
+    {
+      "p": 0.6,
+      "n": 30,
+      "burned_mean": 0.6404,
+      "burned_sd": 0.2143,
+      "perc_prob": 0.7
+    },
+    {
+      "p": 0.61,
+      "n": 30,
+      "burned_mean": 0.6832,
+      "burned_sd": 0.2275,
+      "perc_prob": 0.7
+    },
+    {
+      "p": 0.62,
+      "n": 30,
+      "burned_mean": 0.7402,
+      "burned_sd": 0.1842,
+      "perc_prob": 0.8333
+    },
+    {
+      "p": 0.63,
+      "n": 30,
+      "burned_mean": 0.8195,
+      "burned_sd": 0.1594,
+      "perc_prob": 0.9333
+    },
+    {
+      "p": 0.64,
+      "n": 30,
+      "burned_mean": 0.8929,
+      "burned_sd": 0.0666,
+      "perc_prob": 1.0
+    },
+    {
+      "p": 0.65,
+      "n": 30,
+      "burned_mean": 0.9306,
+      "burned_sd": 0.0308,
+      "perc_prob": 1.0
+    },
+    {
+      "p": 0.7,
+      "n": 30,
+      "burned_mean": 0.9754,
+      "burned_sd": 0.0091,
+      "perc_prob": 1.0
+    },
+    {
+      "p": 0.75,
+      "n": 30,
+      "burned_mean": 0.9918,
+      "burned_sd": 0.003,
+      "perc_prob": 1.0
+    },
+    {
+      "p": 0.8,
+      "n": 30,
+      "burned_mean": 0.9971,
+      "burned_sd": 0.0014,
+      "perc_prob": 1.0
+    }
+  ],
+  "p_mid": 0.5956,
+  "p_mid_k": 74.81,
+  "p_mid_ci95": [
+    0.5907,
+    0.5998
+  ]
+}

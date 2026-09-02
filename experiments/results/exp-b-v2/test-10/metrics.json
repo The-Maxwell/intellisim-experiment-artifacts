@@ -1,0 +1,201 @@
+{
+ "test": "t10",
+ "reps": [
+  {
+   "rep": 1,
+   "seed": 2001,
+   "termination": "condition_met",
+   "final_step": 53
+  },
+  {
+   "rep": 2,
+   "seed": 2002,
+   "termination": "condition_met",
+   "final_step": 56
+  },
+  {
+   "rep": 3,
+   "seed": 2003,
+   "termination": "condition_met",
+   "final_step": 50
+  },
+  {
+   "rep": 4,
+   "seed": 2004,
+   "termination": "condition_met",
+   "final_step": 52
+  },
+  {
+   "rep": 5,
+   "seed": 2005,
+   "termination": "condition_met",
+   "final_step": 50
+  },
+  {
+   "rep": 6,
+   "seed": 2006,
+   "termination": "condition_met",
+   "final_step": 50
+  },
+  {
+   "rep": 7,
+   "seed": 2007,
+   "termination": "condition_met",
+   "final_step": 51
+  },
+  {
+   "rep": 8,
+   "seed": 2008,
+   "termination": "condition_met",
+   "final_step": 52
+  },
+  {
+   "rep": 9,
+   "seed": 2009,
+   "termination": "max_steps",
+   "final_step": 600
+  },
+  {
+   "rep": 10,
+   "seed": 2010,
+   "termination": "condition_met",
+   "final_step": 50
+  },
+  {
+   "rep": 11,
+   "seed": 2011,
+   "termination": "condition_met",
+   "final_step": 45
+  },
+  {
+   "rep": 12,
+   "seed": 2012,
+   "termination": "condition_met",
+   "final_step": 50
+  },
+  {
+   "rep": 13,
+   "seed": 2013,
+   "termination": "condition_met",
+   "final_step": 58
+  },
+  {
+   "rep": 14,
+   "seed": 2014,
+   "termination": "condition_met",
+   "final_step": 49
+  },
+  {
+   "rep": 15,
+   "seed": 2015,
+   "termination": "condition_met",
+   "final_step": 51
+  },
+  {
+   "rep": 16,
+   "seed": 2016,
+   "termination": "condition_met",
+   "final_step": 49
+  },
+  {
+   "rep": 17,
+   "seed": 2017,
+   "termination": "condition_met",
+   "final_step": 50
+  },
+  {
+   "rep": 18,
+   "seed": 2018,
+   "termination": "condition_met",
+   "final_step": 49
+  },
+  {
+   "rep": 19,
+   "seed": 2019,
+   "termination": "condition_met",
+   "final_step": 57
+  },
+  {
+   "rep": 20,
+   "seed": 2020,
+   "termination": "condition_met",
+   "final_step": 49
+  },
+  {
+   "rep": 21,
+   "seed": 2021,
+   "termination": "condition_met",
+   "final_step": 49
+  },
+  {
+   "rep": 22,
+   "seed": 2022,
+   "termination": "condition_met",
+   "final_step": 54
+  },
+  {
+   "rep": 23,
+   "seed": 2023,
+   "termination": "condition_met",
+   "final_step": 52
+  },
+  {
+   "rep": 24,
+   "seed": 2024,
+   "termination": "condition_met",
+   "final_step": 51
+  },
+  {
+   "rep": 25,
+   "seed": 2025,
+   "termination": "condition_met",
+   "final_step": 51
+  },
+  {
+   "rep": 26,
+   "seed": 2026,
+   "termination": "condition_met",
+   "final_step": 51
+  },
+  {
+   "rep": 27,
+   "seed": 2027,
+   "termination": "condition_met",
+   "final_step": 52
+  },
+  {
+   "rep": 28,
+   "seed": 2028,
+   "termination": "condition_met",
+   "final_step": 52
+  },
+  {
+   "rep": 29,
+   "seed": 2029,
+   "termination": "condition_met",
+   "final_step": 50
+  },
+  {
+   "rep": 30,
+   "seed": 2030,
+   "termination": "max_steps",
+   "final_step": 600
+  }
+ ],
+ "verdicts": {
+  "criterion_all_assigned": {
+   "correct": 686,
+   "n": 690,
+   "pct": 99.42,
+   "wilson95": [
+    98.5,
+    99.8
+   ],
+   "cross_exit_errors": 0,
+   "never_removed": 4,
+   "doorstep_spawn_removals": 1,
+   "reps_at_100pct": 28,
+   "pass": false
+  }
+ }
+}

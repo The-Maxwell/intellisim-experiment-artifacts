@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "attempt_id": "exp-a-evac-attempt-2",
+  "scenario": "evacuation",
+  "stages": [
+    {"name": "prompt_sent", "ts_iso": "2026-07-18T14:46:02.128+00:00"}
+  ],
+  "dialogue_turns": 1,
+  "tokens": {"prompt": 0, "completion": 0, "reasoning": 0, "total": 0},
+  "cost_usd_estimate": 0.0,
+  "model_id": "6a5b91b030a185760e6eeac3",
+  "chat_id": "6a5b91b030a185760e6eeac4",
+  "sim_id": null,
+  "screenshots_dir": "screenshots/",
+  "outcome": "gave_up",
+  "notes": "PRE-FIX attempt #2 (D24), run against core WITH U6 (numeric tolerance) but before U6b. Turn 1 failed at the envelope parse level one layer deeper than attempt 1: 'cannot unmarshal string into Go struct field LLMShapeGeometry.model.environment.shapes.geometry.fill of type bool' (LLM emitted a string for the fill flag) - U6 numeric tolerance held (no number errors) but any type mismatch on a plain-typed field still killed the draft. Stopped after 1 turn: same defect class (envelope type strictness), covered by the D24 fix-and-rerun rule -> U6b (never-erroring tolerant scalars incl. llmBool + parseEnvelopeSoft fail-soft net) implemented on core feature/experiment-enablers (a62d30d). Tokens unknown (not persisted for parse-failed turns). Server turn timing: user 14:46:08.057Z -> fail 14:46:13.484Z. The clean pre-registered N=5 battery = attempts 3-7."
+}

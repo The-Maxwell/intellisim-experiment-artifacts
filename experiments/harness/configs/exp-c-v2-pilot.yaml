@@ -1,0 +1,26 @@
+# EXP-C v2 pilot — 3 reps, gen seeds 11-13 (33-sfpe-protocol.md §5.1 gate, D50 re-run
+# on the U10 hydraulic engine; criteria/bands unchanged).
+experiment: exp-C-v2
+scenario: evacuation
+protocol_doc: experiments/30-evacuation/33-sfpe-protocol.md
+base_sim_id: "6a70f25bb89eb8c667f0a099"
+model_id: "6a70f047b89eb8c667ee539e"
+n_reps: 3
+seed_base: 10
+seed_list: [11,12,13]
+rep_mode: duplicate
+regenerate_per_rep: true
+run:
+  llm_execution_target: null
+  step_delay_ms: 1
+concurrency: 3
+poll:
+  interval_s: 2
+  timeout_s: null
+  llm_factor: 10
+collect:
+  export_format: csv
+  series: []
+  statistics: true
+  token_usage: false
+output_dir: results/exp-c-v2/pilot2

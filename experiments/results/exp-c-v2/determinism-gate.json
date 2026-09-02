@@ -1,0 +1,25 @@
+{
+  "base_sim_id": "6a70f048b89eb8c667ee53a2",
+  "seed": 21,
+  "runs": {
+    "a": {
+      "sim_id": "6a70f14db89eb8c667ef17a5",
+      "hash": "e480a8749c170884a39232db3b40a983cf772d264d8d1559498cda9f5345b18b",
+      "steps": 286
+    },
+    "b": {
+      "sim_id": "6a70f15fb89eb8c667ef58fb",
+      "hash": "e480a8749c170884a39232db3b40a983cf772d264d8d1559498cda9f5345b18b",
+      "steps": 286
+    },
+    "c": {
+      "sim_id": "6a70f16fb89eb8c667ef9a51",
+      "seed": 22,
+      "hash": "e480a8749c170884a39232db3b40a983cf772d264d8d1559498cda9f5345b18b",
+      "steps": 286
+    }
+  },
+  "same_seed_identical": true,
+  "different_seed_differs": false,
+  "pass": false
+}

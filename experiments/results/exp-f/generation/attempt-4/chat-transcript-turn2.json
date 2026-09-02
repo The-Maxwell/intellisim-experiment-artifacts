@@ -1,0 +1,64 @@
+[
+  {
+    "id": "6a60ffe2ff82d466bfb898c6",
+    "chat_id": "6a60ffe2ff82d466bfb898c5",
+    "role": "user",
+    "content": "Create an agent-based model of a forest fire on a square grid.\n\nThe forest is a 101 x 101 grid of cells. Each cell may contain a tree.\nAbout 60% of the cells contain a tree (this density is a parameter I will\nvary later). Trees do not move.\n\nAt the very start, every tree along the left edge of the forest catches\nfire. Fire then spreads from a burning tree to the unburned trees\nimmediately next to it - the four trees directly up, down, left and right\n(not diagonally). A tree that is on fire burns for one step and then\nbecomes burned-out (ash); a burned-out tree cannot catch fire again and\ncannot spread fire.\n\nThe simulation should stop automatically when there are no burning trees\nleft. I want to be able to read off, at the end, the fraction of trees\nthat burned and whether the fire reached the right edge of the forest.",
+    "created_at": "2026-07-22T17:37:38.652Z",
+    "created_by": "dev.user"
+  },
+  {
+    "id": "6a60ffeeff82d466bfb8ec39",
+    "chat_id": "6a60ffe2ff82d466bfb898c5",
+    "role": "assistant",
+    "content": "Created a forest fire model with tree agents on a 101x101 grid, fire spreading to adjacent trees, automatic stopping when no trees are burning, and key output widgets for burn fraction and right-edge reach.",
+    "raw": "{\"display_message\":\"Created a forest fire model with tree agents on a 101x101 grid, fire spreading to adjacent trees, automatic stopping when no trees are burning, and key output widgets for burn fraction and right-edge reach.\",\"model\":{\"description\":\"Forest fire on a 101x101 grid. 60% density of trees. Fire started along the left edge, spreads orthogonally. Burned trees don't reignite. Stops when no trees burning. Outputs: burned fraction, right edge reach.\",\"is_spatial\":true,\"agents\":[{\"uid\":\"tree\",\"name\":\"Tree\",\"description\":\"A tree occupies a cell; may be unburned, burning, or burned out (ash).\",\"type\":\"agent\",\"move_type\":\"static\",\"properties\":[{\"uid\":\"state\",\"name\":\"State\",\"type\":\"enum\",\"allowed_values\":[\"unburned\",\"burning\",\"burned\"],\"default_value\":\"unburned\",\"description\":\"Tree state: unburned, burning, or burned out.\"},{\"uid\":\"edge\",\"name\":\"At Right Edge\",\"type\":\"boolean\",\"default_value\":false,\"description\":\"True if tree is at the right edge of the forest.\"}],\"states\":[\"unburned\",\"burning\",\"burned\"],\"initialization\":{\"population_count\":6121,\"count_mode\":\"fixed\",\"placement\":{\"type\":\"random\"}}}],\"environment\":{\"width\":101,\"height\":101,\"torus\":false,\"collision_mode\":\"none\",\"global_properties\":[{\"uid\":\"tree_density\",\"name\":\"Tree Density\",\"type\":\"number\",\"default_value\":0.6,\"min_value\":0,\"max_value\":1,\"description\":\"Fraction of cells occupied by a tree (editable parameter).\"}]},\"rules\":[{\"id\":\"ignite_left_edge_trees\",\"name\":\"Ignite left edge trees at start\",\"priority\":1,\"applies_to\":[\"tree\"],\"conditions\":[{\"type\":\"step\",\"operator\":\"eq\",\"value\":0},{\"type\":\"position\",\"operator\":\"eq\",\"value\":{\"x\":0}}],\"actions\":[{\"type\":\"set_property\",\"property_uid\":\"state\",\"value\":\"burning\",\"modifier\":\"set\"}],\"execute_once\":true},{\"id\":\"spread_fire\",\"name\":\"Spread fire to orthogonal neighbors\",\"priority\":2,\"applies_to\":[\"tree\"],\"conditions\":[{\"type\":\"property\",\"property_uid\":\"state\",\"operator\":\"eq\",\"value\":\"burning\"}],\"actions\":[{\"type\":\"custom\",\"parameters\":{\"action\":\"ignite_neighbors\"}}]},{\"id\":\"burning_becomes_burned\",\"name\":\"Burning tree becomes burned out (ash)\",\"priority\":3,\"applies_to\":[\"tree\"],\"conditions\":[{\"type\":\"property\",\"property_uid\":\"state\",\"operator\":\"eq\",\"value\":\"burning\"}],\"actions\":[{\"type\":\"set_property\",\"property_uid\":\"state\",\"value\":\"burned\",\"modifier\":\"set\"}]}],\"termination\":{\"type\":\"population\",\"target_uid\":\"tree\",\"operator\":\"eq\",\"value\":0,\"sub_conditions\":[{\"type\":\"property\",\"property_uid\":\"state\",\"operator\":\"eq\",\"value\":\"burning\"}]},\"widgets\":[{\"id\":\"burn_fraction_monitor\",\"type\":\"monitor\",\"title\":\"Fraction of Trees Burned\",\"source\":{\"type\":\"agent_property\",\"property_uid\":\"state\",\"agent_uids\":[\"tree\"],\"aggregation\":\"count\"},\"series\":[{\"label\":\"Fraction Burned\",\"color\":\"#c0392b\",\"source\":{\"type\":\"agent_property\",\"property_uid\":\"state\",\"agent_uids\":[\"tree\"],\"aggregation\":\"count\"}}],\"position\":{\"x\":0,\"y\":0,\"w\":6,\"h\":2}},{\"id\":\"right_edge_burned_monitor\",\"type\":\"monitor\",\"title\":\"Fire Reached Right Edge\",\"source\":{\"type\":\"agent_property\",\"property_uid\":\"state\",\"agent_uids\":[\"tree\"],\"aggregation\":\"count\"},\"series\":[{\"label\":\"Right Edge Burned\",\"color\":\"#2980b9\",\"source\":{\"type\":\"agent_property\",\"property_uid\":\"state\",\"agent_uids\":[\"tree\"],\"aggregation\":\"count\"}}],\"position\":{\"x\":0,\"y\":2,\"w\":6,\"h\":2}},{\"id\":\"tree_table\",\"type\":\"agent_table\",\"title\":\"Tree States\",\"source\":{\"type\":\"agent_property\",\"agent_uids\":[\"tree\"]},\"columns\":[\"state\",\"edge\"],\"position\":{\"x\":6,\"y\":0,\"w\":6,\"h\":4}}]}}",
+    "llm_target": {
+      "provider_uid": "openai",
+      "model_uid": "gpt-4.1"
+    },
+    "usage": {
+      "provider_uid": "openai",
+      "model_uid": "gpt-4.1-2025-04-14",
+      "prompt_tokens": 2818,
+      "completion_tokens": 885,
+      "reasoning_tokens": 0,
+      "total_tokens": 3703,
+      "calls": 1,
+      "latency_ms": 11733
+    },
+    "created_at": "2026-07-22T17:37:50.404Z",
+    "created_by": "llm:openai"
+  },
+  {
+    "id": "6a610004ff82d466bfb9a0ad",
+    "chat_id": "6a60ffe2ff82d466bfb898c5",
+    "role": "user",
+    "content": "\ufeffThe model failed validation with two errors:\n1. rules[0].conditions[1]: position condition must be either operator \"in\"/\"not_in\" with a shape target_uid, or \"in_range\" with min_value+max_value (any other form always evaluates false).\n2. rules[1].actions[0].parameters.set_properties: parameters[\"set_properties\"] is required for a custom action.\n\nThe engine cannot execute free-text \"custom\" actions, and a rule's actions always apply to the tree the rule fires on - a rule cannot directly change OTHER trees. Please rework the fire-spread logic using only supported condition and action types so the model validates and runs, and fix the ignition rule so it matches only trees in the leftmost column (x = 0) using a supported position form.",
+    "created_at": "2026-07-22T17:38:12.308Z",
+    "created_by": "dev.user"
+  },
+  {
+    "id": "6a61000fff82d466bfba165f",
+    "chat_id": "6a60ffe2ff82d466bfb898c5",
+    "role": "assistant",
+    "content": "Updated ignition rule to use a supported position condition, and replaced custom fire-spread logic with rules that ignite orthogonal neighbors using supported proximity conditions.",
+    "raw": "{\"display_message\":\"Updated ignition rule to use a supported position condition, and replaced custom fire-spread logic with rules that ignite orthogonal neighbors using supported proximity conditions.\",\"model\":{\"rules\":[{\"id\":\"ignite_left_edge_trees\",\"conditions\":[{\"type\":\"step\",\"operator\":\"eq\",\"value\":0},{\"type\":\"position\",\"operator\":\"in_range\",\"min_value\":{\"x\":0,\"y\":0},\"max_value\":{\"x\":0,\"y\":100}}]},{\"id\":\"catch_fire_from_neighbor_up\",\"name\":\"Ignite if burning tree is above\",\"priority\":2,\"applies_to\":[\"tree\"],\"conditions\":[{\"type\":\"property\",\"property_uid\":\"state\",\"operator\":\"eq\",\"value\":\"unburned\"},{\"type\":\"proximity\",\"operator\":\"in\",\"target_uid\":\"tree\",\"radius\":1},{\"type\":\"property\",\"property_uid\":\"state\",\"operator\":\"eq\",\"value\":\"burning\",\"target_uid\":\"tree\"},{\"type\":\"position\",\"operator\":\"in_range\",\"min_value\":{\"x\":\"self_x\",\"y\":\"self_y-1\"},\"max_value\":{\"x\":\"self_x\",\"y\":\"self_y-1\"}}],\"actions\":[{\"type\":\"set_property\",\"property_uid\":\"state\",\"value\":\"burning\",\"modifier\":\"set\"}],\"execute_once\":false,\"cooldown_steps\":0,\"enabled\":true},{\"id\":\"catch_fire_from_neighbor_down\",\"name\":\"Ignite if burning tree is below\",\"priority\":2,\"applies_to\":[\"tree\"],\"conditions\":[{\"type\":\"property\",\"property_uid\":\"state\",\"operator\":\"eq\",\"value\":\"unburned\"},{\"type\":\"proximity\",\"operator\":\"in\",\"target_uid\":\"tree\",\"radius\":1},{\"type\":\"property\",\"property_uid\":\"state\",\"operator\":\"eq\",\"value\":\"burning\",\"target_uid\":\"tree\"},{\"type\":\"position\",\"operator\":\"in_range\",\"min_value\":{\"x\":\"self_x\",\"y\":\"self_y+1\"},\"max_value\":{\"x\":\"self_x\",\"y\":\"self_y+1\"}}],\"actions\":[{\"type\":\"set_property\",\"property_uid\":\"state\",\"value\":\"burning\",\"modifier\":\"set\"}],\"execute_once\":false,\"cooldown_steps\":0,\"enabled\":true},{\"id\":\"catch_fire_from_neighbor_left\",\"name\":\"Ignite if burning tree is to the left\",\"priority\":2,\"applies_to\":[\"tree\"],\"conditions\":[{\"type\":\"property\",\"property_uid\":\"state\",\"operator\":\"eq\",\"value\":\"unburned\"},{\"type\":\"proximity\",\"operator\":\"in\",\"target_uid\":\"tree\",\"radius\":1},{\"type\":\"property\",\"property_uid\":\"state\",\"operator\":\"eq\",\"value\":\"burning\",\"target_uid\":\"tree\"},{\"type\":\"position\",\"operator\":\"in_range\",\"min_value\":{\"x\":\"self_x-1\",\"y\":\"self_y\"},\"max_value\":{\"x\":\"self_x-1\",\"y\":\"self_y\"}}],\"actions\":[{\"type\":\"set_property\",\"property_uid\":\"state\",\"value\":\"burning\",\"modifier\":\"set\"}],\"execute_once\":false,\"cooldown_steps\":0,\"enabled\":true},{\"id\":\"catch_fire_from_neighbor_right\",\"name\":\"Ignite if burning tree is to the right\",\"priority\":2,\"applies_to\":[\"tree\"],\"conditions\":[{\"type\":\"property\",\"property_uid\":\"state\",\"operator\":\"eq\",\"value\":\"unburned\"},{\"type\":\"proximity\",\"operator\":\"in\",\"target_uid\":\"tree\",\"radius\":1},{\"type\":\"property\",\"property_uid\":\"state\",\"operator\":\"eq\",\"value\":\"burning\",\"target_uid\":\"tree\"},{\"type\":\"position\",\"operator\":\"in_range\",\"min_value\":{\"x\":\"self_x+1\",\"y\":\"self_y\"},\"max_value\":{\"x\":\"self_x+1\",\"y\":\"self_y\"}}],\"actions\":[{\"type\":\"set_property\",\"property_uid\":\"state\",\"value\":\"burning\",\"modifier\":\"set\"}],\"execute_once\":false,\"cooldown_steps\":0,\"enabled\":true}],\"widgets\":[{\"id\":\"burned_fraction_monitor\",\"type\":\"monitor\",\"title\":\"Fraction of Trees Burned\",\"source\":{\"type\":\"agent_property\",\"agent_uids\":[\"tree\"],\"property_uid\":\"state\",\"aggregation\":\"count\"},\"position\":{\"x\":0,\"y\":4,\"w\":4,\"h\":2}},{\"id\":\"right_edge_reached\",\"type\":\"monitor\",\"title\":\"Fire Reached Right Edge\",\"source\":{\"type\":\"agent_property\",\"agent_uids\":[\"tree\"],\"property_uid\":\"edge\",\"aggregation\":\"max\"},\"position\":{\"x\":4,\"y\":4,\"w\":4,\"h\":2}}]}}",
+    "llm_target": {
+      "provider_uid": "openai",
+      "model_uid": "gpt-4.1"
+    },
+    "usage": {
+      "provider_uid": "openai",
+      "model_uid": "gpt-4.1-2025-04-14",
+      "prompt_tokens": 3700,
+      "completion_tokens": 911,
+      "reasoning_tokens": 0,
+      "total_tokens": 4611,
+      "calls": 1,
+      "latency_ms": 10815
+    },
+    "created_at": "2026-07-22T17:38:23.134Z",
+    "created_by": "llm:openai"
+  }
+]

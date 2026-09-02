@@ -1,0 +1,33 @@
+[
+  {
+    "id": "6a60fe7cff82d466bfada46e",
+    "chat_id": "6a60fe7cff82d466bfada46d",
+    "role": "user",
+    "content": "Create an agent-based model of a forest fire on a square grid.\n\nThe forest is a 101 x 101 grid of cells. Each cell may contain a tree.\nAbout 60% of the cells contain a tree (this density is a parameter I will\nvary later). Trees do not move.\n\nAt the very start, every tree along the left edge of the forest catches\nfire. Fire then spreads from a burning tree to the unburned trees\nimmediately next to it - the four trees directly up, down, left and right\n(not diagonally). A tree that is on fire burns for one step and then\nbecomes burned-out (ash); a burned-out tree cannot catch fire again and\ncannot spread fire.\n\nThe simulation should stop automatically when there are no burning trees\nleft. I want to be able to read off, at the end, the fraction of trees\nthat burned and whether the fire reached the right edge of the forest.",
+    "created_at": "2026-07-22T17:31:40.035Z",
+    "created_by": "dev.user"
+  },
+  {
+    "id": "6a60fe8aff82d466bfae2231",
+    "chat_id": "6a60fe7cff82d466bfada46d",
+    "role": "assistant",
+    "content": "Created a forest fire model with trees that burn and spread fire; simulation stops when all fires are out.",
+    "raw": "{\"display_message\":\"Created a forest fire model with trees that burn and spread fire; simulation stops when all fires are out.\",\"model\":{\"description\":\"Forest fire ABM on a 101x101 grid. Trees have states: unburned, burning, burned. Burning spreads to N,S,E,W neighbors. Initial fire ignites all left-edge trees. Simulation stops when there are no burning trees.\",\"is_spatial\":true,\"environment\":{\"width\":101,\"height\":101,\"torus\":false,\"collision_mode\":\"none\",\"global_properties\":[{\"uid\":\"tree_density\",\"name\":\"Tree Density\",\"type\":\"number\",\"description\":\"Fraction of cells initially occupied by a tree (0-1).\",\"min_value\":0,\"max_value\":1,\"default_value\":0.6}]},\"agents\":[{\"uid\":\"tree\",\"name\":\"Tree\",\"description\":\"A tree that may be unburned, burning, or burned out.\",\"type\":\"agent\",\"move_type\":\"static\",\"properties\":[{\"uid\":\"state\",\"name\":\"State\",\"type\":\"enum\",\"allowed_values\":[\"unburned\",\"burning\",\"burned\"],\"default_value\":\"unburned\"}],\"states\":[\"unburned\",\"burning\",\"burned\"],\"initialization\":{\"population_count\":6121,\"min_population\":6121,\"max_population\":6121,\"count_mode\":\"fixed\",\"placement\":{\"type\":\"llm\",\"prompt_context\":\"Distribute trees randomly so approximately (tree_density * 101*101) cells contain a tree; make sure every cell is eligible.\"},\"initial_state\":\"unburned\"}}],\"rules\":[{\"id\":\"ignite_left_edge_trees\",\"name\":\"Ignite left edge trees at start\",\"description\":\"At step 0, ignite all unburned trees at x=0 (left edge).\",\"priority\":100,\"applies_to\":[\"tree\"],\"conditions\":[{\"type\":\"property\",\"property_uid\":\"state\",\"operator\":\"eq\",\"value\":\"unburned\"},{\"type\":\"step\",\"operator\":\"eq\",\"value\":0},{\"type\":\"position\",\"operator\":\"in_range\",\"min_value\":{\"x\":0,\"y\":0},\"max_value\":{\"x\":0,\"y\":100}}],\"actions\":[{\"type\":\"set_property\",\"property_uid\":\"state\",\"value\":\"burning\"}],\"execute_once\":true,\"enabled\":true},{\"id\":\"spread_fire\",\"name\":\"Burning trees ignite neighbors\",\"description\":\"Burning trees ignite unburned orthogonal neighbors (N/S/E/W).\",\"priority\":10,\"applies_to\":[\"tree\"],\"conditions\":[{\"type\":\"property\",\"property_uid\":\"state\",\"operator\":\"eq\",\"value\":\"burning\"}],\"actions\":[{\"type\":\"custom\",\"parameters\":{\"description\":\"For each unburned tree N/S/E/W, set state=burning\"}},{\"type\":\"set_property\",\"property_uid\":\"state\",\"value\":\"burned\"}],\"enabled\":true}],\"termination\":{\"type\":\"population\",\"target_uid\":\"tree\",\"operator\":\"eq\",\"value\":0,\"sub_conditions\":[{\"type\":\"property\",\"property_uid\":\"state\",\"operator\":\"eq\",\"value\":\"burning\"}]},\"widgets\":[{\"id\":\"burned_fraction_monitor\",\"type\":\"monitor\",\"title\":\"Fraction of Trees Burned\",\"source\":{\"type\":\"population\",\"agent_uids\":[\"tree\"]},\"position\":{\"x\":0,\"y\":0,\"w\":6,\"h\":2}},{\"id\":\"tree_states_chart\",\"type\":\"bar_chart\",\"title\":\"Tree State Distribution\",\"source\":{\"type\":\"state_distribution\",\"agent_uids\":[\"tree\"]},\"position\":{\"x\":0,\"y\":2,\"w\":6,\"h\":3}},{\"id\":\"fire_at_right_edge\",\"type\":\"monitor\",\"title\":\"Right Edge Fire Reached\",\"source\":{\"type\":\"agent_property\",\"agent_uids\":[\"tree\"],\"property_uid\":\"state\",\"aggregation\":\"count\"},\"position\":{\"x\":0,\"y\":5,\"w\":6,\"h\":2}}]}}",
+    "llm_target": {
+      "provider_uid": "openai",
+      "model_uid": "gpt-4.1"
+    },
+    "usage": {
+      "provider_uid": "openai",
+      "model_uid": "gpt-4.1-2025-04-14",
+      "prompt_tokens": 2818,
+      "completion_tokens": 791,
+      "reasoning_tokens": 0,
+      "total_tokens": 3609,
+      "calls": 1,
+      "latency_ms": 14888
+    },
+    "created_at": "2026-07-22T17:31:54.969Z",
+    "created_by": "llm:openai"
+  }
+]
